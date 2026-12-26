@@ -591,7 +591,7 @@ const byId = Object.fromEntries(links.map(a => [a.getAttribute('href').slice(1),
 const obs = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) {
     links.forEach(a => a.classList.remove('active'));
-    const a = byId[e.target.id]; if (a) { a.classList.add('active'); navList.scrollTo({left: Math.max(0, a.offsetLeft - 24), behavior: 'auto'}); }
+    const a = byId[e.target.id]; if (a) { a.classList.add('active'); const r = a.getBoundingClientRect(), u = navList.getBoundingClientRect(); if (r.left < u.left || r.right > u.right) navList.scrollBy({left: r.left - u.left - 16, behavior: 'auto'}); }
   }});
 }, {rootMargin: '-45% 0px -50% 0px'});
 Object.keys(byId).forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
