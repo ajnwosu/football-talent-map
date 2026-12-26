@@ -1,0 +1,2668 @@
+player_id,name,birth_af,country_of_citizenship,position,first_eu_league,age_first_eu,reached_big5,highest_market_value_in_eur
+258,Gerald Asamoah,Ghana,Germany,Attack,L1,,True,7000000.0
+2712,Nando Rafael,Angola,Angola,Attack,L1,,True,2000000.0
+2899,Hervé Tum,Cameroon,Cameroon,Attack,TR1,,False,2600000.0
+3202,Kolo Touré,Côte d'Ivoire,Cote d'Ivoire,Defender,SC1,,False,22000000.0
+3269,Calvin Zola,DR Congo,DR Congo,Attack,SC1,,False,500000.0
+3270,Joseph Yobo,Nigeria,Nigeria,Defender,GB1,,True,11500000.0
+3276,Shola Ameobi,Nigeria,Nigeria,Attack,GB1,,True,6500000.0
+3458,Lomana LuaLua,DR Congo,DR Congo,Attack,TR1,,False,6000000.0
+3900,Henri Camara,Senegal,Senegal,Attack,GR1,,False,6500000.0
+3913,Omar Daf,Senegal,Senegal,Defender,FR1,,True,2000000.0
+3914,Pascal Feindouno,Guinea,Guinea,Attack,TR1,,False,7500000.0
+3916,Péguy Luyindula,DR Congo,France,Attack,FR1,,True,11250000.0
+3924,Didier Drogba,Côte d'Ivoire,Cote d'Ivoire,Attack,GB1,,True,40000000.0
+3975,Domi Kumbela,DR Congo,DR Congo,Attack,TR1,,False,1750000.0
+4257,Samuel Eto'o,Cameroon,Cameroon,Attack,TR1,,False,42000000.0
+4321,Steven Pienaar,South Africa,South Africa,Midfield,GB1,,True,11000000.0
+4359,Adil Ramzi,Morocco,Morocco,Midfield,NL1,,False,1500000.0
+4429,Matthew Amoah,Ghana,Ghana,Missing,NL1,,False,2500000.0
+4796,Kader Mangane,Senegal,Senegal,Defender,FR1,,True,7000000.0
+4829,Rabiu Afolabi,Nigeria,Nigeria,Defender,DK1,,False,3800000.0
+4873,Armand Deumi,Cameroon,Cameroon,Defender,TR1,,False,2000000.0
+4902,Lamine Diarra,Senegal,Senegal,Attack,TR1,,False,3500000.0
+5285,Patrice Evra,Senegal,France,Defender,FR1,,True,27000000.0
+5303,Souleymane Camara,Senegal,Senegal,Attack,FR1,,True,4000000.0
+5345,Youssouf Hadji,Morocco,Morocco,Attack,FR1,,True,5500000.0
+5352,Mahamadou Diarra,Mali,Mali,Midfield,GB1,,True,28000000.0
+5418,Jean-Alain Boumsong,Cameroon,France,Defender,GR1,,False,10000000.0
+5438,Olivier Kapo,Côte d'Ivoire,France,Midfield,GR1,,False,6500000.0
+5486,Seydou Keita,Mali,Mali,Midfield,IT1,,True,16000000.0
+5495,John Utaka,Nigeria,Nigeria,Attack,TR1,,False,10000000.0
+5509,Eric Djemba Djemba,Cameroon,Cameroon,Midfield,SC1,,False,7000000.0
+5518,Ariza Makukula,DR Congo,Portugal,Attack,GR1,,False,6000000.0
+5574,Bartholomew Ogbeche,Nigeria,Nigeria,Attack,NL1,,False,2500000.0
+5588,Michael Essien,Ghana,Ghana,Midfield,GR1,,False,38000000.0
+5648,Jean Makoun,Cameroon,Cameroon,Midfield,TR1,,False,16000000.0
+5794,Obafemi Martins,Nigeria,Nigeria,Attack,ES1,,True,16000000.0
+5917,John Mensah,Ghana,Ghana,Defender,FR1,,True,7500000.0
+6087,Christian Obodo,Nigeria,Nigeria,Midfield,GR1,,False,6750000.0
+6107,Abdoulaye Faye,Senegal,Senegal,Defender,GB1,,True,4000000.0
+6118,Mamadou Niang,Senegal,Senegal,Attack,TR1,,False,15000000.0
+6176,Isaac Okoronkwo,Nigeria,Nigeria,Defender,RU1,,False,1750000.0
+6585,Kalu Uche,Nigeria,Nigeria,Attack,ES1,,True,5000000.0
+6803,Henri Bedimo,Cameroon,Cameroon,Defender,FR1,,True,4500000.0
+6824,Charles Takyi,Ghana,Ghana,Midfield,DK1,,False,2000000.0
+6917,Ibrahima Yattara,Guinea,Guinea,Attack,TR1,,False,6500000.0
+7326,Kwame Quansah,Ghana,Ghana,Midfield,NL1,,False,1250000.0
+7448,Hossam Ghaly,Egypt,Egypt,Midfield,BE1,,False,4500000.0
+7914,Carlos Kameni,Cameroon,Cameroon,Goalkeeper,TR1,,False,10000000.0
+7971,Salomon Kalou,Côte d'Ivoire,Cote d'Ivoire,Attack,L1,,True,15000000.0
+8245,Lance Davids,South Africa,South Africa,Midfield,BE1,,False,700000.0
+8552,Arouna Koné,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,,False,12000000.0
+8559,Yakubu Aiyegbeni,Nigeria,Nigeria,Attack,TR1,,False,20000000.0
+8883,Emmanuel Adebayor,Togo,Togo,Attack,TR1,,False,25000000.0
+9369,Dele Adeleye,Nigeria,Nigeria,Defender,RU1,,False,1800000.0
+9813,Bosingwa,DR Congo,Portugal,Defender,TR1,,False,21500000.0
+12028,Kossi Agassa,Togo,Togo,Goalkeeper,FR1,,True,1250000.0
+12384,Alexander Tettey,Ghana,Norway,Midfield,GB1,,True,4000000.0
+12503,Souleymane Diawara,Senegal,Senegal,Defender,FR1,,True,8000000.0
+12515,Guirane N'Daw,Senegal,Senegal,Midfield,FR1,,True,4000000.0
+13028,Eric Matoukou,Cameroon,Cameroon,Defender,BE1,,False,1500000.0
+13038,Arthur Boka,Côte d'Ivoire,Cote d'Ivoire,Defender,ES1,,True,5000000.0
+13041,Boubacar Copa,Côte d'Ivoire,Cote d'Ivoire,Goalkeeper,BE1,,False,2500000.0
+13058,Emmanuel Eboué,Côte d'Ivoire,Cote d'Ivoire,Defender,TR1,,False,8000000.0
+13091,Yaya Touré,Côte d'Ivoire,Cote d'Ivoire,Midfield,GR1,,False,36500000.0
+13113,Marco Né,Côte d'Ivoire,Cote d'Ivoire,Midfield,UKR1,,False,3000000.0
+13175,Fary Faye,Senegal,Senegal,Attack,PO1,,False,1000000.0
+13389,Didier Zokora,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,16000000.0
+13749,Gaby Mudingayi,DR Congo,Belgium,Midfield,IT1,,True,6000000.0
+13845,Serge Dié,Côte d'Ivoire,Cote d'Ivoire,Midfield,GR1,,False,1750000.0
+14069,Mamady Sidibé,Mali,Mali,Attack,GB1,,True,2500000.0
+14270,André Bikey,Cameroon,Cameroon,Defender,GR1,,False,3000000.0
+14879,Pierre Boya,Cameroon,Cameroon,Attack,DK1,,False,1400000.0
+14882,Cédric Makiadi,DR Congo,DR Congo,Midfield,TR1,,False,3500000.0
+15250,Njogu Demba-Nyrén,Gambia,The Gambia,Attack,DK1,,False,2000000.0
+15409,Ahmed Samir Farag,Egypt,Egypt,Defender,BE1,,False,600000.0
+15486,Aristide Bancé,Côte d'Ivoire,Burkina Faso,Attack,L1,,True,5500000.0
+15796,Igor Lolo,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,,False,1500000.0
+15808,Romaric,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,,True,15000000.0
+15844,Anthony Vanden Borre,DR Congo,Belgium,Defender,BE1,,False,6500000.0
+16118,Paíto,Mozambique,Mozambique,Defender,GR1,,False,2000000.0
+16252,Christian Kinkela,DR Congo,DR Congo,Midfield,PO1,,False,1000000.0
+16589,Pierre Webó,Cameroon,Cameroon,Attack,TR1,,False,4800000.0
+17129,Sulley Muntari,Ghana,Ghana,Midfield,ES1,,True,17000000.0
+17370,Albert Meyong,Cameroon,Cameroon,Attack,PO1,,False,5300000.0
+17432,Hérita Ilunga,DR Congo,DR Congo,Defender,FR1,,True,5500000.0
+17555,Nélson,Cape Verde,Portugal,Defender,PO1,,False,9000000.0
+17735,Djamel Mesbah,Algeria,Algeria,Defender,IT1,,True,1600000.0
+17885,Karim Haggui,Tunisia,Tunisia,Defender,L1,,True,6000000.0
+17930,Karim Saïdi,Tunisia,Tunisia,Defender,BE1,,False,4200000.0
+18091,Derek Boateng,Ghana,Ghana,Midfield,ES1,,True,4500000.0
+18097,Benjamin Kibebe,Ethiopia,Sweden,Defender,DK1,,False,500000.0
+18416,Aloys Nong,Cameroon,Cameroon,Attack,BE1,,False,1500000.0
+18532,Landry Mulemo,DR Congo,DR Congo,Defender,BE1,,False,1500000.0
+18759,Nana Asare,Ghana,Ghana,Defender,BE1,,False,2500000.0
+18860,Franck Dja Djédjé,Côte d'Ivoire,Cote d'Ivoire,Attack,UKR1,,False,2000000.0
+18894,Leyti N'Diaye,Senegal,Senegal,Defender,FR1,,True,1200000.0
+18949,Mémé Tchité,Burundi,Burundi,Attack,BE1,,False,8000000.0
+19138,Marco Zoro,Côte d'Ivoire,Cote d'Ivoire,Defender,GR1,,False,1750000.0
+19139,Jonathan Pitroipa,Burkina Faso,Burkina Faso,Attack,BE1,,False,6500000.0
+19402,Ahmed Ammi,Morocco,Morocco,Defender,NL1,,False,650000.0
+19450,Mohamed Sarr,Senegal,Senegal,Defender,GR1,,False,4500000.0
+19857,Steve Gohouri,Côte d'Ivoire,Cote d'Ivoire,Defender,GR1,,False,1800000.0
+20081,Gelson Fernandes,Cape Verde,Switzerland,Midfield,L1,,True,6500000.0
+20232,Benoît Angbwa,Cameroon,Cameroon,Defender,RU1,,False,3500000.0
+20623,Pape Sow,Senegal,Senegal,Defender,PO1,,False,1300000.0
+20975,Leroy Lita,DR Congo,England,Attack,GB1,,True,2750000.0
+21297,Levy Madinda,Gabon,Gabon,Midfield,GR1,,False,1000000.0
+21447,Zito,Côte d'Ivoire,Cote d'Ivoire,Midfield,GR1,,False,450000.0
+21590,Gibril Sankoh,Sierra Leone,Sierra Leone,Defender,NL1,,False,2250000.0
+21750,Mark González,South Africa,Chile,Attack,RU1,,False,7000000.0
+21924,Antonio Ghomsi,Cameroon,Cameroon,Defender,GR1,,False,900000.0
+22339,Sekou Cissé,Côte d'Ivoire,Cote d'Ivoire,Attack,BE1,,False,3000000.0
+22501,Femi,Nigeria,Nigeria,Midfield,DK1,,False,2000000.0
+22686,Cephas Malele,Angola,Switzerland,Attack,IT1,,True,1500000.0
+23951,Steve Mandanda,DR Congo,France,Goalkeeper,FR1,20.26009582477755,True,17000000.0
+23959,Marcus Mokaké,Cameroon,Cameroon,Midfield,GR1,,False,900000.0
+25118,Jacob Mulenga,Zambia,Zambia,Attack,NL1,,False,2500000.0
+25220,Marco Airosa,Angola,Angola,Defender,PO1,,False,400000.0
+25780,Ayila Yussuf,Nigeria,Nigeria,Defender,UKR1,,False,3500000.0
+26802,Asamoah Gyan,Ghana,Ghana,Attack,TR1,,False,12000000.0
+27244,Ilias Charalampous,South Africa,Cyprus,Defender,GR1,,False,1000000.0
+27300,Rolando,Cape Verde,Portugal,Defender,PO1,,False,14000000.0
+27394,Alex Song,Cameroon,Cameroon,Midfield,RU1,,False,28500000.0
+27470,Stéphane Mbia,Cameroon,Cameroon,Midfield,FR1,,True,15000000.0
+28037,Pa Saikou Kujabi,Gambia,The Gambia,Defender,SC1,,False,650000.0
+28140,Max Gradel,Côte d'Ivoire,Cote d'Ivoire,Attack,GB1,19.583846680355922,True,9000000.0
+28318,Pape Diakhaté,Senegal,Senegal,Defender,TR1,,False,6000000.0
+28463,Shikabala,Egypt,Egypt,Attack,GR1,,False,3000000.0
+28810,Nedum Onuoha,Nigeria,England,Defender,GB1,,True,7500000.0
+28850,Benjamin Onwuachi,Nigeria,Nigeria,Attack,GR1,,False,2500000.0
+28922,Taye Taiwo,Nigeria,Nigeria,Defender,TR1,,False,11000000.0
+29122,Anthony Annan,Ghana,Ghana,Midfield,L1,,True,3000000.0
+29220,Dorge Kouemaha,Cameroon,Cameroon,Attack,BE1,,False,3500000.0
+29351,Bocundji Ca,Guinea-Bissau,Guinea-Bissau,Midfield,FR1,,True,1500000.0
+29855,Ibou,Gambia,The Gambia,Attack,BE1,,False,1700000.0
+29975,Andrew Surman,South Africa,England,Midfield,GB1,,True,2500000.0
+30306,Ivanildo,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,900000.0
+30473,Fred Benson,Ghana,Netherlands,Attack,NL1,,False,750000.0
+30739,Mikel John Obi,Nigeria,Nigeria,Midfield,TR1,,False,23000000.0
+31003,Ladji Keita,Senegal,Senegal,Attack,PO1,,False,1000000.0
+31089,Barel Mouko,Congo,Congo,Goalkeeper,FR1,,True,800000.0
+31115,Tony Koutouan,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,250000.0
+31208,Éloge Enza-Yamissi,Central African Rep.,Central African Republic,Midfield,FR1,,True,1700000.0
+31821,Ayoub Sörensen,Morocco,Morocco,Attack,DK1,,False,300000.0
+32567,William Kwabena Tiero,Ghana,Ghana,Midfield,PO1,,False,900000.0
+32618,Assani Lukimya,DR Congo,DR Congo,Defender,L1,,True,2000000.0
+33046,Cabral,Cape Verde,Switzerland,Midfield,GB1,,True,1000000.0
+33100,Suleiman Omo,Nigeria,Nigeria,Missing,GR1,,False,800000.0
+33478,Cheik Tioté,Côte d'Ivoire,Cote d'Ivoire,Midfield,GB1,,True,12500000.0
+33481,Gervinho,Côte d'Ivoire,Cote d'Ivoire,Attack,GR1,,False,18500000.0
+33647,Chidi,Nigeria,Nigeria,Attack,GR1,,False,1100000.0
+33789,Isaac Promise,Nigeria,Nigeria,Attack,TR1,,False,3600000.0
+33820,Kamil Zayatte,Guinea,Guinea,Defender,TR1,,False,3500000.0
+33831,Modou Sougou,Senegal,Senegal,Attack,PO1,,False,4000000.0
+33914,Mouhamadou Dabo,Senegal,France,Defender,FR1,,True,5500000.0
+33931,Ousmane Sarr,Senegal,Senegal,Midfield,DK1,,False,750000.0
+33952,Papiss Cissé,Senegal,Senegal,Attack,TR1,,False,19000000.0
+34026,Siaka Tiéné,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,,True,3500000.0
+34053,Cheick N'Diaye,Senegal,Senegal,Goalkeeper,FR1,,True,600000.0
+34158,Hassan El Mouataz,Morocco,Morocco,Defender,BE1,,False,1200000.0
+34206,Zuela,Angola,Angola,Defender,GR1,,False,1250000.0
+34372,Landry N'Guémo,Cameroon,Cameroon,Midfield,TR1,,False,5000000.0
+34395,Draman Haminu,Ghana,Ghana,Attack,PO1,,False,2500000.0
+34529,Ismaël Bangoura,Guinea,Guinea,Attack,FR1,,True,9000000.0
+34561,Johan Djourou,Côte d'Ivoire,Switzerland,Defender,DK1,,False,8000000.0
+34809,Ibrahima Gueyé,Senegal,Senegal,Defender,BE1,,False,3250000.0
+34839,Franck Songo'o,Cameroon,Cameroon,Attack,GR1,,False,1400000.0
+34991,Elimane Coulibaly,Senegal,Senegal,Attack,BE1,,False,1400000.0
+35035,Roland Lamah,Côte d'Ivoire,Belgium,Attack,GB1,,True,2500000.0
+35748,Dennis Oliech,Kenya,Kenya,Attack,FR1,,True,4000000.0
+35761,Edward Ofere,Nigeria,Nigeria,Attack,SC1,,False,1200000.0
+35852,Victor Obinna,Nigeria,Nigeria,Attack,L1,,True,7000000.0
+36291,Gaëtan Bong,Cameroon,Cameroon,Defender,GB1,,True,3000000.0
+36586,Bennard Kumordzi,Ghana,Ghana,Midfield,BE1,,False,2500000.0
+36732,Dramane Traoré,Mali,Mali,Attack,UKR1,,False,1800000.0
+36813,Ibrahima Sonko,Senegal,Senegal,Defender,TR1,,False,1500000.0
+37058,Somen Tchoyi,Cameroon,Cameroon,Midfield,L1,,True,4000000.0
+37078,Christopher Mandiangu,DR Congo,Germany,Attack,SC1,,False,400000.0
+37124,McDonald Mariga,Kenya,Kenya,Midfield,IT1,,True,8000000.0
+37157,Stéphane Sessègnon,Benin,Benin,Midfield,TR1,,False,15000000.0
+37287,Tarik Elyounoussi,Morocco,Norway,Attack,GR1,,False,4500000.0
+37460,Onyekachi Apam,Nigeria,Nigeria,Defender,FR1,,True,5500000.0
+37481,Ahmed Abou-Mosalem,Egypt,Egypt,Midfield,BE1,,False,750000.0
+37735,Siphiwe Tshabalala,South Africa,South Africa,Attack,TR1,,False,1200000.0
+37760,Vincent Enyeama,Nigeria,Nigeria,Goalkeeper,FR1,,True,4500000.0
+37835,Drissa Diakité,Mali,Mali,Defender,FR1,,True,2300000.0
+37852,Démé N'Diaye,Senegal,Senegal,Attack,FR1,,True,1000000.0
+37857,Ernest N'For,Cameroon,Cameroon,Attack,BE1,,False,1200000.0
+37947,Mateus,Angola,Angola,Attack,PO1,,False,2500000.0
+38000,Joseph Akpala,Nigeria,Nigeria,Attack,BE1,,False,4500000.0
+38178,Amr Zaki,Egypt,Egypt,Attack,TR1,,False,7000000.0
+38356,Sébastien Siani,Cameroon,Cameroon,Midfield,BE1,,False,2000000.0
+38399,Flavien Le Postollec,Côte d'Ivoire,France,Midfield,BE1,,False,800000.0
+38536,Razak Boukari,Togo,Togo,Attack,FR1,,True,4200000.0
+39089,Furtado,Cape Verde,Portugal,Attack,GR1,,False,500000.0
+39174,Khaled Adénon,Côte d'Ivoire,Benin,Defender,FR1,,True,1200000.0
+39190,Emmanuel Koné,Côte d'Ivoire,Cote d'Ivoire,Midfield,GR1,,False,750000.0
+39194,Bakary Soro,Côte d'Ivoire,Cote d'Ivoire,Defender,TR1,,False,1000000.0
+39198,Didier Ya Konan,Côte d'Ivoire,Cote d'Ivoire,Attack,L1,,True,9000000.0
+39316,Serge Akakpo,Togo,Togo,Defender,UKR1,,False,1000000.0
+39532,Victor Anichebe,Nigeria,Nigeria,Attack,GB1,,True,6500000.0
+39825,Tiko,DR Congo,DR Congo,Midfield,BE1,,False,800000.0
+39907,Pape Diop,Senegal,Senegal,Midfield,ES1,,True,5000000.0
+40326,Herve Tchami,Cameroon,Cameroon,Attack,PO1,,False,400000.0
+40446,Jirès Kembo Ekoko,DR Congo,France,Attack,TR1,,False,4000000.0
+41063,Mustapha Diallo,Senegal,Senegal,Midfield,FR1,,True,1500000.0
+41208,Christian Pouga,Cameroon,Cameroon,Attack,PO1,,False,1000000.0
+41261,Habib Habibou,Central African Rep.,Central African Republic,Missing,FR1,,True,2000000.0
+41616,Mourtala Diakité,Mali,Mali,Defender,PO1,,False,1000000.0
+41654,Pape Paté Diouf,Senegal,Senegal,Attack,DK1,,False,1500000.0
+41663,Chinedu Obasi,Nigeria,Nigeria,Attack,L1,,True,8000000.0
+41866,Constant Djakpa,Côte d'Ivoire,Cote d'Ivoire,Defender,L1,,True,2000000.0
+41990,Gabriel Zakuani,DR Congo,DR Congo,Defender,GR1,,False,1500000.0
+42267,Nabil Dirar,Morocco,Morocco,Attack,TR1,,False,5000000.0
+42399,Mustapha Alasan Jarju,Gambia,The Gambia,Attack,BE1,,False,1200000.0
+42506,Ibrahima Diallo,Guinea,Guinea,Defender,FR1,,True,500000.0
+42539,Arnaud Djoum,Cameroon,Cameroon,Midfield,SC1,,False,1400000.0
+42731,Hervé Kage,DR Congo,DR Congo,Attack,BE1,,False,1500000.0
+42732,Ritchie Kitoko,DR Congo,Belgium,Midfield,GR1,,False,1400000.0
+42933,Anis Boussaidi,Tunisia,Tunisia,Defender,UKR1,,False,1500000.0
+42934,Franck Guela,Côte d'Ivoire,Cote d'Ivoire,Attack,GR1,,False,1600000.0
+42941,Abdou Traoré,Côte d'Ivoire,Burkina Faso,Midfield,TR1,,False,4250000.0
+42949,Zola Matumona,DR Congo,DR Congo,Midfield,BE1,,False,800000.0
+43012,Djiby Fall,Senegal,Senegal,Attack,DK1,,False,3500000.0
+43015,Tidiane Sané,Senegal,Senegal,Midfield,DK1,,False,1700000.0
+43242,Alain Traoré,Burkina Faso,Burkina Faso,Midfield,TR1,,False,6500000.0
+43380,Adigun Salami,Nigeria,Nigeria,Midfield,DK1,,False,1250000.0
+43478,Nicaise Kudimbana,DR Congo,DR Congo,Goalkeeper,BE1,,False,450000.0
+43845,Yannick Djaló,Guinea-Bissau,Portugal,Attack,PO1,,False,5200000.0
+43886,Moustapha Sall,Senegal,Senegal,Defender,BE1,,False,4500000.0
+43989,Toto Tamuz,Nigeria,Israel,Attack,RU1,,False,2200000.0
+44027,Ikechukwu Uche,Nigeria,Nigeria,Attack,ES1,,True,5000000.0
+44060,Vusumuzi Nyoni,Zimbabwe,Zimbabwe,Midfield,BE1,,False,800000.0
+44171,Serge N'Gal,Cameroon,Cameroon,Attack,PO1,,False,1200000.0
+44417,Cédric Mongongu,DR Congo,DR Congo,Defender,FR1,,True,6500000.0
+44423,Adama Tamboura,Mali,Mali,Defender,DK1,,False,1300000.0
+44424,Abdul-Yakuni Iddi,Ghana,Ghana,Attack,BE1,,False,700000.0
+44624,Dieumerci Mbokani,DR Congo,DR Congo,Attack,BE1,,False,11000000.0
+44855,Dame N'Doye,Senegal,Senegal,Attack,DK1,,False,10000000.0
+45161,Mbaye Leye,Senegal,Senegal,Attack,BE1,,False,2200000.0
+45272,Youssouf Mulumbu,DR Congo,DR Congo,Midfield,SC1,,False,6000000.0
+45287,Adel Taarabt,Morocco,Morocco,Midfield,PO1,,False,10000000.0
+45306,Evandro Brandão,Angola,Angola,Attack,PO1,,False,700000.0
+45347,William Owusu,Ghana,Ghana,Attack,BE1,,False,1500000.0
+45371,Celestino,Cape Verde,Portugal,Midfield,PO1,,False,1000000.0
+45455,Geoffrey Mujangi Bia,DR Congo,Belgium,Attack,BE1,,False,4000000.0
+45465,Bakary Bouba Saré,Côte d'Ivoire,Burkina Faso,Midfield,PO1,,False,2000000.0
+45475,Mahamane Traoré,Mali,Mali,Midfield,FR1,,True,2000000.0
+45513,Mostapha El Kabir,Morocco,Morocco,Attack,TR1,,False,3500000.0
+45529,Said Ahmed Said,Ghana,Italy,Attack,IT1,19.655030800821354,True,1500000.0
+45581,Joel Obi,Nigeria,Nigeria,Midfield,IT1,,True,6000000.0
+45622,Ernest Asante,Ghana,Ghana,Attack,DK1,,False,1000000.0
+45624,Aurélien Chedjou,Cameroon,Cameroon,Defender,TR1,,False,12000000.0
+45639,Mubarak Wakaso,Ghana,Ghana,Midfield,BE1,,False,5000000.0
+45846,Saidi Ntibazonkiza,Burundi,Burundi,Midfield,FR1,,True,1500000.0
+45986,Kingsley Onuegbu,Nigeria,Nigeria,Attack,L1,,True,900000.0
+46286,Boubacar Dialiba,Senegal,Senegal,Attack,BE1,,False,1400000.0
+46831,Modibo Maïga,Mali,Mali,Attack,GB1,,True,6000000.0
+47344,Eyong Enoh,Cameroon,Cameroon,Midfield,NL1,,False,3500000.0
+49038,Chigozie Udoji,Nigeria,Bulgaria,Attack,GR1,,False,900000.0
+49270,Dawda Bah,Gambia,The Gambia,Attack,L1,,True,1000000.0
+49838,Michael Eneramo,Nigeria,Nigeria,Attack,TR1,,False,3500000.0
+49841,Hamdi Harbaoui,Tunisia,Tunisia,Attack,BE1,,False,2500000.0
+51191,Djalma,Angola,Angola,Attack,PO1,,False,4000000.0
+51224,Daylon Claasen,South Africa,South Africa,Attack,BE1,,False,1200000.0
+51282,Mamadou Bah,Guinea,Guinea,Midfield,L1,,True,1000000.0
+51285,Simon Zenke,Nigeria,Nigeria,Attack,TR1,,False,1600000.0
+51288,Khalifa Sankaré,Senegal,Senegal,Defender,GR1,,False,1250000.0
+51540,Henri Saivet,Senegal,Senegal,Midfield,GB1,,True,5000000.0
+51853,Alphousseyni Keita,Mali,Mali,Midfield,PO1,,False,700000.0
+52027,Thierry Doubai,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,,True,2500000.0
+52101,Abdul Osman,Ghana,Ghana,Midfield,GR1,,False,550000.0
+52112,Georges Mandjeck,Cameroon,Cameroon,Midfield,BE1,,False,2000000.0
+52576,Kazenga LuaLua,DR Congo,DR Congo,Attack,GR1,,False,1000000.0
+52746,Nill De Pauw,DR Congo,DR Congo,Attack,BE1,,False,2500000.0
+53306,Guy Ndy Assembé,Cameroon,Cameroon,Goalkeeper,FR1,,True,2000000.0
+55044,Abraham Gneki Guié,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,1600000.0
+55046,Benjamin Angoua,Côte d'Ivoire,Cote d'Ivoire,Defender,GR1,,False,2500000.0
+55302,Prince Buaben,Ghana,Ghana,Midfield,SC1,,False,1000000.0
+55709,Emmanuel Mayuka,Zambia,Zambia,Attack,GB1,,True,6500000.0
+55980,Didier Ovono,Gabon,Gabon,Goalkeeper,BE1,,False,1800000.0
+56231,Mandla Masango,South Africa,South Africa,Attack,DK1,,False,400000.0
+56418,Chiró N'Toko,DR Congo,Belgium,Defender,NL1,,False,300000.0
+56490,Jeremy Bokila,DR Congo,DR Congo,Attack,BE1,21.626283367556468,False,2800000.0
+56772,Gilles Binya,Cameroon,Cameroon,Defender,TR1,,False,2000000.0
+56796,Pape M'Bow,Senegal,Senegal,Defender,GR1,,False,600000.0
+56986,Davidson Eden,Ghana,Germany,Defender,DK1,,False,450000.0
+57186,Bakary Koné,Burkina Faso,Burkina Faso,Defender,RU1,,False,4000000.0
+57275,Oussama Assaidi,Morocco,Morocco,Attack,NL1,,False,7000000.0
+57295,Moussa Koné,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,900000.0
+57342,Paul Alo'o Efoulou,Cameroon,Cameroon,Attack,FR1,,True,2800000.0
+57402,Charles Kaboré,Burkina Faso,Burkina Faso,Midfield,RU1,,False,7500000.0
+57480,Mapou Yanga-Mbiwa,Central African Rep.,France,Defender,FR1,,True,9000000.0
+58020,Samson Godwin,Nigeria,Nigeria,Midfield,UKR1,,False,1200000.0
+58281,Simão,Mozambique,Mozambique,Defender,ES1,,True,4500000.0
+58467,Musa Mguni,Zimbabwe,Zimbabwe,Attack,UKR1,,False,1300000.0
+58692,Patrick Vouho,Côte d'Ivoire,Cote d'Ivoire,Attack,GR1,,False,500000.0
+59269,Lucky Idahor,Nigeria,Nigeria,Attack,UKR1,,False,1200000.0
+59414,Papa Gueye,Senegal,Senegal,Defender,UKR1,,False,6000000.0
+59645,Toni Varela,Cape Verde,Cape Verde,Midfield,NL1,,False,300000.0
+59755,Macoumba Kandji,Senegal,Senegal,Attack,GR1,,False,500000.0
+59830,Keaghan Jacobs,South Africa,South Africa,Midfield,SC1,,False,350000.0
+59866,Victor Moses,Nigeria,Nigeria,Midfield,GB1,17.05407255304586,True,20000000.0
+59872,Valery Nahayo,Burundi,Burundi,Defender,BE1,,False,1000000.0
+59938,Elderson,Nigeria,Nigeria,Defender,TR1,,False,4500000.0
+59957,Benjamin Moukandjo,Cameroon,Cameroon,Attack,GR1,,False,6000000.0
+60577,Nicolas N'Koulou,Cameroon,Cameroon,Defender,FR1,18.26420260095825,True,20000000.0
+60588,Abdoul Camara,Guinea,Guinea,Attack,FR1,,True,1250000.0
+60604,Eric Tié Bi,Côte d'Ivoire,Cote d'Ivoire,Midfield,GR1,,False,1000000.0
+60990,Bruno Ecuele Manga,Gabon,Gabon,Defender,FR1,,True,6000000.0
+61682,Amine Chermiti,Tunisia,Tunisia,Attack,FR1,,True,2300000.0
+61758,Kevin Koffi,Côte d'Ivoire,Italy,Attack,BE1,,False,800000.0
+62049,Mame Diouf,Senegal,Senegal,Attack,TR1,,False,11000000.0
+62337,Ibrahim Rabiu,Nigeria,Nigeria,Midfield,BE1,,False,600000.0
+62351,Abdoulaye Bamba,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,20.20807665982204,True,3000000.0
+62552,Macauley Chrisantus,Nigeria,Nigeria,Attack,GR1,,False,1500000.0
+62749,Evariste Ngolok,Cameroon,Belgium,Midfield,BE1,,False,1000000.0
+63226,Jules Goda,Cameroon,Cameroon,Goalkeeper,FR1,,True,300000.0
+63285,Kagisho Dikgacoi,South Africa,South Africa,Midfield,GB1,,True,2000000.0
+63295,Tawonga Chimodzi,Malawi,Malawi,Midfield,GR1,,False,200000.0
+63531,Kwadwo Asamoah,Ghana,Ghana,Midfield,IT1,,True,22000000.0
+63846,Anele Ngcongca,South Africa,South Africa,Defender,BE1,,False,3500000.0
+64147,Zouhaier Dhaouadi,Tunisia,Tunisia,Attack,FR1,,True,2200000.0
+64308,Brown Ideye,Nigeria,Nigeria,Attack,TR1,,False,11000000.0
+64484,Manucho,Angola,Angola,Attack,ES1,,True,2600000.0
+64992,Issam El Adoua,Morocco,Morocco,Midfield,PO1,,False,2300000.0
+65044,Karim Fegrouch,Morocco,Morocco,Goalkeeper,GR1,,False,600000.0
+65177,Khalid Sekkat,Morocco,Morocco,Defender,FR1,,True,500000.0
+65235,Gael Etock,Cameroon,Cameroon,Attack,BE1,,False,500000.0
+65635,Karamoko Cissé,Guinea,Guinea,Attack,IT1,,True,700000.0
+65681,Dugary Ndabashinze,Burundi,Burundi,Attack,BE1,,False,1000000.0
+65781,Daniel Opare,Ghana,Ghana,Defender,BE1,,False,3000000.0
+65921,Henri Bienvenu,Cameroon,Cameroon,Attack,FR1,,True,4000000.0
+65992,Kermit Erasmus,South Africa,South Africa,Attack,PO1,,False,1250000.0
+66022,Innocent Emeghara,Nigeria,Switzerland,Attack,IT1,,True,5000000.0
+66319,Ammar Jemal,Tunisia,Tunisia,Defender,FR1,,True,2500000.0
+66333,Ahmed Elmohamady,Egypt,Egypt,Defender,GB1,,True,5500000.0
+66405,Nduka Ozokwo,Nigeria,Nigeria,Attack,TR1,,False,1000000.0
+66415,Abdou Traoré,Mali,Mali,Midfield,FR1,,True,1200000.0
+66788,Kafoumba Coulibaly,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,2750000.0
+66791,Diallo Guidileye,Mauritania,Mauritania,Midfield,TR1,,False,1250000.0
+66926,Moussa Gueye,Senegal,Senegal,Attack,FR1,,True,550000.0
+66934,Cheikhou Kouyaté,Senegal,Senegal,Midfield,BE1,18.527036276522928,True,12000000.0
+67721,Mohammed Rabiu,Ghana,Ghana,Midfield,RU1,,False,3500000.0
+67815,Rafik Halliche,Algeria,Algeria,Defender,PO1,,False,2000000.0
+68004,Nzuzi Toko,DR Congo,DR Congo,Midfield,TR1,,False,2000000.0
+68203,Moussa Maazou,Niger,Niger,Attack,DK1,,False,4000000.0
+68826,Jude Nworuh,Nigeria,Nigeria,Attack,DK1,,False,700000.0
+69006,Lacina Traore,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,16000000.0
+69014,Ousmane Viera,Côte d'Ivoire,Cote d'Ivoire,Defender,TR1,,False,3000000.0
+69101,Saber Khalifa,Tunisia,Tunisia,Attack,FR1,,True,3500000.0
+69110,Youssef Msakni,Tunisia,Tunisia,Attack,BE1,,False,4500000.0
+69246,Préjuce Nakoulma,Burkina Faso,Burkina Faso,Attack,TR1,,False,2500000.0
+69395,Evans Nyarko,Ghana,Ghana,Midfield,L1,,True,250000.0
+69651,Abiola Dauda,Nigeria,Nigeria,Attack,GR1,,False,1250000.0
+69819,Baba,Senegal,Senegal,Attack,PO1,,False,4000000.0
+70209,Adama Traoré,Côte d'Ivoire,Cote d'Ivoire,Defender,PO1,24.40520191649555,False,1500000.0
+70280,Peniel Mlapa,Togo,Togo,Attack,NL1,,False,3000000.0
+71103,Josimar Lima,Cape Verde,Cape Verde,Defender,NL1,,False,300000.0
+71105,Luis Pedro,Angola,Netherlands,Attack,NL1,,False,700000.0
+71440,Kyle Jacobs,South Africa,South Africa,Midfield,SC1,,False,275000.0
+72767,Saná Camará,Guinea-Bissau,Guinea-Bissau,Midfield,PO1,,False,300000.0
+72798,Joel Tshibamba,DR Congo,DR Congo,Attack,DK1,,False,900000.0
+72829,Daouda Diakité,Burkina Faso,Burkina Faso,Goalkeeper,BE1,,False,250000.0
+73738,Kheireddine Zarabi,Algeria,Algeria,Defender,PO1,,False,600000.0
+73798,John Ike Ibeh,Nigeria,Nigeria,Attack,GR1,,False,1200000.0
+73846,Paul-José Mpoku,DR Congo,DR Congo,Midfield,RO1,,False,5000000.0
+73951,Kehinde Fatai,Nigeria,Nigeria,Attack,RU1,,False,2500000.0
+73980,Zié Diabaté,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,,False,1000000.0
+74648,Wissem Ben Yahia,Tunisia,Tunisia,Midfield,TR1,,False,1500000.0
+75287,Seydou Doumbia,Côte d'Ivoire,Cote d'Ivoire,Attack,ES1,,True,25000000.0
+76075,Sekou Oliseh,Liberia,Liberia,Attack,RU1,,False,3800000.0
+77384,William Mensah,Ghana,Ghana,Defender,BE1,,False,300000.0
+77449,Cyriac,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,,False,3000000.0
+77708,Geoffroy Serey Dié,Côte d'Ivoire,Cote d'Ivoire,Midfield,L1,,True,3000000.0
+77729,Pape Coulibaly,Senegal,Senegal,Goalkeeper,FR1,,True,300000.0
+77745,Lalaïna Nomenjanahary,Madagascar,Madagascar,Midfield,FR1,,True,800000.0
+77760,Victor Wanyama,Kenya,Kenya,Midfield,GB1,,True,30000000.0
+77835,Delvin N'Dinga,Congo,Congo,Midfield,GR1,,False,5500000.0
+77845,Senah Mango,Togo,Togo,Defender,FR1,,True,250000.0
+78082,Cheick Diabaté,Mali,Mali,Attack,IT1,,True,5000000.0
+78507,Derrick Tshimanga,DR Congo,Belgium,Defender,BE1,,False,3000000.0
+78798,Mbilla Etame,Cameroon,Cameroon,Attack,TR1,,False,2500000.0
+78813,Stéphane Dasse,Côte d'Ivoire,Burkina Faso,Defender,PO1,,False,450000.0
+79089,Theo Weeks,Liberia,Liberia,Midfield,PO1,,False,1200000.0
+79423,Ibrahima Niasse,Senegal,Senegal,Midfield,GR1,,False,600000.0
+79654,Fanendo Adi,Nigeria,Nigeria,Attack,DK1,,False,2000000.0
+79989,Serges Deblé,Côte d'Ivoire,Cote d'Ivoire,Attack,DK1,,False,700000.0
+80383,Rodgers Kola,Zambia,Zambia,Attack,BE1,,False,600000.0
+80462,Babanco,Cape Verde,Cape Verde,Midfield,PO1,,False,1500000.0
+80599,David Addy,Ghana,Ghana,Defender,BE1,,False,1500000.0
+80696,Jean-Jacques Gosso,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,4500000.0
+80697,Léonard Kweuke,Cameroon,Cameroon,Attack,TR1,,False,4000000.0
+80709,Willie Overtoom,Cameroon,Cameroon,Midfield,BE1,,False,2000000.0
+80840,Ismaïla N'Diaye,Senegal,Senegal,Midfield,BE1,,False,600000.0
+81512,Christian Kabasele,DR Congo,Belgium,Defender,BE1,17.349760438056126,True,9000000.0
+81563,Jugurtha Hamroun,Algeria,Algeria,Attack,TR1,,False,1800000.0
+81589,Lawrence Doe,Liberia,Equatorial Guinea,Defender,GR1,,False,200000.0
+81650,Saladin Said,Ethiopia,Ethiopia,Attack,BE1,,False,400000.0
+81663,Zargo Touré,Senegal,Senegal,Defender,TR1,,False,2000000.0
+81776,Jean-Paul Yontcha,Cameroon,Cameroon,Attack,PO1,,False,600000.0
+81808,Wilfried Bony,Côte d'Ivoire,Cote d'Ivoire,Attack,NL1,,False,25000000.0
+81831,Efe Ambrose,Nigeria,Nigeria,Defender,SC1,,False,3750000.0
+81897,Mamadou Bagayoko,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,,False,750000.0
+82215,Bongani Khumalo,Eswatini,South Africa,Defender,GB1,,True,1000000.0
+82324,Stoppila Sunzu,Zambia,Zambia,Defender,FR1,,True,2000000.0
+82364,Ezechiel Ndouasel,Chad,Chad,Attack,TR1,,False,1300000.0
+82377,Dodo Elgabas,Egypt,Egypt,Attack,BE1,,False,750000.0
+82389,Fallou Diagne,Senegal,Senegal,Defender,TR1,,False,5000000.0
+83882,Quincy Antipas,Zimbabwe,Zimbabwe,Attack,DK1,,False,900000.0
+83910,Kalilou Traoré,Mali,Mali,Midfield,FR1,,True,1750000.0
+84481,Éder,Guinea-Bissau,Portugal,Attack,RU1,,False,8000000.0
+84700,John Ogu,Nigeria,Nigeria,Midfield,PO1,,False,1500000.0
+84878,Ladislas Douniama,Congo,Congo,Attack,FR1,,True,600000.0
+85563,Dominic Adiyiah,Ghana,Ghana,Attack,UKR1,,False,1000000.0
+85585,John Boye,Ghana,Ghana,Defender,FR1,,True,2500000.0
+85776,Nilson,Cape Verde,Cape Verde,Defender,PO1,,False,400000.0
+85834,Johanna Omolo,Kenya,Kenya,Midfield,TR1,,False,650000.0
+85842,Sami,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,3000000.0
+85866,Roussel Ngankam,Cameroon,Germany,Attack,L1,,True,250000.0
+85896,Insa Sylla,Senegal,Senegal,Midfield,TR1,,False,200000.0
+86106,Davy Claude Angan,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,,False,2000000.0
+86204,Stephen Sama,Cameroon,Germany,Defender,NL1,,False,350000.0
+86612,Jerry Akaminko,Ghana,Ghana,Defender,TR1,,False,5000000.0
+86614,Severin Bikoko,Cameroon,Cameroon,Attack,TR1,,False,1200000.0
+86620,Marc Kibong Mbamba,Cameroon,Cameroon,Midfield,TR1,,False,800000.0
+86876,Ovidy Karuru,Zimbabwe,Zimbabwe,Attack,BE1,,False,750000.0
+87143,Donald Djousse,Cameroon,Cameroon,Attack,PO1,,False,525000.0
+87854,Fredy,Angola,Angola,Midfield,PO1,18.767967145790553,False,1500000.0
+87864,Mohamed Achraf Khalfaoui,Tunisia,Tunisia,Midfield,UKR1,,False,300000.0
+88239,Enoch Kofi Adu,Ghana,Ghana,Midfield,TR1,,False,2000000.0
+88242,Daniel Adejo,Nigeria,Nigeria,Defender,GR1,24.982888432580424,True,1000000.0
+88712,Rodney Strasser,Sierra Leone,Sierra Leone,Midfield,IT1,,True,2500000.0
+89461,Samba Sow,Mali,Mali,Midfield,FR1,,True,2500000.0
+89584,Manassé Enza-Yamissi,Central African Rep.,Central African Republic,Defender,PO1,,False,1400000.0
+90660,Héldon,Cape Verde,Cape Verde,Attack,PO1,,False,3300000.0
+91225,Kim Ojo,Nigeria,Nigeria,Attack,DK1,,False,1800000.0
+91233,Tonia Tisdell,Liberia,Liberia,Attack,TR1,,False,1700000.0
+91384,Adama François,Senegal,Senegal,Defender,PO1,,False,900000.0
+92158,Abeiku Quansah,Ghana,Ghana,Midfield,UKR1,,False,500000.0
+92944,Mohamed Aidara,Senegal,Senegal,Midfield,BE1,,False,450000.0
+93056,Emmanuel Frimpong,Ghana,Ghana,Midfield,RU1,,False,2000000.0
+93670,Olivier Boumal,Cameroon,Cameroon,Attack,GR1,,False,1000000.0
+93687,Mohammed Diarra,Guinea,Guinea,Midfield,DK1,,False,400000.0
+93690,Brice Dja Djedje,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,4500000.0
+93736,Ousmane N'Diaye,Senegal,Senegal,Defender,TR1,,False,900000.0
+93739,Cédric N'Koum,Cameroon,Cameroon,Attack,DK1,,False,250000.0
+93764,Malick Seck,Senegal,Senegal,Attack,FR1,,True,100000.0
+94180,Valdinho,Angola,Angola,Attack,PO1,,False,250000.0
+94298,Mamoutou N'Diaye,Mali,Mali,Midfield,BE1,,False,1000000.0
+95336,Hervé Lybohy,Côte d'Ivoire,Niger,Defender,FR1,,True,500000.0
+95431,Adama Guira,Burkina Faso,Burkina Faso,Midfield,DK1,,False,500000.0
+95870,Toni Silva,Guinea-Bissau,Guinea-Bissau,Attack,GR1,,False,1500000.0
+96227,Ilombe Mboyo,DR Congo,Belgium,Attack,BE1,,False,5000000.0
+97166,Aboubakar Oumarou,Cameroon,Cameroon,Attack,BE1,,False,2000000.0
+98078,Abraham Kudemor,Ghana,Ghana,Midfield,BE1,,False,600000.0
+98195,Wilfred Moke,DR Congo,DR Congo,Midfield,TR1,,False,1000000.0
+98320,Kalidou Yero,Senegal,Senegal,Attack,PO1,,False,800000.0
+98502,Liban Abdi,Somalia,Norway,Midfield,TR1,,False,1000000.0
+99327,Isaac Cofie,Ghana,Ghana,Midfield,TR1,,False,3000000.0
+99946,Mohamed Camara,Guinea,Guinea,Attack,FR1,,True,150000.0
+100131,William Carvalho,Angola,Portugal,Midfield,PO1,19.23066392881588,True,30000000.0
+100240,Djamal,Libya,Libya,Midfield,PO1,,False,4500000.0
+100722,Lago Júnior,Côte d'Ivoire,Cote d'Ivoire,Attack,ES1,,True,4000000.0
+101088,Kennedy Nwanganga,Nigeria,Nigeria,Midfield,BE1,,False,800000.0
+101133,Kassim Doumbia,Mali,Mali,Defender,BE1,,False,400000.0
+101201,Igor Vetokele,Angola,Angola,Attack,BE1,,False,2500000.0
+101425,Amadou Samb,Senegal,Senegal,Attack,IT1,,True,275000.0
+102040,Delphin Tshiembe,DR Congo,Denmark,Defender,SC1,,False,400000.0
+102043,Sly,Nigeria,Nigeria,Attack,RU1,,False,4500000.0
+102192,Luis Pedro Cavanda,Angola,Belgium,Defender,BE1,,False,3750000.0
+102249,Maxwell Acosty,Ghana,Ghana,Attack,IT1,,True,1500000.0
+103284,Dieumerci Ndongala,DR Congo,DR Congo,Attack,TR1,,False,3000000.0
+104331,Lukman Haruna,Nigeria,Nigeria,Midfield,RU1,,False,5000000.0
+104941,Gedo,Egypt,Egypt,Attack,GB1,,True,2000000.0
+104946,Ouka,Egypt,Egypt,Defender,BE1,,False,700000.0
+105092,Cofie Bekoe,Ghana,Ghana,Attack,BE1,,False,350000.0
+105352,Christophe Diandy,Senegal,Senegal,Midfield,BE1,,False,1200000.0
+105362,Adolphe Teikeu,Cameroon,Cameroon,Defender,TR1,,False,900000.0
+106014,Evrard Zag,Côte d'Ivoire,Cote d'Ivoire,Midfield,PO1,,False,300000.0
+106181,Jacques Zoua,Cameroon,Cameroon,Attack,FR1,,True,2000000.0
+106306,Samuel Inkoom,Ghana,Ghana,Defender,TR1,,False,4500000.0
+106605,Mostafa Shebeita,Egypt,Egypt,Midfield,BE1,,False,400000.0
+106837,Abdoulaye Ba,Senegal,Senegal,Defender,PO1,,False,3000000.0
+108104,Ibrahim Ayew,Ghana,Ghana,Defender,BE1,,False,700000.0
+108484,Emmanuel Badu,Ghana,Ghana,Midfield,IT1,,True,6000000.0
+108601,Kamohelo Mokotjo,South Africa,South Africa,Midfield,NL1,,False,4000000.0
+108636,Nosa Igiebor,Nigeria,Nigeria,Midfield,TR1,,False,2000000.0
+108830,Aymen Abdennour,Tunisia,Tunisia,Defender,TR1,,False,10000000.0
+108831,Khalil Chemmam,Tunisia,Tunisia,Defender,PO1,,False,1000000.0
+109060,Alain Mendy,Senegal,Senegal,Midfield,BE1,,False,200000.0
+109881,Thulani Serero,South Africa,South Africa,Midfield,NL1,,False,4000000.0
+109974,Guy-Michel Landel,Guinea,Guinea,Midfield,TR1,,False,1500000.0
+110000,Idrissa Sylla,Guinea,Guinea,Attack,BE1,,False,2500000.0
+110082,Darren Keet,South Africa,South Africa,Goalkeeper,BE1,,False,1200000.0
+110622,Jonathan Mensah,Ghana,Ghana,Defender,RU1,,False,1750000.0
+111005,Frédéric Bulot,Gabon,Gabon,Attack,FR1,,True,2500000.0
+111039,Ishak Belfodil,Algeria,Algeria,Attack,SER1,,False,15000000.0
+111494,John Tshibumbu,DR Congo,DR Congo,Attack,FR1,,True,700000.0
+111524,Ahmed Hegazy,Egypt,Egypt,Defender,IT1,21.43189596167009,True,8000000.0
+111627,Ryan Mendes,Cape Verde,Cape Verde,Attack,FR1,19.477070499657767,True,3500000.0
+111995,Hamza Younes,Tunisia,Tunisia,Attack,GR1,,False,2500000.0
+112578,John Chibuike,Nigeria,Nigeria,Attack,TR1,,False,3600000.0
+113938,Dany Nounkeu,Cameroon,Cameroon,Defender,TR1,,False,6000000.0
+116461,Issa Ndoye,Senegal,Senegal,Goalkeeper,L1,,True,500000.0
+118008,Patrick Ekeng,Cameroon,Cameroon,Midfield,ES1,,True,800000.0
+118078,Dickson Nwakaeme,Nigeria,Nigeria,Attack,FR1,,True,700000.0
+118309,Amido Baldé,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,2000000.0
+118324,Zezinho,Guinea-Bissau,Guinea-Bissau,Midfield,GR1,,False,2000000.0
+118538,Andile Jali,South Africa,South Africa,Midfield,BE1,,False,2000000.0
+118940,Ishmael Yartey,Ghana,Ghana,Attack,FR1,,True,2000000.0
+120170,Soufian Akouili,Morocco,Morocco,Defender,NL1,,False,400000.0
+120610,Diafra Sakho,Senegal,Senegal,Attack,FR1,,True,12000000.0
+120630,Emmanuel Emenike,Nigeria,Nigeria,Attack,GR1,,False,16000000.0
+121406,Abdisalam Ibrahim,Somalia,Norway,Midfield,GR1,,False,1200000.0
+121410,Alex Nimely,Liberia,Liberia,Attack,GB1,,True,400000.0
+122374,Iheb Mbarki,Tunisia,Tunisia,Defender,FR1,,True,900000.0
+122498,Siaka Bamba,Côte d'Ivoire,Cote d'Ivoire,Midfield,PO1,,False,1100000.0
+122635,Issam Jebali,Tunisia,Tunisia,Attack,SE1,23.12662559890486,False,1000000.0
+122637,Ameth Fall,Senegal,Senegal,Attack,IT1,,True,300000.0
+122980,Ali Gabr,Egypt,Egypt,Defender,GB1,,True,1500000.0
+123021,François Moubandje,Cameroon,Switzerland,Defender,TR1,,False,3000000.0
+123145,Mustapha Dumbuya,Sierra Leone,Sierra Leone,Defender,SC1,,False,250000.0
+123305,Djakaridja Koné,Côte d'Ivoire,Burkina Faso,Midfield,TR1,,False,2000000.0
+123639,May Mahlangu,South Africa,South Africa,Midfield,BE1,,False,2500000.0
+123921,Mourad Satli,Algeria,Algeria,Defender,BE1,,False,1000000.0
+124550,Ola John,Liberia,Netherlands,Attack,NL1,,False,12000000.0
+124902,Khouma Babacar,Senegal,Senegal,Attack,IT1,16.290212183436,True,9000000.0
+125032,Ifeanyi Onyilo,Nigeria,Nigeria,Attack,GR1,,False,750000.0
+125611,Mohamed Traoré,Guinea,Guinea,Defender,IT1,,True,125000.0
+125868,Pape Souaré,Senegal,Senegal,Defender,FR1,19.069130732375086,True,6500000.0
+126540,Samuel Umtiti,Cameroon,France,Defender,FR1,18.130047912388775,True,70000000.0
+126542,Mohamed Yattara,Guinea,Guinea,Attack,BE1,,False,1750000.0
+126660,Sidy Sagna,Senegal,Senegal,Midfield,FR1,,True,500000.0
+126665,Idrissa Gueye,Senegal,Senegal,Midfield,FR1,20.761122518822724,True,30000000.0
+126666,Sammy Ndjock,Cameroon,Cameroon,Goalkeeper,TR1,,False,1000000.0
+126924,Guy N'Gosso,Cameroon,Cameroon,Midfield,FR1,,True,300000.0
+127031,Pierre Sagna,Senegal,Senegal,Defender,PO1,,False,800000.0
+127032,Serge Aurier,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,17.516769336071185,True,20000000.0
+127074,Petrus Boumal,Cameroon,Cameroon,Midfield,RU1,,False,1800000.0
+127144,Alexander N'Doumbou,Gabon,Gabon,Midfield,FR1,,True,375000.0
+127169,Geraldo,Angola,Angola,Attack,TR1,,False,600000.0
+127610,Mexer,Mozambique,Mozambique,Defender,PO1,,False,6000000.0
+127706,Hossam Hassan,Egypt,Egypt,Midfield,PO1,,False,250000.0
+127766,Yaya Banana,Cameroon,Cameroon,Defender,GR1,,False,1500000.0
+127768,Raheem Lawal,Nigeria,Nigeria,Midfield,TR1,,False,3000000.0
+127769,Nwankwo Obiora,Nigeria,Nigeria,Midfield,PO1,,False,1000000.0
+127770,Nurudeen Orelesi,Nigeria,Nigeria,Midfield,UKR1,,False,500000.0
+127772,King Osanga,Nigeria,Nigeria,Attack,FR1,,True,750000.0
+127774,Harmony Ikande,Nigeria,Nigeria,Midfield,UKR1,,False,400000.0
+127992,Daniel Addo,Ghana,Ghana,Defender,UKR1,,False,600000.0
+128897,Saido Berahino,Burundi,Burundi,Attack,BE1,,False,15000000.0
+128900,Nathaniel Chalobah,Sierra Leone,England,Midfield,GB1,,True,7000000.0
+129085,Jores Okore,Côte d'Ivoire,Denmark,Defender,DK1,,False,5500000.0
+129363,Siyanda Xulu,South Africa,South Africa,Defender,RU1,,False,1500000.0
+129386,Zouhair Feddal,Morocco,Morocco,Defender,TR1,,False,6000000.0
+129679,Cheick Doukouré,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,17.801505817932924,True,1600000.0
+130119,Yaya Soumahoro,Côte d'Ivoire,Cote d'Ivoire,Attack,BE1,,False,1200000.0
+130354,Nnamdi Oduamadi,Nigeria,Nigeria,Attack,IT1,,True,800000.0
+130382,Jerry Mbakogu,Nigeria,Nigeria,Attack,GR1,,False,3000000.0
+130427,Islam Feruz,Somalia,Scotland,Attack,BE1,,False,700000.0
+130940,Idris Mandiang,Senegal,Senegal,Midfield,PO1,,False,700000.0
+130964,Boubacar Fofana,Guinea,Guinea,Midfield,PO1,,False,600000.0
+131664,Abdul Ajagun,Nigeria,Nigeria,Midfield,BE1,,False,1500000.0
+131667,Ramon Azeez,Nigeria,Nigeria,Midfield,ES1,,True,3000000.0
+131708,Kenneth Omeruo,Nigeria,Nigeria,Defender,GB1,18.2258726899384,True,5000000.0
+131709,Ogenyi Onazi,Nigeria,Nigeria,Midfield,DK1,,False,7000000.0
+131918,Ziri Hammar,Algeria,Algeria,Attack,TR1,,False,500000.0
+131996,Bertrand Traoré,Burkina Faso,Burkina Faso,Attack,GB1,18.321697467488022,True,20000000.0
+132052,Victor Nikiema,Côte d'Ivoire,Burkina Faso,Midfield,PO1,,False,400000.0
+132056,Fadil Sido,Burkina Faso,Burkina Faso,Midfield,FR1,,True,250000.0
+133235,Mory-Fallo Keïta,Guinea,Guinea,Attack,BE1,,False,100000.0
+134400,Kadú,Angola,Angola,Goalkeeper,PO1,,False,1000000.0
+134497,Ibrahima Balde,Senegal,Senegal,Attack,TR1,,False,5500000.0
+134602,Zé Luís,Cape Verde,Cape Verde,Attack,PO1,18.43394934976044,False,10000000.0
+134629,Mohamed Ali Yaakoubi,Tunisia,Tunisia,Defender,TR1,,False,600000.0
+134695,Bedi Mbenza,DR Congo,DR Congo,Midfield,BE1,,False,500000.0
+135173,Michael Uchebo,Nigeria,Nigeria,Attack,PO1,,False,800000.0
+136515,Kenny Otigba,Nigeria,Hungary,Defender,TR1,,False,1500000.0
+136610,Papy Djilobodji,Senegal,Senegal,Defender,FR1,21.09240246406571,True,6500000.0
+136746,Steve Beleck,Cameroon,Cameroon,Attack,IT1,,True,1500000.0
+137162,Cedrick,DR Congo,DR Congo,Attack,ES1,,True,2000000.0
+137192,Zainadine,Mozambique,Mozambique,Defender,PO1,,False,2000000.0
+137293,Abdou Dampha,Gambia,The Gambia,Midfield,FR1,,True,400000.0
+137438,Sadio Diallo,Guinea,Guinea,Midfield,TR1,,False,2500000.0
+138409,Joseph Boum,Cameroon,Cameroon,Defender,TR1,,False,1800000.0
+138410,Pape Camara,Senegal,Senegal,Midfield,FR1,,True,1250000.0
+138812,Ibrahima Conté,Guinea,Guinea,Midfield,BE1,,False,3000000.0
+138949,Mohamed Larbi,Tunisia,Tunisia,Midfield,FR1,,True,1250000.0
+139167,Joseph Agyriba,Ghana,Ghana,Midfield,GR1,,False,400000.0
+139173,Achraf Lazaar,Morocco,Morocco,Defender,PO1,,False,3000000.0
+139286,Férébory Doré,Congo,Congo,Attack,FR1,,True,1200000.0
+139396,Bruma,Guinea-Bissau,Portugal,Attack,PO1,18.28336755646817,True,12500000.0
+139668,Amessan,Côte d'Ivoire,Cote d'Ivoire,Attack,PO1,,False,300000.0
+139881,Lehlogonolo Masalesa,South Africa,South Africa,Midfield,GR1,,False,400000.0
+140160,Ericson,Cape Verde,Cape Verde,Midfield,PO1,,False,450000.0
+140205,Bernie Ibini-Isei,Nigeria,Australia,Attack,BE1,,False,750000.0
+140446,Rilwan Hassan,Nigeria,Nigeria,Attack,DK1,,False,800000.0
+140497,Florentin Pogba,Guinea,Guinea,Defender,TR1,,False,4500000.0
+140561,Michael Odibe,Nigeria,Nigeria,Defender,UKR1,,False,1500000.0
+140597,Franck Etoundi,Cameroon,Cameroon,Attack,TR1,,False,1750000.0
+140686,Amadaiya Rennie,Liberia,Liberia,Attack,TR1,,False,250000.0
+141050,Danilo Pereira,Guinea-Bissau,Portugal,Defender,IT1,18.809034907597535,True,30000000.0
+141224,Mohamed Ibrahim,Egypt,Egypt,Midfield,PO1,,False,600000.0
+141329,Akeem Latifu,Nigeria,Nigeria,Defender,UKR1,,False,400000.0
+141563,Aziz Deen-Conteh,Sierra Leone,Sierra Leone,Defender,GR1,,False,150000.0
+141761,Cheick Touré,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,,True,250000.0
+141796,Gerard Gohou,Côte d'Ivoire,Rwanda,Attack,TR1,,False,2500000.0
+141828,Kara Mbodj,Senegal,Senegal,Defender,FR1,,True,7000000.0
+142281,Anthony Ujah,Nigeria,Nigeria,Attack,L1,,True,5500000.0
+143622,Reuben Gabriel,Nigeria,Nigeria,Midfield,PO1,,False,650000.0
+145416,Junior Tallo,Côte d'Ivoire,Cote d'Ivoire,Attack,PO1,,False,2000000.0
+145581,Afriyie Acquah,Ghana,Ghana,Midfield,TR1,,False,3000000.0
+145988,Wilfried Zaha,Côte d'Ivoire,Cote d'Ivoire,Attack,GB1,17.637234770704996,True,55000000.0
+146071,Peter Suswam,Nigeria,Nigeria,Defender,PO1,,False,1000000.0
+146596,Amidu Salifu,Ghana,Ghana,Midfield,IT1,,True,1500000.0
+146721,Nyasha Mushekwi,Zimbabwe,Zimbabwe,Attack,BE1,,False,3000000.0
+146805,Majeed Waris,Ghana,Ghana,Attack,FR1,,True,5000000.0
+147031,Joel Untersee,South Africa,Switzerland,Defender,IT1,,True,1200000.0
+147051,Yvon Mvogo,Cameroon,Switzerland,Goalkeeper,C1,17.06776180698152,True,4500000.0
+147487,Vincent Aboubakar,Cameroon,Cameroon,Attack,FR1,18.439425051334702,True,18000000.0
+147602,Kwame Nsor,Ghana,Ghana,Attack,FR1,,True,600000.0
+148455,Mohamed Salah,Egypt,Egypt,Attack,C1,20.043805612594113,True,150000000.0
+148489,Mikel Agu,Nigeria,Nigeria,Midfield,PO1,,False,3000000.0
+148955,Paul-Georges Ntep,Cameroon,Cameroon,Attack,PO1,,False,10000000.0
+149265,Paterson Chato,DR Congo,Germany,Midfield,L1,,True,450000.0
+149412,Ahmed Sassi,Tunisia,Tunisia,Midfield,L1,,True,800000.0
+149444,Saliou Ciss,Senegal,Senegal,Defender,FR1,,True,1500000.0
+149532,Marwan Mohsen,Egypt,Egypt,Attack,PO1,,False,1000000.0
+149654,Sancidino,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,300000.0
+150076,Ayub Masika,Kenya,Kenya,Attack,BE1,,False,1000000.0
+150846,Yoro Ly,Senegal,Senegal,Attack,PO1,,False,450000.0
+151197,Chisamba Lungu,Zambia,Zambia,Attack,TR1,,False,2500000.0
+152916,Luis Pedro,Angola,Netherlands,Defender,NL1,,False,275000.0
+153067,Junior Kabananga,DR Congo,DR Congo,Attack,BE1,,False,1800000.0
+153454,Noël Soumah,Senegal,Senegal,Defender,BE1,,False,500000.0
+154652,Merlin Tandjigora,Gabon,Gabon,Midfield,PO1,,False,400000.0
+156140,Mohamed Bangura,Sierra Leone,Sierra Leone,Attack,SC1,,False,2500000.0
+157003,Abdul-Aziz Tetteh,Ghana,Ghana,Midfield,TR1,,False,2500000.0
+157058,Ibrahim Sissoko,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,1750000.0
+157160,Frank Acheampong,Ghana,Ghana,Attack,BE1,,False,7500000.0
+157166,Sidy Koné,Mali,Mali,Midfield,FR1,,True,600000.0
+157387,Anthony D'Alberto,DR Congo,Belgium,Defender,DK1,,False,600000.0
+157884,Rambé,Cape Verde,Cape Verde,Attack,PO1,,False,400000.0
+158380,Abel Camará,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,1000000.0
+158490,Mamadou Ba,Senegal,Senegal,Goalkeeper,PO1,,False,200000.0
+158516,Gegé,Cape Verde,Cape Verde,Defender,PO1,,False,1400000.0
+158697,Gaël Bigirimana,Burundi,Burundi,Midfield,SC1,,False,3000000.0
+159553,Sofiane Moussa,Tunisia,Tunisia,Attack,SC1,,False,400000.0
+160172,Zakaria M'Sila,Morocco,Morocco,Midfield,BE1,,False,300000.0
+160348,Mesca,Guinea-Bissau,Guinea-Bissau,Midfield,GB1,,True,800000.0
+160434,Lebogang Manyama,South Africa,South Africa,Midfield,TR1,,False,800000.0
+160438,Mohamed Elneny,Egypt,Egypt,Midfield,C1,20.553045859000683,True,11000000.0
+160910,Mahamadou N'Diaye,Senegal,Mali,Defender,FR1,,True,1500000.0
+161137,Eddi Gomes,Guinea-Bissau,Guinea-Bissau,Defender,DK1,,False,850000.0
+161327,Kamal Issah,Ghana,Ghana,Midfield,TR1,,False,650000.0
+162395,Essaïd Belkalem,Algeria,Algeria,Defender,GB1,,True,2500000.0
+162427,Idrissa Coulibaly,Mali,Mali,Defender,PO1,,False,600000.0
+162567,William Jebor,Liberia,Liberia,Attack,PO1,,False,400000.0
+163053,Mame Thiam,Senegal,Senegal,Attack,IT1,19.72347707049966,True,3200000.0
+163568,Alfred Gomis,Senegal,Senegal,Goalkeeper,IT1,18.819986310746064,True,9000000.0
+163663,Wilfried Kanon,Côte d'Ivoire,Cote d'Ivoire,Defender,NL1,,False,2500000.0
+164478,Mohammed Abu,Ghana,Ghana,Midfield,ES1,,True,1250000.0
+164487,Fegor Ogude,Nigeria,Nigeria,Midfield,RU1,,False,1000000.0
+164735,Paul Keita,Senegal,Senegal,Midfield,BE1,,False,700000.0
+164914,Hervaine Moukam,Cameroon,France,Attack,GR1,,False,350000.0
+165975,Jody Lukoki,DR Congo,DR Congo,Attack,TR1,,False,3000000.0
+166470,Hilaire Momi,Central African Rep.,Central African Republic,Attack,BE1,,False,450000.0
+166647,Armand Ella,Cameroon,Cameroon,Attack,UKR1,,False,200000.0
+166662,Macky Bagnack,Cameroon,Cameroon,Defender,SER1,,False,1300000.0
+166666,Jean Marie Dongou,Cameroon,Cameroon,Attack,ES1,,True,2000000.0
+166683,Mamadou Sylla,Senegal,Senegal,Attack,ES1,21.281314168377822,True,3000000.0
+167204,Edivândio,Cape Verde,Cape Verde,Attack,PO1,,False,400000.0
+167216,Kuca,Cape Verde,Cape Verde,Attack,PO1,,False,1000000.0
+168125,Kay,Cape Verde,Cape Verde,Defender,PO1,,False,600000.0
+168156,Boli Bolingoli,DR Congo,Belgium,Defender,BE1,18.001368925393567,False,3500000.0
+168211,Seyi Adeleke,Nigeria,Nigeria,Midfield,IT1,,True,100000.0
+168213,Salam Dene,Burkina Faso,Burkina Faso,Attack,IT1,,True,50000.0
+168330,Moussa M'Bow,Senegal,Senegal,Defender,FR1,,True,150000.0
+168337,Ahmed Musa,Nigeria,Nigeria,Attack,NL1,17.963039014373717,True,18000000.0
+168346,Nana Welbeck,Ghana,Ghana,Midfield,DK1,,False,350000.0
+168536,Alhassan Wakaso,Ghana,Ghana,Midfield,PO1,,False,3000000.0
+168683,Forbes,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,400000.0
+170485,Yanick Aguemon,Benin,Benin,Attack,BE1,,False,750000.0
+170495,Ismael Diomande,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,2500000.0
+170767,André Poko,Gabon,Gabon,Midfield,KR1,,False,2500000.0
+170854,Sebastien Ibeagha,Nigeria,United States,Defender,DK1,22.028747433264886,False,600000.0
+170919,Prince Segbefia,Togo,Togo,Midfield,TR1,,False,1000000.0
+170934,Mario Lemina,Gabon,Gabon,Midfield,FR1,19.381245722108144,True,15000000.0
+170957,Stéphan Raheriharimanana,Madagascar,Madagascar,Midfield,FR1,,True,200000.0
+170994,Yrondu Musavu-King,Gabon,Gabon,Defender,IT1,,True,800000.0
+171165,Mamadou Koné,Côte d'Ivoire,Cote d'Ivoire,Attack,BE1,,False,900000.0
+172338,Masahudu Alhassan,Ghana,Ghana,Defender,IT1,,True,2000000.0
+173131,Mahmoud Ezzat,Egypt,Egypt,Defender,PO1,,False,400000.0
+173468,Khalifa Jabbie,Sierra Leone,Sierra Leone,Midfield,TR1,,False,600000.0
+173656,Sékou Sanogo,Côte d'Ivoire,Cote d'Ivoire,Midfield,SER1,,False,
+173835,Esmaël Gonçalves,Guinea-Bissau,Guinea-Bissau,Attack,FR1,20.016427104722794,True,1500000.0
+173900,Hélder Costa,Angola,Angola,Attack,ES1,21.018480492813143,True,15000000.0
+174706,Jonathan Zongo,Burkina Faso,Burkina Faso,Attack,ES1,,True,1800000.0
+174733,Omar Colley,Gambia,The Gambia,Defender,SE1,22.187542778918548,True,8000000.0
+174842,El Arbi Hillel Soudani,Algeria,Algeria,Attack,GR1,,False,6000000.0
+174915,Islam Slimani,Algeria,Algeria,Attack,PO1,25.138945927446954,True,25000000.0
+174984,Teteh Bangura,Sierra Leone,Sierra Leone,Attack,TR1,,False,3200000.0
+175738,Henoc Mukendi,DR Congo,England,Attack,SC1,,False,50000.0
+175988,Anthony Nwakaeme,Nigeria,Nigeria,Attack,RO1,21.27857631759069,False,5500000.0
+176072,Kahraba,Egypt,Egypt,Attack,TR1,,False,2300000.0
+176556,Ibrahima Diédhiou,Senegal,Senegal,Defender,BE1,,False,350000.0
+176562,Roger Gomis,Senegal,Senegal,Midfield,UKR1,,False,200000.0
+176570,Ibrahima Ndiaye,Senegal,Senegal,Attack,SER1,,False,1000000.0
+176573,Babacar Niasse,Senegal,Mauritania,Goalkeeper,PO1,,False,650000.0
+177185,Souleymane Coulibaly,Côte d'Ivoire,Cote d'Ivoire,Attack,SC1,,False,800000.0
+177321,Abdul Razak,Côte d'Ivoire,Cote d'Ivoire,Midfield,GR1,,False,1000000.0
+177688,Michel Babatunde,Nigeria,Nigeria,Midfield,UKR1,,False,1200000.0
+177960,Hamza Barry,Gambia,The Gambia,Midfield,KR1,21.883641341546884,False,1500000.0
+177964,Yusupha Njie,Gambia,The Gambia,Attack,PO1,23.340177960301162,False,1500000.0
+178019,Abdoulaye Keita,Mali,Mali,Midfield,GR1,,False,600000.0
+178024,Famoussa Kone,Mali,Mali,Attack,TR1,,False,800000.0
+178313,Jean-Eudes Aholou,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,22.82819986310746,True,10000000.0
+178314,Victorien Angban,Côte d'Ivoire,Cote d'Ivoire,Midfield,BE1,18.78713210130048,True,4000000.0
+178322,Jean Evrard Kouassi,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,,False,3000000.0
+178329,Jean Thome,Côte d'Ivoire,Cote d'Ivoire,Defender,DK1,,False,100000.0
+178342,Abdoul Kaboré,Burkina Faso,Burkina Faso,Midfield,FR1,,True,400000.0
+178349,Sana Zaniou,Burkina Faso,Burkina Faso,Attack,FR1,,True,200000.0
+178608,Jean-Jacques Bougouhi,Côte d'Ivoire,Cote d'Ivoire,Attack,RU1,,False,300000.0
+179350,Nii Plange,Ghana,Burkina Faso,Attack,PO1,,False,1400000.0
+179408,Cheick Diarra,Mali,Mali,Attack,FR1,,True,1000000.0
+179481,Michael Olaitan,Nigeria,Nigeria,Attack,GR1,,False,3000000.0
+179624,Abayomi Seun,Nigeria,Nigeria,Attack,UKR1,,False,400000.0
+179838,Vajebah Sakor,Liberia,Norway,Midfield,IT1,19.184120465434635,True,500000.0
+181417,Ehiosun Ekigho,Nigeria,Nigeria,Attack,TR1,,False,1000000.0
+181791,Jason Adesanya,Nigeria,Belgium,Attack,BE1,,False,500000.0
+182200,Emmanuel Okwi,Uganda,Uganda,Attack,DK1,,False,300000.0
+182201,Ally Samatta,Tanzania,Tanzania,Attack,BE1,23.09924709103354,True,12000000.0
+182312,Pape Sané,Senegal,Senegal,Attack,FR1,,True,1000000.0
+182573,Yassin Ayoub,Morocco,Morocco,Midfield,NL1,18.321697467488022,False,5500000.0
+182882,Franck Bambock,Cameroon,France,Midfield,ES1,20.27378507871321,True,900000.0
+182894,Jean-Philippe Gbamin,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,17.765913757700204,True,30000000.0
+182956,Yaya Sané,Senegal,Senegal,Defender,BE1,,False,1000000.0
+182962,Boubacar Sylla,Mali,Mali,Defender,FR1,,True,150000.0
+182963,Lass Bangoura,Guinea,Guinea,Attack,GR1,,False,4000000.0
+183204,Yacine Si Salem,Algeria,France,Attack,PO1,,False,200000.0
+183744,Jean Alassane Mendy,Senegal,Norway,Attack,SC1,,False,300000.0
+184310,Inters Gui,Côte d'Ivoire,Cote d'Ivoire,Midfield,PO1,,False,400000.0
+184816,Ahmed Hassan,Egypt,Egypt,Attack,PO1,19.32375085557837,True,5000000.0
+184894,Alfred Duncan,Ghana,Ghana,Midfield,IT1,19.310061601642712,True,18000000.0
+184915,Edgar Salli,Cameroon,Cameroon,Attack,L1,,True,900000.0
+184917,Serge Leuko,Cameroon,Cameroon,Defender,BE1,,False,400000.0
+184921,Franck Ohandza,Cameroon,Cameroon,Attack,L1,,True,1800000.0
+184922,Ambroise Oyongo,Cameroon,Cameroon,Defender,FR1,,True,4000000.0
+184928,Joel Tagueu,Cameroon,Cameroon,Attack,PO1,,False,2500000.0
+184930,Mohammed Aliyu,Nigeria,Nigeria,Defender,UKR1,,False,200000.0
+184932,Gbenga Arokoyo,Nigeria,Nigeria,Defender,TR1,,False,1800000.0
+184935,Kalifa Coulibaly,Mali,Mali,Attack,FR1,,True,5000000.0
+184948,Uche Nwofor,Nigeria,Nigeria,Attack,PO1,,False,1000000.0
+184953,Chidi Osuchukwu,Nigeria,Nigeria,Midfield,PO1,,False,500000.0
+184961,Kalifa Traoré,Mali,Mali,Defender,FR1,,True,400000.0
+185237,Saleh Gomaa,Egypt,Egypt,Midfield,PO1,,False,1500000.0
+185465,Darren Holden,South Africa,South Africa,Defender,SC1,,False,50000.0
+186172,Britt Assombalonga,DR Congo,DR Congo,Attack,GB1,18.56536618754278,True,12000000.0
+186176,Ibra Sekajja,Uganda,Uganda,Attack,SC1,,False,75000.0
+186477,Herbert Bockhorn,Uganda,Germany,Defender,L1,,True,800000.0
+186644,Mohamed Elyounoussi,Morocco,Norway,Attack,NO1,16.410677618069816,True,15000000.0
+186997,Christian Atsu,Ghana,Ghana,Attack,TR1,,False,6000000.0
+187015,Babacar Sarr,Senegal,Senegal,Midfield,RU1,,False,1200000.0
+187324,Boubacar Diallo,Guinea,Belgium,Attack,BE1,,False,25000.0
+187400,Franck Mawuena,Togo,Togo,Attack,BE1,,False,100000.0
+187622,Kwame Karikari,Ghana,Ghana,Attack,UKR1,,False,1250000.0
+187744,Ayanda Patosi,South Africa,South Africa,Midfield,BE1,,False,2200000.0
+188651,Patrick Twumasi,Ghana,Ghana,Attack,RU1,19.718001368925393,True,3000000.0
+188669,Sérgio Marakis,South Africa,Portugal,Midfield,PO1,,False,500000.0
+189070,Modou Barrow,Gambia,The Gambia,Attack,SE1,19.21697467488022,True,3000000.0
+189487,Rashade Sido,Burkina Faso,Burkina Faso,Attack,FR1,,True,
+189553,Mavis Tchibota,Congo,Congo,Attack,RU1,,False,
+191056,Brice Samba,Congo,France,Goalkeeper,FR1,17.182751540041068,True,15000000.0
+191284,Jonas Mendes,Guinea-Bissau,Guinea-Bissau,Goalkeeper,PO1,,False,500000.0
+191813,Tijane,Guinea-Bissau,Portugal,Attack,PO1,,False,200000.0
+191987,Edgar Ié,Guinea-Bissau,Guinea-Bissau,Defender,PO1,22.67214236824093,True,7500000.0
+192035,Uche Kalu,Nigeria,Nigeria,Attack,TR1,,False,750000.0
+192294,Mohamed Gouaida,Tunisia,Tunisia,Midfield,L1,,True,800000.0
+192540,Papa Demba Camara,Senegal,Senegal,Goalkeeper,FR1,,True,400000.0
+192774,Moussa Konaté,Senegal,Senegal,Attack,TR1,,False,9000000.0
+192801,Dzon Delarge,Congo,Congo,Attack,TR1,,False,2000000.0
+192855,Mehdi Khalil,Côte d'Ivoire,Lebanon,Goalkeeper,SE1,19.865845311430526,False,300000.0
+193069,Abdulwaheed Afolabi,Nigeria,Nigeria,Attack,RU1,,False,200000.0
+193584,Abdoulaye Sané,Senegal,Senegal,Attack,FR1,,True,950000.0
+193994,Yves Baraye,Senegal,Senegal,Attack,PO1,,False,800000.0
+194129,Oke Akpoveta,Nigeria,Nigeria,Attack,DK1,,False,300000.0
+194549,Simy,Nigeria,Nigeria,Attack,PO1,19.148528405201915,True,8000000.0
+195072,Princewill Okachi,Nigeria,Nigeria,Midfield,GR1,,False,500000.0
+195290,Nii Nortey Ashong,Ghana,Ghana,Defender,IT1,,True,400000.0
+195554,Pa Dibba,Gambia,The Gambia,Attack,TR1,,False,600000.0
+195810,Bastos,Angola,Angola,Defender,RU1,22.29158110882957,True,8000000.0
+195840,Lincoln Zvasiya,Zimbabwe,Zimbabwe,Defender,GR1,,False,250000.0
+196238,Emmanuel Okoye,Nigeria,Nigeria,Attack,GR1,,False,350000.0
+196240,Mathias Pogba,Guinea,Guinea,Attack,SC1,,False,250000.0
+196721,Yannick Loemba,Congo,Congo,Attack,BE1,,False,400000.0
+196860,Jordan Botaka,DR Congo,DR Congo,Attack,NL1,,False,2400000.0
+197149,Nivaldo,Cape Verde,Cape Verde,Defender,PO1,,False,1000000.0
+197157,Gerso,Guinea-Bissau,Guinea-Bissau,Attack,PO1,19.351129363449694,False,1750000.0
+197210,Ibrahim Obayomi,Nigeria,Nigeria,Attack,PO1,,False,300000.0
+197734,Alhassane Keita,Guinea,Guinea,Attack,PO1,,False,800000.0
+197852,Derick Ogbu,Nigeria,Nigeria,Attack,BE1,,False,1200000.0
+197857,Adama Ba,Mauritania,Mauritania,Midfield,GR1,,False,800000.0
+198400,Richard Boateng Welbeck,Ghana,Ghana,Midfield,ES1,,True,800000.0
+198484,Richard Ofori,Ghana,Ghana,Defender,PO1,,False,600000.0
+198495,Tokelo Rantie,South Africa,South Africa,Attack,TR1,,False,3000000.0
+198619,Nadjib Baouia,Algeria,Algeria,Attack,FR1,,True,250000.0
+198976,Abou Diop,Senegal,Senegal,Attack,IT1,,True,400000.0
+199243,Kingsley Boateng,Ghana,Italy,Attack,NL1,,False,600000.0
+199633,Raman Chibsah,Ghana,Ghana,Midfield,GR1,,False,2500000.0
+199859,Owusu-Ansah Kontor,Ghana,Ghana,Defender,GR1,,False,300000.0
+200119,Gideon Sani,Nigeria,Nigeria,Attack,TR1,,False,200000.0
+200512,Sadio Mané,Senegal,Senegal,Attack,FR1,19.72621492128679,True,150000000.0
+200985,Arnold,DR Congo,DR Congo,Attack,PO1,,False,900000.0
+201734,Mamadou Kanoute,Senegal,Senegal,Attack,IT1,,True,375000.0
+202836,Yaffa Yusupha,Gambia,The Gambia,Attack,L1,,True,100000.0
+203057,David Mbodj Mbaye,Senegal,Senegal,Defender,IT1,,True,50000.0
+203348,Chancel Mbemba,DR Congo,DR Congo,Defender,BE1,18.89664613278576,True,20000000.0
+203418,Crespo Kamara,Sierra Leone,Sierra Leone,Attack,GR1,,False,600000.0
+203518,Christian Ngando,Cameroon,Cameroon,Attack,FR1,,True,
+203761,Vital Nsimba,Angola,DR Congo,Defender,FR1,,True,2500000.0
+204023,Hassan,Nigeria,Nigeria,Midfield,PO1,,False,400000.0
+204195,Mayoro N'Doye,Senegal,Senegal,Midfield,FR1,,True,500000.0
+204585,Joseph Lopy,Senegal,Senegal,Midfield,FR1,,True,1250000.0
+205415,Mohamed Hamzaoui,Morocco,Morocco,Midfield,FR1,,True,50000.0
+205503,Ibrahim Amadou,Cameroon,France,Midfield,FR1,,True,15000000.0
+205519,Karim Coulibaly,Senegal,France,Attack,NL1,,False,500000.0
+205586,Tokmac Chol Nguen,Kenya,Norway,Attack,NO1,17.72210814510609,False,2800000.0
+206904,Momar Bangoura,Senegal,France,Midfield,UKR1,,False,200000.0
+207049,Elvio van Overbeek,Angola,Netherlands,Attack,NL1,,False,200000.0
+207715,Ibrahima Mbaye,Senegal,Senegal,Defender,IT1,,True,6500000.0
+208085,Paul Were,Kenya,Kenya,Attack,GR1,,False,300000.0
+208244,Brendan Galloway,Zimbabwe,Zimbabwe,Defender,GB1,,True,3000000.0
+208505,Stéphane Badji,Senegal,Senegal,Midfield,TR1,,False,2500000.0
+208693,Aladje,Guinea-Bissau,Portugal,Attack,IT1,,True,400000.0
+209781,Oumar Niasse,Senegal,Senegal,Attack,GB1,,True,13000000.0
+209864,Pape Dia,Senegal,Senegal,Attack,IT1,,True,75000.0
+209933,Ibrahima Seck,Senegal,Senegal,Midfield,BE1,,False,2000000.0
+209990,Djamel Eddine Benlamri,Algeria,Algeria,Defender,FR1,,True,1800000.0
+209993,Mohamed Abarhoun,Morocco,Morocco,Defender,TR1,,False,900000.0
+210009,Marwane Saadane,Morocco,Morocco,Defender,TR1,24.45448323066393,False,1100000.0
+210081,Didier Ndong,Gabon,Gabon,Midfield,TR1,,False,10000000.0
+210142,Charlie Took,Cameroon,Cameroon,Defender,ES1,,True,150000.0
+210158,Uche,Nigeria,Nigeria,Midfield,ES1,,True,300000.0
+210941,Viera Ellong,Cameroon,Equatorial Guinea,Midfield,GR1,,False,450000.0
+211325,Badou Ndiaye,Senegal,Senegal,Midfield,NO1,21.180013689253936,True,15000000.0
+211474,Ali Abdi,Tunisia,Tunisia,Defender,FR1,25.587953456536617,True,3000000.0
+211628,Mohamed Bouldini,Morocco,Morocco,Attack,PO1,,False,2500000.0
+211637,Kiki Kouyaté,Mali,Mali,Defender,FR1,21.7741273100616,True,6000000.0
+211796,Clésio Baúque,Mozambique,Mozambique,Attack,PO1,,False,600000.0
+212381,John Kamara,Sierra Leone,Sierra Leone,Midfield,GR1,,False,450000.0
+212413,Ulysse Diallo,Mali,Mali,Attack,PO1,,False,350000.0
+212415,Evans Kangwa,Zambia,Zambia,Attack,RU1,,False,1500000.0
+212420,Nathan Sinkala,Zambia,Zambia,Midfield,FR1,,True,500000.0
+212623,Thierry Zahui,Côte d'Ivoire,Cote d'Ivoire,Midfield,GR1,,False,300000.0
+212642,Leke James,Nigeria,Nigeria,Attack,TR1,,False,1200000.0
+212718,Dimitri Oberlin,Cameroon,Switzerland,Attack,L1,,True,6000000.0
+212982,Ibrahima Faye,Senegal,Senegal,Attack,PO1,,False,50000.0
+213035,Amadou Moutari,Niger,Niger,Attack,RU1,,False,1000000.0
+213351,Christian Irobiso,Nigeria,Nigeria,Attack,RO1,,False,500000.0
+213854,Cedric Gondo,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,,True,900000.0
+214007,Magique,Côte d'Ivoire,Cote d'Ivoire,Attack,PO1,,False,800000.0
+214056,Daniel Amartey,Ghana,Ghana,Defender,SE1,18.083504449007528,True,15000000.0
+214231,Babacar Diop,Senegal,Senegal,Attack,TR1,,False,200000.0
+215336,Cedric Badjeck,Cameroon,Netherlands,Attack,NL1,,False,250000.0
+215596,Sheriff Isa,Nigeria,Nigeria,Midfield,UKR1,,False,600000.0
+215840,Francisco Júnior,Guinea-Bissau,Guinea-Bissau,Midfield,RO1,,False,400000.0
+216426,Julio Tavarès,Cape Verde,Cape Verde,Attack,FR1,,True,5000000.0
+216463,Imoh Ezekiel,Nigeria,Nigeria,Attack,RO1,,False,6000000.0
+216639,Fousseni Bamba,Côte d'Ivoire,Guinea,Midfield,UKR1,,False,300000.0
+217656,Godfrey Oboabona,Nigeria,Nigeria,Defender,TR1,,False,2500000.0
+218058,Fakhreddine Ben Youssef,Tunisia,Tunisia,Attack,FR1,,True,1000000.0
+220878,Issiaga Sylla,Guinea,Guinea,Defender,FR1,18.67488021902806,True,3500000.0
+220999,Fabrice Ondoa,Cameroon,Cameroon,Goalkeeper,BE1,,False,900000.0
+221076,Bobley Anderson,Côte d'Ivoire,Cote d'Ivoire,Midfield,ES1,,True,1000000.0
+221118,Patrick Friday Eze,Nigeria,Nigeria,Attack,SER1,,False,775000.0
+221119,Cédric Gogoua,Côte d'Ivoire,Cote d'Ivoire,Defender,SER1,21.519507186858316,False,700000.0
+221125,Tiemoko Konate,Côte d'Ivoire,Cote d'Ivoire,Attack,DK1,,False,900000.0
+221150,Dakonam Djené,Togo,Togo,Defender,BE1,24.501026694045173,True,30000000.0
+221151,Jodel Dossou,Benin,Benin,Attack,FR1,,True,2000000.0
+221306,Momar Ndoye,Senegal,Senegal,Attack,ES1,,True,125000.0
+221317,Eric Warden,Ghana,Ghana,Attack,GR1,,False,250000.0
+221799,Reginaldo,Mozambique,Mozambique,Attack,PO1,,False,600000.0
+221883,Abdul Basit,Ghana,Ghana,Missing,PO1,,False,100000.0
+222119,Kizito,Uganda,Uganda,Attack,PO1,,False,600000.0
+222124,Mandé Sayouba,Côte d'Ivoire,Cote d'Ivoire,Goalkeeper,DK1,,False,800000.0
+222642,Cédric Mitu,DR Congo,DR Congo,Attack,BE1,,False,200000.0
+222905,Badara Sarr,Senegal,Senegal,Midfield,IT1,,True,100000.0
+223027,Laste Dombaxe,Angola,England,Midfield,GB1,,True,
+223319,Mohamed Slim Ben Othman,Tunisia,Tunisia,Attack,UKR1,,False,400000.0
+223424,Sunday Mba,Nigeria,Nigeria,Midfield,TR1,,False,400000.0
+223431,Juwon Oshaniwa,Nigeria,Nigeria,Defender,SC1,,False,300000.0
+223441,Ejike Uzoenyi,Nigeria,Nigeria,Attack,FR1,,True,250000.0
+224884,Abdul Rahman Baba,Ghana,Ghana,Defender,L1,17.998631074606433,True,15000000.0
+225055,Jean-Pierre Nsame,Cameroon,Cameroon,Attack,FR1,19.641341546885695,True,7000000.0
+225536,Cheikhou Dieng,Senegal,Senegal,Attack,TR1,,False,650000.0
+226290,Fabien Tchenkoua,Cameroon,Cameroon,Attack,BE1,,False,350000.0
+227231,Kwadwo Poku,Ghana,Ghana,Midfield,RU1,,False,600000.0
+227436,João Mário,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,400000.0
+227482,Xavier Kodjo,Cameroon,Cameroon,Attack,TR1,,False,50000.0
+228658,Diawandou Diagne,Senegal,Senegal,Midfield,BE1,,False,800000.0
+228900,David Djigla,Benin,Benin,Midfield,FR1,,True,600000.0
+228999,Alexis Alégué,Cameroon,Cameroon,Attack,TS1,26.518822724161534,False,750000.0
+229003,Séga Coulibaly,Mali,France,Defender,FR1,,True,1000000.0
+229657,Jamal Arago,Ghana,Liberia,Defender,GR1,,False,250000.0
+229817,Ali Sowe,Gambia,The Gambia,Attack,IT1,20.043805612594113,True,3000000.0
+229853,Birama Touré,Mali,Mali,Midfield,FR1,20.0684462696783,True,2000000.0
+229857,Bright Edomwonyi,Nigeria,Nigeria,Attack,GR1,,False,1500000.0
+229949,Ary Papel,Angola,Angola,Attack,PO1,,False,500000.0
+230066,Adama Mbengue,Senegal,Senegal,Defender,FR1,,True,3000000.0
+230221,Christian Kouakou,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,1000000.0
+230784,Thomas Partey,Ghana,Ghana,Midfield,ES1,20.079397672826833,True,50000000.0
+230921,Mortadha Ben Ouanes,Tunisia,Tunisia,Attack,TR1,27.00889801505818,False,1600000.0
+231306,Guélor Kanga,Gabon,Gabon,Midfield,SER1,,False,4500000.0
+231316,Axel Méyé,Gabon,Gabon,Attack,TR1,,False,900000.0
+231642,Salomon Nirisarike,Rwanda,Rwanda,Defender,BE1,,False,400000.0
+232598,Mulumba Mukendi,DR Congo,DR Congo,Missing,RU1,,False,600000.0
+232670,Ibrahim Ikililou,Benin,Benin,Attack,NL1,,False,50000.0
+232688,Ricardo Talu,Angola,Netherlands,Defender,NL1,,False,75000.0
+232848,Samuel Asamoah,Ghana,Togo,Midfield,BE1,,False,1300000.0
+232854,Abdallah Ndour,Senegal,Senegal,Defender,FR1,,True,1000000.0
+232895,Zinedine Ferhat,Algeria,Algeria,Attack,FR1,,True,8000000.0
+233077,Anthony Bassey,Nigeria,Nigeria,Midfield,BE1,,False,500000.0
+233082,Raoul Kenne,Cameroon,Cameroon,Defender,BE1,,False,500000.0
+233085,Phakamani Mngadi,South Africa,South Africa,Attack,BE1,,False,50000.0
+233086,Ntuthuko Radebe,South Africa,South Africa,Defender,BE1,,False,200000.0
+233750,Hicham Belkaroui,Algeria,Algeria,Defender,PO1,,False,600000.0
+233789,Okacha Hamzaoui,Algeria,Algeria,Attack,PO1,,False,500000.0
+234006,Keagan Dolly,South Africa,South Africa,Attack,FR1,24.01368925393566,True,1500000.0
+234124,Simon Deli,Côte d'Ivoire,Cote d'Ivoire,Defender,TS1,21.83983572895277,False,7000000.0
+234189,Trezeguet,Egypt,Egypt,Attack,BE1,20.84599589322382,True,11000000.0
+234449,Fabrice Fokobo,Cameroon,Cameroon,Midfield,PO1,,False,750000.0
+234509,André Onana,Cameroon,Cameroon,Goalkeeper,NL1,20.246406570841888,True,45000000.0
+234510,Lionel Enguene,Cameroon,Cameroon,Midfield,TR1,,False,1000000.0
+234781,Maxwel Cornet,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,15.759069130732374,True,18000000.0
+234801,Regan Obeng,Ghana,Ghana,Midfield,SER1,,False,
+235052,Abderrazak Hamdallah,Morocco,Morocco,Attack,NO1,22.269678302532512,False,6500000.0
+235355,Alhaji Kamara,Sierra Leone,Sierra Leone,Attack,SE1,18.220396988364133,False,700000.0
+235412,Jawad El Yamiq,Morocco,Morocco,Defender,IT1,25.921971252566735,True,2000000.0
+235540,Oussama Tannane,Morocco,Morocco,Midfield,NL1,18.360027378507873,True,4000000.0
+235648,Jacques Alberto Ngwem,Cameroon,Cameroon,Midfield,GR1,,False,300000.0
+235964,Ibrahim Moro,Ghana,Togo,Midfield,DK1,,False,550000.0
+236272,Nana Boateng,Ghana,Ghana,Midfield,NO1,18.22861054072553,False,2200000.0
+236541,Salim Cissé,Guinea,Guinea,Attack,PO1,,False,2000000.0
+236783,Albert Rafetraniaina,Madagascar,Madagascar,Midfield,FR1,,True,1000000.0
+236822,Herron Berrian,Liberia,Liberia,Attack,GR1,,False,200000.0
+236950,Piqueti,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,350000.0
+236956,Soufiane Chakla,Morocco,Morocco,Defender,GR1,,False,1000000.0
+236960,Tomas Dabo,Guinea-Bissau,Guinea-Bissau,Defender,PO1,,False,2000000.0
+237125,Famara Diédhiou,Senegal,Senegal,Attack,FR1,20.542094455852155,True,7000000.0
+237164,Ihlas Bebou,Togo,Togo,Attack,L1,19.189596167008897,True,16000000.0
+237316,Armando Freitas,Cape Verde,Cape Verde,Defender,PO1,,False,250000.0
+237355,Nuno Rocha,Cape Verde,Cape Verde,Midfield,RU1,,False,1100000.0
+237466,Dany Maury,Cameroon,France,Defender,FR1,,True,10000.0
+237641,Amr Warda,Egypt,Egypt,Attack,GR1,21.927446954141,False,2500000.0
+237662,Breel Embolo,Cameroon,Switzerland,Attack,C1,17.374401095140314,True,22000000.0
+237663,Kukula,Cape Verde,Cape Verde,Attack,PO1,,False,800000.0
+237678,Pecks,Cape Verde,Cape Verde,Defender,PO1,,False,900000.0
+238291,Fabrice Olinga,Cameroon,Cameroon,Attack,BE1,,False,1000000.0
+238437,Mohamed El-Bouazzati,Morocco,Morocco,Defender,UKR1,,False,200000.0
+238499,Davi Mbala,DR Congo,DR Congo,Attack,PO1,,False,800000.0
+238627,Achille Anani,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,800000.0
+238639,Steve Mounié,Benin,Benin,Attack,FR1,19.753593429158112,True,10000000.0
+238647,Ibrahima Sy,Senegal,Senegal,Goalkeeper,FR1,,True,150000.0
+238694,Luc Kassi,Côte d'Ivoire,Norway,Midfield,SE1,,False,
+238947,Elio Capradossi,Uganda,Uganda,Defender,IT1,19.304585900068446,True,2300000.0
+239647,Aiyegun Tosin,Nigeria,Benin,Attack,C1,21.1854893908282,True,4000000.0
+240076,Samba Ndiaye,Senegal,Senegal,Midfield,BE1,,False,100000.0
+240197,Isaac Donkor,Ghana,Ghana,Defender,IT1,,True,1000000.0
+240303,Ousmane Diop,Senegal,Senegal,Midfield,IT1,,True,100000.0
+240497,Moryké Fofana,Côte d'Ivoire,Cote d'Ivoire,Attack,NO1,20.772073921971252,True,1200000.0
+240551,Aaron Olanare,Nigeria,Nigeria,Attack,RU1,,False,2000000.0
+240692,Reinildo Mandava,Mozambique,Mozambique,Defender,PO1,24.459958932238195,True,25000000.0
+240892,Bongani Zungu,South Africa,South Africa,Midfield,SC1,,False,3500000.0
+241007,Khaly Thiam,Senegal,Senegal,Midfield,TR1,,False,1800000.0
+241119,Clinton N'Jie,Cameroon,Cameroon,Attack,FR1,18.87748117727584,True,15000000.0
+241160,Nassim Zitouni,Algeria,Algeria,Midfield,PO1,,False,250000.0
+241162,Jean-Landry Bassilekin,Cameroon,Cameroon,Attack,FR1,,True,250000.0
+241326,Moro Alhassan,Ghana,Ghana,Midfield,IT1,,True,200000.0
+241900,Mailó,Cape Verde,Cape Verde,Attack,PO1,,False,400000.0
+242277,Vozinha,Cape Verde,Cape Verde,Goalkeeper,PO1,,False,
+242280,Mohamed El Ouriachi,Morocco,Morocco,Attack,SC1,,False,250000.0
+242631,Alex Iwobi,Nigeria,Nigeria,Attack,GB1,19.159479808350444,True,32000000.0
+242724,Ezekiel Henty,Nigeria,Nigeria,Attack,RU1,,False,1500000.0
+243042,Paulo Loureiro,South Africa,South Africa,Defender,PO1,,False,100000.0
+243725,Olivier Kemen,Cameroon,Cameroon,Midfield,FR1,19.1129363449692,True,2500000.0
+244018,Imed Louati,Tunisia,Tunisia,Attack,DK1,,False,350000.0
+244159,Thomas Boakye,Ghana,Ghana,Defender,SE1,,False,
+245027,Anderson Esiti,Nigeria,Nigeria,Midfield,GR1,,False,4000000.0
+245134,N'Diaye Djiby,Senegal,Senegal,Midfield,IT1,,True,150000.0
+247189,Mohammed Fatau,Ghana,Ghana,Midfield,TR1,,False,650000.0
+247376,Luzayadio Bangu,DR Congo,DR Congo,Midfield,IT1,,True,800000.0
+247459,Chadrac Akolo,DR Congo,DR Congo,Attack,C1,,False,6000000.0
+247882,Fessou Euloge Placca,Togo,Togo,Attack,BE1,,False,800000.0
+248393,Peter Olayinka,Nigeria,Nigeria,Attack,SER1,,False,7000000.0
+249161,David Moyo,Zimbabwe,Zimbabwe,Attack,SC1,,False,350000.0
+249463,Isaac Nana,Ghana,Ghana,Midfield,ES1,,True,250000.0
+250013,Angelo Fulgini,Côte d'Ivoire,New Caledonia,Midfield,FR1,18.937713894592743,True,12000000.0
+250638,Collins Fai,Cameroon,Cameroon,Defender,BE1,,False,2000000.0
+250682,Femi Balogun,Nigeria,Nigeria,Attack,PO1,,False,550000.0
+251282,Dembel Sall,Senegal,Senegal,Defender,IT1,,True,150000.0
+252641,Pione Sisto,Uganda,Denmark,Attack,DK1,18.403832991101986,True,15000000.0
+252661,Arnold Garita,Cameroon,Cameroon,Attack,BE1,,False,650000.0
+253316,Lebogang Phiri,South Africa,South Africa,Midfield,DK1,18.642026009582477,True,1500000.0
+253722,Djibril Paye,Guinea,Guinea,Defender,BE1,,False,350000.0
+253751,Alexander Christovao,Angola,Angola,Attack,NL1,,False,200000.0
+253842,Adama Niane,Mali,Mali,Attack,BE1,,False,3000000.0
+254249,Aaron Appindangoyé,Gabon,Gabon,Defender,PO1,22.94866529774127,True,1800000.0
+254254,Malick Evouna,Gabon,Gabon,Attack,PO1,,False,2000000.0
+254280,Reuben Acquah,Ghana,Ghana,Midfield,BE1,,False,400000.0
+254284,David Atanga,Ghana,Ghana,Attack,A1,18.51334702258727,True,900000.0
+254285,Lawrence Ati Zigi,Ghana,Ghana,Goalkeeper,A1,20.09034907597536,True,3000000.0
+254290,Raphael Dwamena,Ghana,Ghana,Attack,DK1,,False,6000000.0
+254476,Aldo One,Cameroon,Cameroon,Defender,ES1,,True,200000.0
+254487,Jean Luc Assoubre,Côte d'Ivoire,Cote d'Ivoire,Attack,GR1,,False,500000.0
+254934,Jamilu Collins,Nigeria,Nigeria,Defender,L1,,True,3000000.0
+254981,Ali Ghazal,Egypt,Egypt,Defender,GR1,,False,2500000.0
+255243,Alex Kakuba,Uganda,Uganda,Defender,GR1,,False,500000.0
+255436,Mansour Diop,Senegal,Senegal,Midfield,BE1,,False,200000.0
+255729,Awer Mabil,Kenya,Australia,Attack,ES1,,True,3000000.0
+255930,Aristote N'Dongala,DR Congo,DR Congo,Attack,FR1,,True,400000.0
+255984,André Auras,Senegal,France,Midfield,FR1,,True,300000.0
+256120,Wilfrid Kaptoum,Cameroon,Cameroon,Midfield,ES1,22.48596851471595,True,4000000.0
+256139,Ablaye Faye,Senegal,Senegal,Midfield,PO1,,False,250000.0
+256691,Pana,Angola,Angola,Midfield,PO1,,False,425000.0
+256711,Lassina Touré,Burkina Faso,Burkina Faso,Defender,PO1,,False,50000.0
+256902,Modou Diagne,Senegal,Senegal,Defender,BE1,,False,1250000.0
+257135,Kódjo Alphonse,Côte d'Ivoire,Cote d'Ivoire,Midfield,PO1,,False,400000.0
+257321,Djibril Zidnaba,Burkina Faso,Burkina Faso,Midfield,PO1,,False,500000.0
+257366,Godsway Donyoh,Ghana,Ghana,Attack,DK1,,False,1500000.0
+257406,Dominic Oduro,Ghana,Ghana,Midfield,DK1,,False,200000.0
+257448,Gelson Martins,Cape Verde,Portugal,Attack,PO1,20.139630390143736,True,35000000.0
+257558,Alhaji Gero,Nigeria,Nigeria,Attack,DK1,,False,500000.0
+257767,Aloy Ihenacho,Nigeria,Nigeria,Attack,L1,,True,75000.0
+257981,Tarik Kada,Morocco,Netherlands,Attack,NL1,,False,300000.0
+258039,Aurélio Buta,Angola,Portugal,Defender,BE1,20.553045859000683,True,8000000.0
+258049,Lorenzo Gordinho,South Africa,South Africa,Defender,DK1,,False,650000.0
+258371,Sulley Muniru,Ghana,Ghana,Midfield,RU1,,False,1000000.0
+258478,Basem Morsy,Egypt,Egypt,Attack,GR1,,False,1500000.0
+258761,Kisley,Cape Verde,Cape Verde,Attack,PO1,,False,350000.0
+258835,Ricardo Gomes,Cape Verde,Cape Verde,Attack,TR1,,False,5000000.0
+259943,Isaac Sackey,Ghana,Ghana,Midfield,TR1,,False,1250000.0
+261154,Shadrach Eghan,Ghana,Ghana,Midfield,NL1,,False,1750000.0
+261738,Joseph Dodoo,Ghana,England,Attack,SC1,,False,350000.0
+261912,Alassane Diallo,Mali,Mali,Midfield,BE1,,False,400000.0
+262022,Jamal Thiaré,Senegal,Senegal,Attack,BE1,20.251882272416154,True,900000.0
+262554,Clifford Aboagye,Ghana,Ghana,Midfield,ES1,,True,3000000.0
+262597,Ebenezer Ofori,Ghana,Ghana,Midfield,SE1,18.064339493497606,True,1750000.0
+262608,Adama Traoré,Mali,Mali,Midfield,TR1,,False,10000000.0
+262609,Hamidou Traore,Mali,Mali,Midfield,TR1,,False,2300000.0
+262682,Kingsley Madu,Nigeria,Nigeria,Defender,DK1,,False,850000.0
+262687,Abdullahi Shehu,Nigeria,Nigeria,Midfield,TR1,,False,850000.0
+262688,Aminu Umar,Nigeria,Nigeria,Attack,TR1,,False,4750000.0
+262689,Uche Agbo,Nigeria,Nigeria,Midfield,PO1,,False,3500000.0
+262793,Christian Luyindama,DR Congo,DR Congo,Defender,TR1,,False,7500000.0
+262953,Adil Rhaili,Morocco,Morocco,Defender,GR1,,False,500000.0
+263183,Roger Assalé,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,7500000.0
+263294,Serge N'Guessan,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,,True,600000.0
+263461,Khalid Aucho,Uganda,Uganda,Midfield,SER1,23.537303216974674,False,250000.0
+263482,Michael Olunga,Kenya,Kenya,Attack,ES1,,True,9000000.0
+263546,Joseph Attamah,Ghana,Ghana,Defender,TR1,20.243668720054757,False,2250000.0
+263801,Kasim Adams,Ghana,Ghana,Defender,ES1,20.024640657084188,True,8500000.0
+263951,Hamza Sakhi,Morocco,Morocco,Midfield,FR1,,True,2000000.0
+264046,Sulayman Marreh,Gambia,The Gambia,Midfield,BE1,,False,1200000.0
+264299,Silas Songani,Zimbabwe,Zimbabwe,Attack,DK1,,False,350000.0
+265136,Oumar Diakhité,Senegal,Senegal,Defender,PO1,19.644079397672826,True,700000.0
+265383,Abdoulaye Seck,Senegal,Senegal,Defender,NO1,23.750855578370977,False,3000000.0
+265504,Firmin Mubele,DR Congo,DR Congo,Attack,FR1,,True,6000000.0
+266340,Nuru Suley,Ghana,Ghana,Defender,TR1,,False,750000.0
+266768,Nicolas Moumi Ngamaleu,Cameroon,Cameroon,Attack,A1,22.069815195071868,False,6000000.0
+267147,Cyrille Bayala,Burkina Faso,Burkina Faso,Attack,FR1,,True,1000000.0
+268179,Moustapha Seck,Senegal,Spain,Defender,IT1,19.351129363449694,True,600000.0
+268590,Eloge Yao,Côte d'Ivoire,Cote d'Ivoire,Defender,IT1,,True,1800000.0
+269298,Samy Frioui,Algeria,Algeria,Attack,GR1,,False,700000.0
+269553,Abraham Attobrah,Ghana,Ghana,Midfield,BE1,,False,150000.0
+270308,Kike Boula,Equatorial Guinea,Equatorial Guinea,Attack,GR1,,False,400000.0
+271966,Mbaye Diagne,Senegal,Senegal,Attack,TR1,,False,9000000.0
+272587,Daniel-Kofi Kyereh,Ghana,Ghana,Midfield,L1,24.39151266255989,True,8000000.0
+272621,Sylvain Deslandes,Cameroon,France,Defender,GB1,,True,300000.0
+272638,Jérôme Onguéné,Cameroon,Cameroon,Defender,FR1,17.749486652977414,True,5000000.0
+272684,Abdul Bai Kamara,Sierra Leone,Netherlands,Defender,NL1,,False,75000.0
+272855,Paul Onuachu,Nigeria,Nigeria,Attack,DK1,19.093771389459274,True,22000000.0
+272920,Abud Omar,Kenya,Kenya,Defender,BE1,,False,500000.0
+273776,Yusupha Bobb,Gambia,The Gambia,Midfield,IT1,,True,250000.0
+273812,Francis Koné,Côte d'Ivoire,Togo,Attack,PO1,,False,250000.0
+273824,Ousman Manneh,Gambia,The Gambia,Attack,L1,,True,500000.0
+274074,Odeni George,Nigeria,Nigeria,Midfield,BE1,,False,350000.0
+274175,Solomon Udo,Nigeria,Armenia,Midfield,BE1,17.963039014373717,False,350000.0
+274484,Youssouf Koné,Mali,Mali,Defender,FR1,19.564681724845997,True,9000000.0
+274802,Samuel Eduok,Nigeria,Nigeria,Attack,TR1,,False,2000000.0
+274839,Wilfred Ndidi,Nigeria,Nigeria,Midfield,BE1,18.080766598220396,True,60000000.0
+274862,Moses Simon,Nigeria,Nigeria,Attack,BE1,19.49075975359343,True,12000000.0
+274958,Saturnin Allagbé,Mauritania,Benin,Goalkeeper,FR1,,True,1500000.0
+275682,Carlos Embalo,Guinea-Bissau,Guinea-Bissau,Attack,BE1,,False,2000000.0
+277111,Jorginho,Guinea-Bissau,Guinea-Bissau,Attack,FR1,,True,1800000.0
+277123,Wato Kuaté,Cameroon,Portugal,Midfield,GR1,,False,400000.0
+277635,Rominigue Kouamé,Côte d'Ivoire,Mali,Midfield,FR1,20.536618754277892,True,5000000.0
+277692,Abass Alhassan,Ghana,Ghana,Midfield,IT1,,True,75000.0
+278021,Ibrahima Touré,Guinea,Guinea,Midfield,NL1,,False,100000.0
+279369,Mohamed Daf,Senegal,Senegal,Midfield,PO1,,False,450000.0
+280410,Harramiz,São Tomé and Príncipe,Sao Tome and Principe,Attack,PO1,,False,500000.0
+282006,Arona Sané,Senegal,Senegal,Attack,ES1,,True,250000.0
+282031,Christophe Diedhiou,Senegal,Senegal,Defender,BE1,,False,400000.0
+282058,Cheikh N'Doye,Senegal,Senegal,Midfield,FR1,,True,4000000.0
+282473,Gilbert Koomson,Ghana,Ghana,Attack,TR1,,False,800000.0
+282783,Fred Friday,Nigeria,Nigeria,Attack,NL1,,False,1500000.0
+283185,Tesfaldet Tekie,Eritrea,Eritrea,Midfield,SE1,18.12183436002738,False,2000000.0
+283566,Jérôme Guihoata,Cameroon,Cameroon,Defender,GR1,,False,750000.0
+283748,Souleymane Sawadogo,Burkina Faso,Burkina Faso,Attack,GR1,,False,400000.0
+284732,Ramy Bensebaini,Algeria,Algeria,Defender,BE1,19.208761122518823,True,22000000.0
+285472,Daouda Bamba,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,,False,1200000.0
+285621,Mohammed Fuseini,Ghana,Ghana,Midfield,RU1,,False,25000.0
+285920,Gaston Camara,Guinea,Guinea,Attack,IT1,,True,500000.0
+286000,Joseph Mensah,Ghana,Ghana,Attack,DK1,,False,450000.0
+286077,Mark Asigba,Ghana,Ghana,Defender,GR1,,False,400000.0
+286181,Emmanuel Mensah,Ghana,Ghana,Midfield,GR1,,False,425000.0
+286292,Ousmane Doumbia,Côte d'Ivoire,Cote d'Ivoire,Midfield,C1,,False,
+286373,Alhassane Soumah,Guinea,Guinea,Attack,IT1,,True,150000.0
+286384,Eric Bailly,Côte d'Ivoire,Cote d'Ivoire,Defender,ES1,20.21902806297057,True,35000000.0
+286949,Adam Masina,Morocco,Morocco,Defender,IT1,20.49281314168378,True,7000000.0
+287203,Stephane Acka,Côte d'Ivoire,Cote d'Ivoire,Defender,TR1,,False,900000.0
+287635,Assane Dioussé,Senegal,Senegal,Midfield,IT1,17.776865160848732,True,5000000.0
+287647,Solomon Nyantakyi,Ghana,Ghana,Midfield,IT1,,True,50000.0
+288121,Janio Bikel,Guinea-Bissau,Guinea-Bissau,Midfield,NL1,19.00889801505818,False,2500000.0
+288268,Cédric Mandjeck,Cameroon,Cameroon,Midfield,GR1,,False,150000.0
+288311,Ibrahim Blati Touré,Côte d'Ivoire,Burkina Faso,Midfield,PO1,,False,1500000.0
+288655,Emmanuel Ogude,Nigeria,Nigeria,Attack,DK1,,False,350000.0
+288854,Sékou Condé,Guinea,Guinea,Defender,RU1,,False,800000.0
+289087,Joseph Minala,Cameroon,Cameroon,Midfield,IT1,,True,1000000.0
+289225,Samad Mouhammadou,Cameroon,Cameroon,Attack,FR1,,True,
+289713,Mamadou Fall,Senegal,Senegal,Attack,BE1,21.50034223134839,False,2000000.0
+290261,Núrio Fortuna,Angola,Angola,Defender,BE1,22.272416153319643,False,5000000.0
+290337,Gilson Costa,São Tomé and Príncipe,Portugal,Midfield,PO1,,False,350000.0
+290366,Estrela,Angola,Angola,Midfield,PO1,,False,550000.0
+290532,Saïd Benrahma,Algeria,Algeria,Attack,FR1,19.890485968514717,True,25000000.0
+290569,Mamadou N'Diaye,Senegal,Senegal,Defender,FR1,,True,400000.0
+290571,Alvaro Ngamba,Cameroon,Cameroon,Midfield,UKR1,,False,200000.0
+290605,Mamadou Diallo,Senegal,Guinea,Attack,FR1,,True,800000.0
+290739,Ansoumana Sané,Senegal,Senegal,Defender,IT1,,True,250000.0
+290746,Moreto Cassamá,Guinea-Bissau,Guinea-Bissau,Midfield,FR1,,True,3500000.0
+290754,Malick Mbaye,Senegal,Senegal,Midfield,IT1,,True,600000.0
+290761,Idrisa Sambú,Guinea-Bissau,Portugal,Attack,BE1,,False,400000.0
+290935,Tafsir Chérif,Guinea,Guinea,Attack,PO1,,False,250000.0
+291128,Mohamed Mara,Guinea,Guinea,Attack,FR1,,True,600000.0
+291178,Demba Camara,Guinea,Guinea,Attack,TR1,,False,1200000.0
+291266,Godfred Donsah,Ghana,Ghana,Midfield,TR1,,False,10000000.0
+291324,Jimmy,Cape Verde,Cape Verde,Midfield,PO1,,False,300000.0
+291744,Sylvanus Nimely,Liberia,Liberia,Attack,RU1,,False,800000.0
+292333,Ransford Selasi,Ghana,Ghana,Midfield,IT1,,True,1000000.0
+292366,Bubacarr Sanneh,Gambia,The Gambia,Defender,DK1,,False,6000000.0
+292488,Ely Fernandes,Cape Verde,Cape Verde,Attack,PO1,22.65571526351814,False,450000.0
+292719,Lamine Bá,Guinea-Bissau,Guinea-Bissau,Defender,PO1,,False,100000.0
+292739,Alioune Fall,Senegal,Senegal,Attack,PO1,,False,350000.0
+292740,Latyr Fall,Senegal,Senegal,Midfield,PO1,,False,450000.0
+293523,Junior Oto'o,Gabon,Gabon,Defender,PO1,,False,500000.0
+293944,Habib Maïga,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,21.163586584531142,True,5500000.0
+294788,Junior Ahissan,Côte d'Ivoire,Cote d'Ivoire,Attack,RU1,,False,100000.0
+294791,Chris Bedia,Côte d'Ivoire,Cote d'Ivoire,Attack,BE1,20.35044490075291,True,3000000.0
+294801,Souleymane Diaby,Côte d'Ivoire,Cote d'Ivoire,Defender,C1,21.73579739904175,False,1200000.0
+294807,Aboubakar Keita,Côte d'Ivoire,Cote d'Ivoire,Midfield,BE1,,False,650000.0
+294808,Franck Kessié,Côte d'Ivoire,Cote d'Ivoire,Midfield,IT1,18.529774127310063,True,55000000.0
+295309,Aliyu Abubakar,Nigeria,Nigeria,Defender,UKR1,,False,200000.0
+295313,Taiwo Awoniyi,Nigeria,Nigeria,Attack,GB1,18.050650239561943,True,30000000.0
+295323,Chidera Ezeh,Nigeria,Nigeria,Midfield,PO1,,False,150000.0
+295327,Saviour Godwin,Nigeria,Nigeria,Attack,BE1,18.934976043805612,False,2500000.0
+295330,Kelechi Iheanacho,Nigeria,Nigeria,Attack,GB1,18.740588637919235,True,20000000.0
+295331,Isaac Success,Nigeria,Nigeria,Attack,ES1,18.480492813141684,True,5000000.0
+295342,Musa Muhammed,Nigeria,Nigeria,Defender,TR1,,False,650000.0
+295344,Chidiebere Nwakali,Nigeria,Nigeria,Midfield,SC1,,False,600000.0
+295360,Francis Uzoho,Nigeria,Nigeria,Goalkeeper,ES1,19.81930184804928,True,1000000.0
+295401,Hazem Haj-Hassen,Tunisia,Tunisia,Attack,FR1,,True,500000.0
+296359,Félix Eboa Eboa,Cameroon,Cameroon,Defender,FR1,,True,5000000.0
+296681,Eugene Ansah,Ghana,Ghana,Attack,BE1,,False,500000.0
+297070,Hamari Traoré,Mali,Mali,Defender,FR1,20.427104722792606,True,10000000.0
+297784,Yan Eteki,Cameroon,Cameroon,Midfield,PO1,,False,2000000.0
+299944,Alimeyaw Salifu,Ghana,Ghana,Midfield,IT1,,True,50000.0
+301815,Lewis Enoh,Cameroon,Cameroon,Attack,BE1,,False,400000.0
+302215,Naby Keïta,Guinea,Guinea,Midfield,A1,19.38672142368241,True,65000000.0
+302886,Abderrahmane Yousfi,Algeria,Algeria,Attack,FR1,,True,175000.0
+303111,Emmanuel Besea,Ghana,Ghana,Midfield,IT1,,True,200000.0
+303265,Rony Santos,Cape Verde,Cape Verde,Defender,PO1,,False,100000.0
+305274,Fred Onyedinma,Nigeria,Nigeria,Midfield,GB1,24.59958932238193,True,800000.0
+306143,Valdumar,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,300000.0
+306166,Nuno da Costa,Cape Verde,Cape Verde,Attack,FR1,24.476386036960985,True,5000000.0
+306330,Yassine Meriah,Tunisia,Tunisia,Defender,GR1,25.07049965776865,False,4000000.0
+306382,Benjamin Tetteh,Ghana,Ghana,Attack,BE1,18.034223134839152,True,4500000.0
+306463,Marlon Costa,Guinea-Bissau,Portugal,Midfield,PO1,,False,200000.0
+308117,Liam Jordan,South Africa,South Africa,Attack,SE1,,False,
+308622,Hamza Sanhaji,Morocco,Morocco,Attack,BE1,,False,325000.0
+310759,Jean-Marc Makusu,DR Congo,DR Congo,Attack,BE1,,False,300000.0
+311397,Johane Nizeyimana,Burundi,Burundi,Attack,PO1,,False,100000.0
+311489,Landry Dimata,DR Congo,Belgium,Attack,BE1,18.830937713894592,True,8000000.0
+312017,Ramadan Sobhi,Egypt,Egypt,Attack,GB1,,True,7000000.0
+312239,Percy Tau,South Africa,South Africa,Attack,GB1,24.186173853524984,True,6000000.0
+312739,Thierry Graça,Cape Verde,Cape Verde,Goalkeeper,PO1,,False,500000.0
+312819,Silvere Ganvoula,Congo,Congo,Attack,TR1,19.069130732375086,True,2500000.0
+314137,Eboue Kouassi,Côte d'Ivoire,Cote d'Ivoire,Midfield,RU1,18.548939082819988,False,2000000.0
+314266,Jonathan Leko,DR Congo,England,Attack,GB1,,True,1500000.0
+314969,Júnior Pius,Nigeria,Nigeria,Defender,PO1,18.699520876112253,False,750000.0
+314970,Madi Queta,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,850000.0
+315054,Bachibou Koita,Niger,Niger,Attack,FR1,,True,300000.0
+315337,Jonathan Bolingi,DR Congo,DR Congo,Attack,SER1,,False,1200000.0
+315587,Souleymane Diarra,Mali,Mali,Midfield,TR1,,False,1500000.0
+315604,Diadié Samassékou,Mali,Mali,Midfield,A1,20.470910335386723,True,20000000.0
+315970,Nadjack,Guinea-Bissau,Guinea-Bissau,Defender,PO1,,False,700000.0
+316137,Moussa Doumbia,Côte d'Ivoire,Mali,Attack,FR1,,True,2500000.0
+316280,Mohammed Rharsalla,Morocco,Morocco,Attack,UKR1,,False,1000000.0
+316750,Tosin Kehinde,Nigeria,Nigeria,Attack,DK1,,False,1000000.0
+316828,Adul Seidi,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,400000.0
+320263,Abdou Diakhate,Senegal,Senegal,Midfield,IT1,,True,800000.0
+320408,Amadou Bakayoko,Sierra Leone,Sierra Leone,Attack,SC1,27.567419575633128,False,500000.0
+321048,Kelvin Arase,Nigeria,Austria,Attack,BE1,,False,1000000.0
+321182,Oussama Darfalou,Algeria,Algeria,Attack,NL1,,False,1000000.0
+321292,Vincent Onovo,Nigeria,Nigeria,Midfield,DK1,,False,400000.0
+321569,Louay Wael,Egypt,Egypt,Defender,BE1,,False,250000.0
+321629,Moctar El Hacen,Mauritania,Mauritania,Midfield,ES1,,True,200000.0
+321919,Ernest Ohemeng,Ghana,Ghana,Attack,PO1,,False,450000.0
+322309,Gaël Ondoua,Cameroon,Cameroon,Midfield,DK1,20.657084188911703,True,2500000.0
+322351,Abdoul Ba,Senegal,Mauritania,Defender,FR1,,True,600000.0
+322917,Dani Ndi,Cameroon,Cameroon,Midfield,ES1,,True,700000.0
+323379,Racine Coly,Senegal,Senegal,Defender,IT1,18.562628336755647,True,2500000.0
+324329,Barnes Osei,Ghana,Ghana,Midfield,PO1,,False,800000.0
+324351,Panagiotis Retsos,South Africa,Greece,Defender,GR1,17.084188911704313,True,18000000.0
+324804,Yann Karamoh,Côte d'Ivoire,France,Attack,FR1,17.415468856947296,True,10000000.0
+324882,Marvelous Nakamba,Zimbabwe,Zimbabwe,Midfield,FR1,19.95071868583162,True,10000000.0
+325223,Mama Baldé,Guinea-Bissau,Guinea-Bissau,Attack,PO1,21.686516084873375,True,8000000.0
+326399,Nelson Mandela Mbouhom,Cameroon,Germany,Midfield,L1,,True,200000.0
+327861,Kelvin Ebuka Nwamora,Nigeria,Nigeria,Attack,UKR1,,False,150000.0
+329768,Kéven Sousa,Cape Verde,Cape Verde,Goalkeeper,PO1,,False,100000.0
+330931,Brem Soumaoro,Guinea,Liberia,Midfield,NL1,,False,300000.0
+331214,Brice Wembangomo,DR Congo,Norway,Defender,NO1,19.033538672142367,False,2200000.0
+331514,Bobby Adekanye,Nigeria,Netherlands,Attack,IT1,20.3750855578371,True,900000.0
+331984,Lamine Ndao,Senegal,Senegal,Attack,BE1,,False,400000.0
+332049,Issam Chebake,Morocco,Morocco,Defender,TR1,,False,1200000.0
+332326,Ernest Agyiri,Ghana,Ghana,Attack,NO1,18.45037645448323,False,450000.0
+332554,Senin Sebai,Côte d'Ivoire,Cote d'Ivoire,Attack,RU1,,False,800000.0
+332593,Patrick Andrade,Cape Verde,Cape Verde,Midfield,PO1,,False,1000000.0
+332612,Emmanuel Boateng,Ghana,Ghana,Attack,PO1,18.105407255304584,True,4000000.0
+333275,Serge Atakayi,DR Congo,Finland,Attack,SC1,,False,150000.0
+333383,Bonke Innocent,Nigeria,Nigeria,Midfield,NO1,18.54072553045859,True,2000000.0
+333694,Seydou Sy,Senegal,Senegal,Goalkeeper,PO1,,False,1000000.0
+333802,François Kamano,Guinea,Guinea,Attack,FR1,18.16290212183436,True,15000000.0
+333859,Lubambo Musonda,Zambia,Zambia,Defender,PL1,23.887748117727583,False,500000.0
+335473,Pierre Zebli,Côte d'Ivoire,Cote d'Ivoire,Midfield,BE1,,False,2700000.0
+336331,Franck Evina,Cameroon,Cameroon,Attack,L1,,True,800000.0
+336667,Assim Madibo,Sudan,Qatar,Midfield,A1,18.223134839151268,False,600000.0
+336704,Alassane Traoré,Côte d'Ivoire,Cote d'Ivoire,Midfield,IT1,,True,1000000.0
+336729,Cedric Omoigui,Nigeria,Nigeria,Attack,BE1,,False,600000.0
+336828,Pape Cheikh,Senegal,Senegal,Midfield,GR1,,False,7000000.0
+336891,Sunday Abalo,Nigeria,Nigeria,Midfield,PO1,,False,400000.0
+337310,Lamin Jallow,Gambia,The Gambia,Attack,IT1,,True,2000000.0
+337705,Abdullahi Nura,Nigeria,Nigeria,Defender,IT1,,True,1000000.0
+337715,Umar Sadiq,Nigeria,Nigeria,Attack,IT1,18.439425051334702,True,18000000.0
+337725,Christian Kouamé,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,20.59958932238193,True,22000000.0
+337726,Moussa Souare,Guinea,Guinea,Attack,IT1,,True,300000.0
+337798,Abdu Conté,Guinea-Bissau,Portugal,Defender,PO1,21.32785763175907,True,3000000.0
+337800,Gedson Fernandes,São Tomé and Príncipe,Portugal,Midfield,PO1,19.474332648870636,True,22000000.0
+338101,Mouhamadou Sarr,Senegal,Senegal,Goalkeeper,IT1,,True,400000.0
+338864,Ifeanyi Mathew,Nigeria,Nigeria,Midfield,C1,,False,
+339005,Farouk Miya,Uganda,Uganda,Midfield,BE1,18.151950718685832,False,2500000.0
+339487,Ighodaro Osaguona,Nigeria,Nigeria,Attack,BE1,,False,400000.0
+339576,Édson Almeida,Mozambique,Mozambique,Defender,PO1,,False,50000.0
+339601,Ibrahima Sory Bah,Guinea,Guinea,Attack,BE1,,False,250000.0
+339820,Amath Ndiaye,Senegal,Senegal,Attack,ES1,19.958932238193018,True,5000000.0
+339829,Pierre Kunde,Cameroon,Cameroon,Midfield,ES1,21.998631074606433,True,10000000.0
+339982,Bright Gyamfi,Ghana,Ghana,Defender,IT1,,True,400000.0
+340031,Frédéric Nsabiyumva,Burundi,Burundi,Defender,SE1,27.293634496919918,False,800000.0
+340394,Abdelhamid Sabiri,Morocco,Morocco,Midfield,L1,20.093086926762492,True,4000000.0
+340480,Mamadou Doucouré,Senegal,France,Defender,L1,18.11362080766598,True,500000.0
+340529,Bubacar Djaló,Guinea-Bissau,Portugal,Midfield,SER1,28.407939767282684,False,300000.0
+340538,Zé Turbo,Guinea-Bissau,Guinea-Bissau,Attack,PO1,19.783709787816566,True,650000.0
+340736,Divine Naah,Ghana,Ghana,Midfield,DK1,,False,650000.0
+340745,Mohamed Buya Turay,Sierra Leone,Sierra Leone,Attack,SE1,19.583846680355922,False,1500000.0
+340994,Samuel Owusu,Ghana,Ghana,Attack,SER1,,False,2000000.0
+341516,Ponck,Cape Verde,Cape Verde,Defender,PO1,23.693360711841205,False,1700000.0
+342046,Axel Tuanzebe,DR Congo,DR Congo,Defender,GB1,19.132101300479125,True,10000000.0
+342048,Grady Diangana,DR Congo,DR Congo,Attack,GB1,20.199863107460644,True,12000000.0
+342148,Zé Gomes,Guinea-Bissau,Portugal,Attack,PO1,20.33675564681725,False,1000000.0
+342204,Pierre-Daniel Nguinda,Cameroon,Cameroon,Defender,FR1,,True,350000.0
+342218,Yhoan Andzouana,Congo,Congo,Defender,ES1,22.546201232032853,True,800000.0
+342364,Babacar Gueye,Senegal,Senegal,Attack,L1,,True,750000.0
+342887,Ibrahim Diallo,Mali,Mali,Defender,BE1,,False,650000.0
+343272,Abdoulaye Cissé,Guinea,Guinea,Midfield,SER1,,False,
+343289,André Bukia,DR Congo,DR Congo,Attack,PO1,20.32854209445585,False,700000.0
+344393,Lumor Agbenyenu,Ghana,Ghana,Defender,PO1,19.041752224503764,True,2500000.0
+344576,Rayan Raveloson,Madagascar,Madagascar,Midfield,FR1,21.453798767967147,True,2000000.0
+344888,Habib Diallo,Senegal,Senegal,Attack,FR1,20.035592060232716,True,18000000.0
+345095,Almoez Ali,Sudan,Qatar,Attack,A1,18.888432580424368,False,3500000.0
+345562,Zakaria Naidji,Algeria,Algeria,Attack,PO1,,False,1000000.0
+346314,Trevoh Chalobah,Sierra Leone,England,Defender,GB1,18.989733059548254,True,40000000.0
+346776,Ghaylen Chaaleli,Tunisia,Tunisia,Midfield,TR1,,False,1300000.0
+346903,Christopher Lungoyi,DR Congo,Switzerland,Attack,C1,16.99110198494182,False,1000000.0
+348229,Blessing Eleke,Nigeria,Nigeria,Attack,BE1,,False,4000000.0
+348379,Michael Akoto,Ghana,Germany,Defender,DK1,25.741273100616016,False,350000.0
+351168,Yacouba Bamba,Côte d'Ivoire,Cote d'Ivoire,Midfield,RU1,,False,400000.0
+351245,Nego Tembeng,Cameroon,Cameroon,Midfield,PO1,,False,500000.0
+351978,Ença Fati,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,550000.0
+352425,Witi,Mozambique,Mozambique,Attack,PO1,18.349075975359344,False,850000.0
+352840,Ahmed Isaiah,Nigeria,Nigeria,Midfield,PO1,,False,400000.0
+353056,Haashim Domingo,South Africa,South Africa,Midfield,PO1,,False,700000.0
+353211,Vágner Dias,Cape Verde,Cape Verde,Attack,PL1,,False,3500000.0
+353214,Aílton,Cape Verde,Cape Verde,Attack,PO1,,False,
+353253,Caleb Gomina,Ghana,Ghana,Attack,PO1,,False,200000.0
+353400,Isaac Hemans Arday,Ghana,Ghana,Defender,FR1,,True,250000.0
+353727,Mame Mor Ndiaye,Senegal,Senegal,Attack,NO1,,False,
+353775,David Akintola,Nigeria,Nigeria,Attack,DK1,19.463381245722108,True,2600000.0
+353959,Kévin Soni,Cameroon,Cameroon,Attack,SER1,,False,800000.0
+353985,Benjamin Aulagnier,Senegal,Senegal,Attack,FR1,,True,
+354040,Ablaye Mbengue,Senegal,Senegal,Attack,RU1,,False,1500000.0
+354214,John Mary,Nigeria,Cameroon,Attack,SER1,21.87816563997262,False,3500000.0
+354361,Frank Anguissa,Cameroon,Cameroon,Midfield,FR1,20.62422997946612,True,40000000.0
+354814,M'Bala Nzola,Angola,Angola,Attack,IT1,20.969199178644764,True,10000000.0
+355104,Pepín Machín,Equatorial Guinea,Equatorial Guinea,Midfield,IT1,20.40520191649555,True,2600000.0
+355350,Abdoulaye Sanogo,Mali,Mali,Midfield,BE1,,False,200000.0
+355483,Emmanuel Oti,Ghana,Ghana,Attack,DK1,,False,400000.0
+355501,Amadou Diawara,Guinea,Guinea,Midfield,IT1,17.95482546201232,True,23000000.0
+355633,Patrick Kpozo,Ghana,Ghana,Defender,SE1,17.998631074606433,False,500000.0
+355689,Sory Kaba,Guinea,Guinea,Attack,ES1,22.00958247775496,True,3000000.0
+355861,Arnaut Danjuma,Nigeria,Netherlands,Attack,NL1,19.41409993155373,True,50000000.0
+356117,Onyekachi Silas,Nigeria,Nigeria,Attack,PO1,,False,225000.0
+356118,Suleiman Abdullahi,Nigeria,Nigeria,Attack,L1,,True,2000000.0
+357117,Alban Lafont,Burkina Faso,Cote d'Ivoire,Goalkeeper,FR1,16.435318275154003,True,20000000.0
+357159,Mésaque Djú,Guinea-Bissau,Portugal,Attack,KR1,,False,1000000.0
+357162,Florentino,Angola,Portugal,Midfield,PO1,19.370294318959616,True,22000000.0
+357310,Christian Gomis,Senegal,Senegal,Attack,C1,,False,
+357701,Marius Noubissi,Cameroon,Cameroon,Attack,BE1,,False,1300000.0
+357785,Geraldo,Mozambique,Mozambique,Midfield,PO1,,False,100000.0
+357858,Marc Tsoungui,Cameroon,Switzerland,Defender,C1,18.00684462696783,False,1500000.0
+358025,Brandon Baiye,Cameroon,Belgium,Midfield,BE1,17.508555783709788,True,800000.0
+358143,Chidozie Awaziem,Nigeria,Nigeria,Defender,PO1,19.173169062286107,True,6000000.0
+358195,David Nwolokor,Nigeria,Nigeria,Goalkeeper,KR1,18.976043805612594,False,250000.0
+358250,Joseph Aidoo,Ghana,Ghana,Defender,SE1,19.849418206707735,True,8000000.0
+358512,Ibrahima Conté,Guinea,Guinea,Defender,RO1,,False,800000.0
+358719,Joseph Amoah,Ghana,Ghana,Midfield,PO1,,False,800000.0
+358948,Bright Osayi-Samuel,Nigeria,Nigeria,Defender,GB1,19.665982203969882,True,9000000.0
+358981,Kingsley Fobi,Ghana,Ghana,Defender,ES1,,True,250000.0
+358985,Yaw Yeboah,Ghana,Ghana,Attack,NL1,,False,1800000.0
+359210,Alfa Semedo,Guinea-Bissau,Guinea-Bissau,Midfield,PO1,19.852156057494867,True,4000000.0
+359375,Johnson Owusu,Ghana,Ghana,Attack,PO1,,False,150000.0
+359380,Evans Mensah,Ghana,Ghana,Attack,PO1,,False,250000.0
+359461,Stanley Awurum,Nigeria,Nigeria,Attack,PO1,,False,425000.0
+359678,Ernest Antwi,Ghana,Ghana,Attack,UKR1,,False,500000.0
+360140,Majeed Ashimeru,Ghana,Ghana,Midfield,A1,19.887748117727583,False,3500000.0
+360239,Charles Ankomah,Ghana,Ghana,Midfield,BE1,,False,250000.0
+360711,Mo Dauda,Ghana,Ghana,Attack,BE1,,False,1200000.0
+361914,Nayef Aguerd,Morocco,Morocco,Defender,FR1,22.253251197809718,True,38000000.0
+362291,William Togui,Côte d'Ivoire,Cote d'Ivoire,Attack,BE1,,False,1300000.0
+363537,Simon Diédhiou,Senegal,Senegal,Attack,BE1,,False,850000.0
+363714,Abukar Mohamed,Somalia,Finland,Midfield,UKR1,,False,100000.0
+364232,Ibrahima Wadji,Senegal,Senegal,Attack,TR1,20.711841204654345,True,1200000.0
+364233,Sidy Sarr,Senegal,Senegal,Midfield,PO1,,False,2000000.0
+364234,Pape Abou Cissé,Senegal,Senegal,Defender,FR1,19.299110198494184,True,8000000.0
+364237,Mamadou Loum,Senegal,Senegal,Midfield,PO1,21.50034223134839,True,5000000.0
+364238,Alhassane Sylla,Senegal,Senegal,Defender,PO1,21.935660506502394,False,275000.0
+364239,Moussa Koné,Senegal,Senegal,Attack,C1,18.78713210130048,True,4000000.0
+364240,Moussa Wagué,Senegal,Senegal,Defender,BE1,18.247775496235455,True,7500000.0
+364295,Ibrahim Alhassan,Nigeria,Nigeria,Midfield,PO1,,False,650000.0
+364299,Obinna Nwobodo,Nigeria,Nigeria,Midfield,TR1,23.800136892539356,False,3000000.0
+364370,Mory Konaté,Guinea,Guinea,Midfield,BE1,25.782340862423,False,1000000.0
+364405,Adama Traoré,Mali,Mali,Attack,FR1,23.208761122518823,True,5000000.0
+364408,Mimito Biai,Guinea-Bissau,Guinea-Bissau,Midfield,GR1,,False,400000.0
+364567,Khadim Rassoul,Senegal,Senegal,Defender,BE1,19.498973305954827,False,1600000.0
+364854,Saliou Guindo,Mali,Mali,Attack,GR1,,False,
+364857,Falaye Sacko,Mali,Mali,Defender,BE1,20.27652292950034,True,4000000.0
+365172,Patson Daka,Zambia,Zambia,Attack,GB1,,True,22000000.0
+365175,Benson Sakala,Zambia,Zambia,Midfield,TS1,26.811772758384667,False,375000.0
+365451,Daouda Peeters,Guinea,Belgium,Midfield,BE1,,False,1000000.0
+365861,Ubong Ekpai,Nigeria,Nigeria,Attack,TS1,,False,
+366045,Ablie Jallow,Gambia,The Gambia,Midfield,FR1,18.65571526351814,True,2000000.0
+366047,Yankuba Jarju,Gambia,The Gambia,Attack,SER1,,False,
+366746,Yahia Attiyat Allah,Morocco,Morocco,Defender,GR1,24.35044490075291,False,2500000.0
+367232,Eric Kitolano,DR Congo,Norway,Midfield,NO1,22.351813826146476,False,1000000.0
+368612,Merveille Bokadi,DR Congo,DR Congo,Defender,BE1,20.698151950718685,False,3500000.0
+368889,Isaac Matondo,DR Congo,Belgium,Midfield,BE1,,False,
+369381,Modou Badjie,Gambia,The Gambia,Midfield,IT1,,True,50000.0
+369384,Mohamed Badamosi,Gambia,The Gambia,Attack,RO1,,False,2000000.0
+369678,Moses Opondo,Uganda,Uganda,Midfield,DK1,18.67488021902806,False,500000.0
+370522,Serge Tabekou,Cameroon,Cameroon,Attack,BE1,,False,750000.0
+371319,Gabriel Okechukwu,Nigeria,Nigeria,Attack,UKR1,,False,250000.0
+372267,Guus Til,Zambia,Netherlands,Midfield,NL1,18.751540041067763,True,15000000.0
+373941,Joël Bopesu,DR Congo,France,Defender,UKR1,,False,500000.0
+374279,Lanre Kehinde,Nigeria,Nigeria,Attack,TR1,,False,350000.0
+374281,Christian Bassogog,Cameroon,Cameroon,Attack,DK1,19.860369609856264,False,4500000.0
+374987,Elves Baldé,Guinea-Bissau,Guinea-Bissau,Attack,PO1,19.249828884325805,False,650000.0
+375039,Emmanuel Hackman,Ghana,Togo,Defender,PO1,,False,800000.0
+375383,Romário Baró,Guinea-Bissau,Portugal,Midfield,PO1,19.430527036276523,False,9000000.0
+375710,Jeando Fuchs,Cameroon,Cameroon,Midfield,SC1,,False,2000000.0
+375854,Sodiq Fatai,Nigeria,Nigeria,Attack,PO1,,False,600000.0
+375877,Vakoun Bayo,Côte d'Ivoire,Cote d'Ivoire,Attack,SC1,21.99315537303217,True,5000000.0
+375881,Ismaël Diallo,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,20.418891170431213,True,1500000.0
+375885,Ibrahim Sangaré,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,18.590006844626966,True,35000000.0
+377605,Hamdou Elhouni,Libya,Libya,Attack,PO1,,False,1400000.0
+377641,Moatasem Al-Musrati,Libya,Libya,Midfield,PO1,23.23340177960301,True,16000000.0
+378174,Jardel,Guinea-Bissau,Guinea-Bissau,Attack,PO1,23.794661190965094,False,425000.0
+379870,David Kiki,Benin,Benin,Defender,FR1,23.737166324435318,True,1200000.0
+380301,Mathaus,Cape Verde,Cape Verde,Defender,PO1,,False,425000.0
+380409,João Jaquité,Guinea-Bissau,Guinea-Bissau,Midfield,PO1,,False,500000.0
+380415,Henry Onyekuru,Nigeria,Nigeria,Attack,BE1,18.086242299794662,True,13000000.0
+380416,Eric Ocansey,Ghana,Ghana,Attack,BE1,,False,1700000.0
+381360,Aliko Bala,Nigeria,Nigeria,Attack,BE1,,False,350000.0
+382774,Nicky Beloko,Cameroon,Switzerland,Midfield,BE1,19.509924709103355,False,2600000.0
+383153,Kelechi Nwakali,Nigeria,Nigeria,Midfield,NL1,19.238877481177276,True,1000000.0
+383400,Ronald Pfumbidzai,Zimbabwe,Zimbabwe,Defender,DK1,,False,750000.0
+384060,Tino Kadewere,Zimbabwe,Zimbabwe,Attack,SE1,19.583846680355922,True,14000000.0
+384667,Kévin Zinga,Congo,France,Attack,FR1,,True,
+384807,Thomas Agyepong,Ghana,Ghana,Attack,BE1,,False,400000.0
+386126,Okechukwu Azubuike,Nigeria,Nigeria,Midfield,TR1,18.299794661190965,False,2000000.0
+386552,Lassana Coulibaly,Mali,Mali,Midfield,FR1,19.32375085557837,True,5000000.0
+387378,Luther Singh,South Africa,South Africa,Attack,PO1,,False,3000000.0
+388313,Tercious Malepe,South Africa,South Africa,Midfield,UKR1,,False,450000.0
+388382,Assan Ceesay,Gambia,The Gambia,Attack,C1,22.29158110882957,True,3000000.0
+388581,Cafú Phete,South Africa,South Africa,Midfield,PO1,21.240246406570844,False,700000.0
+389581,Eyob Zambataro,Ethiopia,Italy,Midfield,IT1,,True,325000.0
+390478,Kobamelo Kodisang,South Africa,South Africa,Attack,PO1,22.93223819301848,False,1500000.0
+390667,Jean-Armel Drolé,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,,False,1000000.0
+391065,Hamed Traoré,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,17.371663244353183,True,22000000.0
+391719,Domingos Quina,Guinea-Bissau,Portugal,Midfield,GB1,18.72416153319644,True,5000000.0
+392591,Chiedozie Ogbene,Nigeria,Ireland,Attack,GB1,20.750171115674195,True,8000000.0
+392757,Marc Guéhi,Côte d'Ivoire,England,Defender,GB1,19.468856947296374,True,70000000.0
+392810,Casimir Ninga,Chad,Chad,Attack,FR1,,True,3000000.0
+392964,Emmanuel Latte Lath,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,18.510609171800137,True,18000000.0
+393493,Ali Samake,Mali,Mali,Defender,IT1,,True,175000.0
+394345,Mohamed Rabbas,Morocco,Morocco,Midfield,IT1,,True,125000.0
+395107,Joss Didiba,Cameroon,Cameroon,Midfield,TS1,24.646132785763175,False,350000.0
+395447,Erin Pinheiro,Cape Verde,Cape Verde,Midfield,FR1,,True,150000.0
+395653,David Sangaré,Mali,Russia,Goalkeeper,RU1,,False,250000.0
+396516,Nicholas Opoku,Ghana,Ghana,Defender,IT1,20.919917864476385,True,1500000.0
+396583,Mário Évora,Cape Verde,Cape Verde,Goalkeeper,PO1,,False,
+397171,Gideon Mensah,Ghana,Ghana,Defender,A1,20.511978097193705,True,4000000.0
+397609,Joel Fameyeh,Ghana,Ghana,Attack,RU1,22.16016427104723,False,1500000.0
+398014,Alvin Segbia,DR Congo,DR Congo,Attack,BE1,,False,50000.0
+398057,João Ricciulli,Guinea-Bissau,Guinea-Bissau,Attack,IT1,,True,100000.0
+398709,David Nazim,Nigeria,Nigeria,Midfield,GR1,,False,250000.0
+398807,Olivier Kingue,Cameroon,Cameroon,Defender,BE1,,False,300000.0
+398808,Martin Hongla,Cameroon,Cameroon,Midfield,ES1,18.798083504449007,True,5000000.0
+398809,Aly Malle,Mali,Mali,Attack,TR1,,False,500000.0
+398886,Merveil Ndockyt,Congo,Congo,Midfield,ES1,19.94798083504449,True,1000000.0
+399369,Beni Baningime,DR Congo,DR Congo,Midfield,GB1,19.312799452429843,True,3000000.0
+400931,Ibrahima Diallo,Guinea,Guinea,Defender,IT1,,True,75000.0
+401176,Eric Omondi,Kenya,Kenya,Attack,RO1,,False,
+401475,Oscar,Liberia,Liberia,Midfield,TS1,19.55373032169747,False,10000000.0
+401736,Yaya Sithole,South Africa,South Africa,Midfield,PO1,21.650924024640656,False,600000.0
+401836,Bassem Srarfi,Tunisia,Tunisia,Attack,BE1,,False,3000000.0
+401918,David Enogela,Nigeria,Nigeria,Midfield,UKR1,,False,100000.0
+401921,Funsho Bamgboye,Nigeria,Nigeria,Attack,TR1,,False,
+401922,Samuel Chukwueze,Nigeria,Nigeria,Attack,ES1,19.446954140999317,True,30000000.0
+401923,Victor Osimhen,Nigeria,Nigeria,Attack,L1,18.00958247775496,True,120000000.0
+401935,Orji Okwonkwo,Nigeria,Nigeria,Attack,IT1,,True,2000000.0
+401987,Siaka Bagayoko,Mali,Mali,Defender,UKR1,,False,200000.0
+402002,Mamady Diarra,Mali,Mali,Attack,ES1,,True,300000.0
+402004,Mamadou Fofana,Mali,Mali,Defender,TR1,18.001368925393567,True,3500000.0
+402008,Amadou Haidara,Mali,Mali,Midfield,A1,18.48596851471595,True,24000000.0
+402010,Sékou Koïta,Mali,Mali,Attack,A1,19.1129363449692,False,12500000.0
+402106,Fodé Camara,Guinea,Guinea,Defender,FR1,,True,400000.0
+402112,Morlaye Sylla,Guinea,Guinea,Midfield,PO1,23.928815879534564,False,3000000.0
+402117,Jules Keita,Guinea,Guinea,Attack,FR1,,True,2000000.0
+406281,Moussa Diallo,Senegal,Belgium,Attack,BE1,,False,200000.0
+406608,Thierno Ballo,Côte d'Ivoire,Austria,Attack,A1,19.66050650239562,False,6000000.0
+407263,Mamadou Traoré,Mali,Mali,Defender,PO1,,False,900000.0
+407356,Gildo,Mozambique,Mozambique,Attack,PO1,,False,175000.0
+407577,Chima Akas,Nigeria,Nigeria,Defender,PO1,,False,500000.0
+407907,Gelson Dala,Angola,Angola,Attack,PO1,,False,2500000.0
+409100,Sincere Seth,Nigeria,Nigeria,Defender,TR1,,False,300000.0
+409103,Usman Mohammed,Nigeria,Nigeria,Midfield,PO1,22.33264887063655,False,400000.0
+409106,Peter Etebo,Nigeria,Nigeria,Midfield,PO1,20.188911704312115,True,7000000.0
+409513,Sekou Sidibe,Côte d'Ivoire,Belgium,Attack,BE1,,False,700000.0
+409886,Úmaro Embaló,Guinea-Bissau,Portugal,Attack,NL1,21.319644079397673,False,1500000.0
+410212,Sori Mané,Guinea-Bissau,Guinea-Bissau,Midfield,PO1,,False,500000.0
+410225,Ismaïla Sarr,Senegal,Senegal,Attack,FR1,18.379192334017795,True,40000000.0
+410226,Momo Mbaye,Senegal,Senegal,Goalkeeper,PO1,,False,400000.0
+410237,Moussa Seydi,Senegal,Senegal,Attack,FR1,,True,200000.0
+410238,Djibril Diaw,Senegal,Senegal,Defender,PL1,21.1088295687885,True,500000.0
+410425,Yves Bissouma,Côte d'Ivoire,Mali,Midfield,FR1,19.50171115674196,True,35000000.0
+410649,Afimico Pululu,Angola,DR Congo,Attack,C1,18.275154004106778,True,5000000.0
+411928,Zaka,Algeria,Algeria,Attack,ES1,,True,300000.0
+412597,John Kitolano,DR Congo,Norway,Defender,NO1,20.257357973990416,False,400000.0
+413245,Fernand Mayembo,Congo,Congo,Defender,FR1,,True,800000.0
+413605,David Okereke,Nigeria,Nigeria,Attack,IT1,18.83915126625599,True,11000000.0
+414908,Marshall Munetsi,Zimbabwe,Zimbabwe,Midfield,FR1,23.02258726899384,True,15000000.0
+415194,Bakery Jatta,Gambia,The Gambia,Attack,L1,18.069815195071868,True,2500000.0
+415271,Abdoulaye Diallo,Senegal,Senegal,Attack,PO1,,False,300000.0
+415383,Hervé Koffi,Burkina Faso,Burkina Faso,Goalkeeper,FR1,20.706365503080082,True,6000000.0
+415454,Keba Coly,Senegal,Senegal,Attack,IT1,,True,125000.0
+415551,Abdel Diarra,Côte d'Ivoire,Cote d'Ivoire,Defender,TR1,,False,300000.0
+415679,Nassim Hnid,Tunisia,Tunisia,Defender,GR1,,False,900000.0
+416108,Youcef Atal,Algeria,Algeria,Defender,BE1,21.248459958932237,True,25000000.0
+416802,Thierry Lutonda,DR Congo,Belgium,Defender,BE1,18.67488021902806,False,600000.0
+417515,Mbaye Seck,Senegal,Senegal,Midfield,IT1,,True,75000.0
+418173,Djihad Bizimana,Rwanda,Rwanda,Midfield,BE1,21.54962354551677,False,1000000.0
+418571,Hamza Rafia,Tunisia,Tunisia,Midfield,BE1,22.379192334017795,True,1700000.0
+419500,Collins Tanor,Ghana,Ghana,Midfield,DK1,,False,150000.0
+419596,Saturday Erimuya,Nigeria,Nigeria,Defender,ES1,,True,300000.0
+419597,Iyayi Atiemwen,Nigeria,Nigeria,Attack,TR1,,False,2600000.0
+421636,Samson Iyede,Nigeria,Nigeria,Attack,DK1,22.99794661190965,False,600000.0
+421637,Frank Onyeka,Nigeria,Nigeria,Midfield,DK1,19.496235455167692,True,10000000.0
+421824,Yannick Toure,Senegal,Switzerland,Attack,C1,20.878850102669404,False,600000.0
+422377,Aboubakary Koita,Senegal,Mauritania,Attack,BE1,19.7782340862423,False,5000000.0
+422380,Bernard Tekpetey,Ghana,Ghana,Attack,L1,,True,5500000.0
+422715,Arial Mendy,Senegal,Senegal,Defender,FR1,,True,800000.0
+422850,Ghislain Konan,Côte d'Ivoire,Cote d'Ivoire,Defender,PO1,21.01574264202601,True,8000000.0
+422851,Stanley Amuzie,Nigeria,Nigeria,Defender,IT1,,True,800000.0
+422893,Moataz Zemzemi,Tunisia,Tunisia,Midfield,FR1,,True,900000.0
+423604,Francis Amuzu,Ghana,Ghana,Attack,BE1,18.360027378507873,False,9000000.0
+423678,Meschack Elia,DR Congo,DR Congo,Attack,C1,22.524298425735797,True,8000000.0
+424051,Samuel Kalu,Nigeria,Nigeria,Attack,GB1,,True,10000000.0
+424204,Alphonso Davies,Ghana,Canada,Defender,L1,18.16290212183436,True,80000000.0
+424709,Cheick Timite,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,2000000.0
+425400,Farid El Melali,Algeria,Algeria,Attack,FR1,,True,2000000.0
+426648,Ibrahima Sory Sankhon,Guinea,Guinea,Defender,BE1,,False,900000.0
+426723,Mohamed Camara,Guinea,Guinea,Defender,C1,,False,
+426734,Serge Arnaud Aka,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,525000.0
+426790,Ngonda Muzinga,Congo,DR Congo,Defender,FR1,,True,1000000.0
+427100,Matar Dieye,Senegal,Senegal,Attack,UKR1,,False,700000.0
+427161,Lebo Mothiba,South Africa,South Africa,Attack,FR1,21.010266940451746,True,7000000.0
+427605,Aaron Boupendza,Gabon,Gabon,Attack,RO1,,False,8500000.0
+428954,Stéphane Diarra,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,16.55852156057495,True,3000000.0
+429086,Nana Ampomah,Ghana,Ghana,Attack,BE1,,False,2500000.0
+429901,Paul Akouokou,Côte d'Ivoire,Cote d'Ivoire,Midfield,ES1,22.72416153319644,True,5000000.0
+429975,Teenage Hadebe,Zimbabwe,Zimbabwe,Defender,TR1,23.822039698836413,False,2000000.0
+430579,Idrissa Doumbia,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,4500000.0
+431539,Gouné Niangadou,Mali,Mali,Midfield,BE1,,False,300000.0
+431561,Roberto Massimo,Ghana,Germany,Attack,L1,17.22108145106092,True,3000000.0
+433049,Youssef En-Nesyri,Morocco,Morocco,Attack,ES1,19.586584531143053,True,40000000.0
+434015,Terry Ablade,Ghana,Finland,Attack,GB1,,True,200000.0
+434676,Ronaldo Vieira,Guinea-Bissau,Guinea-Bissau,Midfield,GB1,17.95208761122519,True,7000000.0
+435406,Demba Thiam,Senegal,Senegal,Goalkeeper,IT1,,True,500000.0
+435807,Alasana Manneh,Gambia,The Gambia,Midfield,PL1,21.259411362080765,False,1200000.0
+435808,Lazare Amani,Côte d'Ivoire,Cote d'Ivoire,Midfield,BE1,18.31895961670089,False,5000000.0
+435821,Alex Bangura,Sierra Leone,Sierra Leone,Defender,NL1,,False,900000.0
+442118,Erick Otieno,Kenya,Kenya,Midfield,SE1,23.260780287474333,False,1800000.0
+442320,Didier Lamkel Zé,Cameroon,Cameroon,Attack,BE1,21.848049281314168,True,4500000.0
+442805,Iddrisu Baba,Ghana,Ghana,Midfield,ES1,22.439425051334702,True,3500000.0
+442942,Mohammed Kadiri,Ghana,Ghana,Midfield,UKR1,,False,2500000.0
+443263,Abou Ouattara,Côte d'Ivoire,Burkina Faso,Attack,PO1,,False,800000.0
+443683,Ohoulo Framelin,Cameroon,Cameroon,Goalkeeper,PO1,,False,100000.0
+444387,Lamin Jawo,Gambia,The Gambia,Attack,IT1,21.305954825462013,True,400000.0
+445610,Siyabonga Ngezana,South Africa,South Africa,Defender,RO1,25.960301163586585,False,3500000.0
+445616,Gift Links,South Africa,South Africa,Midfield,DK1,20.914442162902123,False,2500000.0
+445926,Joseph Tetteh,Ghana,Ghana,Midfield,IT1,,True,75000.0
+445939,Omar Marmoush,Egypt,Egypt,Attack,L1,21.39630390143737,True,75000000.0
+447221,Hamza Mendyl,Morocco,Morocco,Defender,FR1,19.693360711841205,True,7000000.0
+448466,Jovane Cabral,Cape Verde,Cape Verde,Attack,PO1,20.046543463381244,True,10000000.0
+448468,Jefferson Encada,Guinea-Bissau,Guinea-Bissau,Defender,PO1,19.367556468172484,False,400000.0
+448854,Emmanuel Dennis,Nigeria,Nigeria,Attack,UKR1,18.625598904859686,True,17000000.0
+449844,Mohamed Ezzarfani,Morocco,Morocco,Attack,ES1,,True,500000.0
+450196,Ugochukwu Oduenyi,Nigeria,Nigeria,Attack,UKR1,,False,150000.0
+451317,Kennedy Boateng,Ghana,Togo,Defender,A1,19.682409308692677,False,1200000.0
+451340,Nunoo Sarpei,Ghana,Ghana,Midfield,L1,,True,700000.0
+451801,Abdul Mumin,Ghana,Ghana,Defender,DK1,19.069130732375086,True,5000000.0
+451848,Geoffrey Acheampong,Ghana,Ghana,Missing,FR1,,True,250000.0
+452238,Samuel Oum Gouet,Cameroon,Cameroon,Midfield,RO1,,False,2000000.0
+452477,Junior Adamu,Nigeria,Austria,Attack,A1,19.15400410677618,True,8000000.0
+452584,Bruny Nsimba,Angola,Belgium,Attack,BE1,19.857631759069132,False,2500000.0
+453376,Joseph Okumu,Kenya,Kenya,Defender,SE1,22.255989048596852,True,9000000.0
+453845,Idé Colubali,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,100000.0
+454126,Iduitua David,Nigeria,Nigeria,Attack,PO1,,False,100000.0
+455327,Mozino,Côte d'Ivoire,Cote d'Ivoire,Attack,PO1,,False,200000.0
+456080,Karim Aribi,Algeria,Algeria,Attack,FR1,,True,1000000.0
+456467,Mamadou Diarra,Senegal,Senegal,Defender,TR1,,False,1500000.0
+457681,Shaka Mawuli Eklu,Ghana,Ghana,Midfield,IT1,,True,200000.0
+457728,Mustapha Bundu,Sierra Leone,Sierra Leone,Attack,DK1,,False,3000000.0
+457743,Mohamed Konaté,Côte d'Ivoire,Burkina Faso,Attack,RU1,18.718685831622178,False,3000000.0
+457773,Abdallah Basit,Ghana,Ghana,Midfield,IT1,,True,150000.0
+457782,Owusu,Ghana,Ghana,Attack,ES1,,True,1000000.0
+460602,Franck Djoulou,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,,True,200000.0
+461882,Khanya Leshabela,South Africa,South Africa,Midfield,GB1,,True,100000.0
+462348,Mostafa Mohamed,Egypt,Egypt,Attack,TR1,23.17864476386037,True,10000000.0
+462738,Naoufel Khacef,Algeria,Algeria,Defender,PO1,22.85284052019165,False,1200000.0
+462784,Jourdain Assen,Cameroon,Cameroon,Missing,GR1,,False,50000.0
+463332,Emmanuel Apeh,Nigeria,Nigeria,Attack,ES1,,True,450000.0
+463610,Loïc Mbe Soh,Cameroon,France,Defender,GB1,19.247091033538673,True,5000000.0
+463613,Yann Gboho,Côte d'Ivoire,France,Attack,FR1,18.458590006844627,True,18000000.0
+463738,Mardochée Nzita,DR Congo,Belgium,Defender,IT1,20.61327857631759,True,1500000.0
+465003,Michael Scarf,Ghana,Ghana,Defender,IT1,,True,75000.0
+465104,Yosef Samuel,Ethiopia,United States,Attack,DK1,,False,150000.0
+466810,Ansu Fati,Guinea-Bissau,Spain,Attack,ES1,17.897330595482547,True,80000000.0
+467610,Shinga,South Africa,South Africa,Defender,PO1,23.249828884325805,False,350000.0
+467616,Luke Le Roux,South Africa,South Africa,Midfield,NL1,23.45242984257358,False,1000000.0
+467623,Lyle Foster,South Africa,South Africa,Attack,FR1,18.32991101984942,True,13000000.0
+467720,Youssoufa Moukoko,Cameroon,Germany,Attack,L1,15.68788501026694,True,30000000.0
+468191,William Tchuameni,Cameroon,Cameroon,Attack,DK1,,False,150000.0
+468234,Ibrahima Savane,Guinea,France,Defender,SC1,,False,300000.0
+468929,Lemouya Goudiaby,Senegal,Senegal,Defender,FR1,,True,350000.0
+469213,Anthony Lokosa,Nigeria,Nigeria,Attack,SER1,,False,
+469669,Yvan Neyou,Cameroon,Cameroon,Midfield,FR1,23.512662559890487,True,5000000.0
+469976,Christopher Operi,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,24.17248459958932,True,4000000.0
+470960,Jacob Adebanjo,Nigeria,Nigeria,Defender,PO1,,False,100000.0
+471145,Michael Baidoo,Ghana,Ghana,Midfield,SE1,,False,1800000.0
+471286,Thabo Cele,South Africa,South Africa,Midfield,PL1,24.739219712525667,False,650000.0
+471938,Alfie Agyeman,Ghana,Ghana,Attack,SC1,23.293634496919918,False,100000.0
+472161,Mamadou Coulibaly,Senegal,Senegal,Midfield,IT1,18.075290896646134,True,3000000.0
+473201,Frank Boya,Cameroon,Cameroon,Midfield,BE1,21.166324435318277,True,2200000.0
+474811,Sulaiman Oyewale,Nigeria,Nigeria,Defender,IT1,,True,175000.0
+476527,Kenny Rocha Santos,Cape Verde,Cape Verde,Midfield,BE1,,False,2000000.0
+477306,Hilary Gong,Nigeria,Nigeria,Attack,PL1,,False,450000.0
+477477,Emmanuel Boateng,Ghana,Ghana,Midfield,SE1,24.150581793292265,False,1200000.0
+477481,Ibrahim Tanko,Ghana,Ghana,Attack,SER1,19.255304585900067,False,700000.0
+477681,Musah Nuhu,Ghana,Ghana,Defender,C1,,False,
+477834,Ilyes Chetti,Algeria,Algeria,Defender,FR1,27.488021902806295,True,750000.0
+478198,Franck Kanouté,Senegal,Senegal,Midfield,IT1,18.715947980835043,True,1200000.0
+479037,Keanu Baccus,South Africa,Australia,Midfield,SC1,24.06570841889117,False,900000.0
+479589,Aliou Badji,Senegal,Senegal,Attack,SE1,19.310061601642712,True,1800000.0
+479941,Kofi Atta,Ghana,Ghana,Attack,TR1,,False,100000.0
+480705,Cherif Ndiaye,Senegal,Senegal,Attack,BE1,20.955509924709105,False,6000000.0
+481091,Silas Gnaka,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,,False,2000000.0
+481166,Hakim Ouro-Sama,Togo,Togo,Defender,PO1,,False,200000.0
+481173,Mady Camara,Guinea,Guinea,Midfield,FR1,19.33744010951403,True,15000000.0
+481178,Christ Kouadio,Côte d'Ivoire,Cote d'Ivoire,Defender,RO1,21.097878165639973,False,350000.0
+481513,Koffi Kouao,Côte d'Ivoire,Cote d'Ivoire,Defender,PO1,18.62012320328542,True,2500000.0
+481514,Francis Cann,Ghana,Ghana,Attack,PO1,,False,400000.0
+481903,Rooney Eva,Cameroon,Cameroon,Attack,GR1,,False,500000.0
+482072,Kévin Denkey,Togo,Togo,Attack,FR1,18.086242299794662,True,16000000.0
+482145,Issah Abass,Ghana,Ghana,Attack,L1,19.928815879534564,True,1500000.0
+483545,Tristan Nydam,Zimbabwe,England,Midfield,SC1,,False,500000.0
+485424,Moussa Djenepo,Mali,Mali,Attack,BE1,18.63107460643395,True,13000000.0
+485706,Amadou Onana,Senegal,Belgium,Midfield,L1,18.874743326488705,True,55000000.0
+485729,Fashion Sakala,Zambia,Zambia,Attack,BE1,21.319644079397673,False,6000000.0
+485964,Isaac Matondo,DR Congo,France,Attack,FR1,,True,300000.0
+486051,Marco Kana,DR Congo,Belgium,Defender,BE1,16.895277207392198,False,4500000.0
+486477,Edo Kayembe,DR Congo,DR Congo,Midfield,GB1,,True,5000000.0
+486537,Sekou Camara,Guinea,Guinea,Attack,RO1,,False,
+486624,Musa Barrow,Gambia,The Gambia,Attack,IT1,19.21697467488022,True,20000000.0
+487114,Solomon Owusu,Ghana,Norway,Defender,NO1,29.760438056125942,False,600000.0
+487428,Nikola Tavares,South Africa,Croatia,Defender,GB1,,True,
+488656,Siriki Dembélé,Côte d'Ivoire,Scotland,Attack,GB1,,True,2800000.0
+489971,Exaucé Ngassaki,Congo,Congo,Attack,FR1,,True,150000.0
+490223,Ibrahima Koné,Mali,Mali,Attack,NO1,18.652977412731005,True,4500000.0
+490288,Mamadouba Diaby,Côte d'Ivoire,Guinea,Defender,SE1,26.95687885010267,False,275000.0
+490292,Momo Yansane,Guinea,Guinea,Attack,RU1,,False,1200000.0
+490297,Mamadou Kané,Guinea,Guinea,Midfield,GR1,,False,1000000.0
+490307,Enock Mwepu,Zambia,Zambia,Midfield,GB1,,True,20000000.0
+490308,Emmanuel Banda,Zambia,Zambia,Midfield,KR1,,False,900000.0
+490309,Edward Chilufya,Zambia,Zambia,Attack,SE1,18.414784394250514,False,2500000.0
+490417,Ibrahima Niane,Senegal,Senegal,Attack,FR1,,True,9000000.0
+490421,Momo Mbaye,Senegal,Senegal,Defender,ES1,24.11498973305955,True,700000.0
+490426,Krépin Diatta,Senegal,Senegal,Midfield,NO1,18.0041067761807,True,21000000.0
+490760,Tchamba,Cameroon,Cameroon,Defender,FR1,18.976043805612594,True,1000000.0
+491890,Stephen Odey,Nigeria,Nigeria,Attack,C1,19.718001368925393,True,2500000.0
+491960,Benito,Côte d'Ivoire,Nigeria,Attack,RU1,19.915126625598905,False,600000.0
+493674,Jack Lahne,Zambia,Sweden,Attack,FR1,,True,1000000.0
+494384,Yusuf Maart,South Africa,South Africa,Midfield,A1,29.9958932238193,False,1000000.0
+494933,Maï Traoré,Guinea,Guinea,Attack,BE1,,False,400000.0
+496871,Rob Nizet,Gambia,Belgium,Defender,NL1,21.76865160848734,False,400000.0
+497799,Felix Vá,Angola,Angola,Attack,SE1,24.867898699520875,False,1000000.0
+498517,Emeka Eze,Nigeria,Nigeria,Attack,A1,20.90075290896646,False,1100000.0
+498557,Jean Freddi Greco,Madagascar,Italy,Midfield,IT1,,True,500000.0
+499857,Iddriss Mohammed,Ghana,Ghana,Midfield,PO1,,False,150000.0
+500067,Chidera Ejuke,Nigeria,Nigeria,Attack,NO1,19.184120465434635,True,9000000.0
+503035,Houssam Ghacha,Algeria,Algeria,Attack,TR1,,False,1100000.0
+503212,Aziz Yakubu,Ghana,Ghana,Attack,PO1,18.639288158795345,False,3000000.0
+503727,Korede Adedoyin,Nigeria,Nigeria,Attack,SC1,,False,200000.0
+503740,Kouadio-Yves Dabila,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,,False,4000000.0
+503976,Dynel Simeu,Cameroon,England,Defender,GB1,,True,1000000.0
+504089,Famana Quizera,Guinea-Bissau,Portugal,Attack,L1,,True,450000.0
+504147,George Bello,Nigeria,United States,Defender,L1,20.024640657084188,True,4000000.0
+504259,Hassane Bandé,Burkina Faso,Burkina Faso,Attack,BE1,18.6694045174538,True,7500000.0
+505198,Mo Sangare,Liberia,Liberia,Midfield,SC1,24.50650239561944,False,200000.0
+505999,Monday Etim,Nigeria,Nigeria,Attack,DK1,24.57221081451061,False,700000.0
+506948,Guy Mbenza,Congo,Congo,Attack,BE1,,False,2500000.0
+508153,Emmanuel Toku,Ghana,Ghana,Midfield,BE1,,False,1000000.0
+509116,Babacar Dione,Senegal,Belgium,Attack,BE1,,False,450000.0
+509235,Théodore Efouba Ayissi,Cameroon,Cameroon,Midfield,FR1,,True,150000.0
+509463,Ousseynou Niang,Senegal,Senegal,Midfield,BE1,22.89664613278576,False,7500000.0
+511168,Abdul Nurudeen,Ghana,Ghana,Goalkeeper,BE1,18.392881587953458,False,600000.0
+512916,Panutche Camara,Guinea-Bissau,Guinea-Bissau,Midfield,GB1,25.505817932922657,True,450000.0
+513158,Fadiga Ouattara,Côte d'Ivoire,France,Attack,FR1,,True,200000.0
+513295,Alioune Ndour,Senegal,Senegal,Attack,BE1,,False,900000.0
+514304,Nélson da Luz,Angola,Angola,Attack,PO1,23.906913073237508,False,1000000.0
+517372,Mohamed Abdallah,Comoros,Comoros,Defender,BE1,,False,400000.0
+518943,Ahmed Yasser Rayan,Egypt,Egypt,Attack,TR1,,False,1400000.0
+519226,Jabez Makanda,Angola,Angola,Midfield,L1,,True,200000.0
+520054,Moïse Sakava,Cameroon,Cameroon,Midfield,FR1,,True,200000.0
+520438,Abdelmounaim Boutouil,Morocco,Morocco,Defender,BE1,22.47501711156742,False,550000.0
+520461,Honoré Kalala,Malawi,DR Congo,Defender,DK1,,False,50000.0
+520530,Fali Candé,Guinea-Bissau,Guinea-Bissau,Defender,PO1,19.603011635865844,True,3000000.0
+520815,Ousseynou Ba,Senegal,Senegal,Defender,FR1,21.637234770704996,True,5000000.0
+521127,Ayoub El Kaabi,Morocco,Morocco,Attack,TR1,28.1533196440794,False,5000000.0
+522681,Ben Lhassine Kone,Côte d'Ivoire,Cote d'Ivoire,Midfield,IT1,19.29637234770705,True,900000.0
+522719,Samuel Obeng,Ghana,Ghana,Attack,ES1,23.222450376454482,True,1000000.0
+523228,Kgaogelo Sekgota,South Africa,South Africa,Attack,PO1,,False,650000.0
+524356,Amine Talal,Morocco,Morocco,Midfield,FR1,25.256673511293634,True,1000000.0
+524929,Kévin Zohi,Côte d'Ivoire,Mali,Attack,PO1,,False,2000000.0
+524986,Franklin Wadja,Cameroon,France,Midfield,FR1,,True,900000.0
+524989,Moussa Bana,Cameroon,Cameroon,Defender,FR1,,True,150000.0
+525140,Goduine Koyalipou,Central African Rep.,Central African Republic,Attack,C1,21.374401095140314,True,2500000.0
+525578,Pathé Ciss,Senegal,Senegal,Midfield,PO1,23.37577002053388,True,4000000.0
+526361,Moses Ebiye,Nigeria,Nigeria,Attack,NO1,20.268309377138944,False,450000.0
+526784,Amadou Ciss,Senegal,Senegal,Attack,NL1,,False,1000000.0
+526785,Claudy Mbuyi,DR Congo,France,Attack,A1,26.078028747433265,False,2000000.0
+527959,Henry Uzochukwu,Nigeria,Nigeria,Defender,DK1,,False,250000.0
+529356,Eduardo Baldé,Guinea-Bissau,Guinea-Bissau,Attack,IT1,,True,50000.0
+530742,Fisayo Dele-Bashiru,Nigeria,Nigeria,Midfield,TR1,22.42299794661191,True,8000000.0
+531437,Laurent Kissiedou,Côte d'Ivoire,Cote d'Ivoire,Midfield,TS1,,False,
+531840,Elvis Bwomono,Uganda,Uganda,Defender,SC1,25.089664613278575,False,125000.0
+531949,Ignatius Ganago,Cameroon,Cameroon,Attack,FR1,19.370294318959616,True,8000000.0
+533060,Anderson Cruz,Angola,Angola,Attack,PO1,,False,300000.0
+534375,Mohamed Tijani,Côte d'Ivoire,Benin,Defender,C1,,False,
+534423,Bonera,Mozambique,Mozambique,Defender,PO1,,False,
+534435,Joseph Paintsil,Ghana,Ghana,Attack,BE1,20.410677618069816,False,12000000.0
+534471,Patrick Bahanack,Cameroon,Cameroon,Defender,GR1,,False,250000.0
+534528,Yusuf Lawal,Nigeria,Nigeria,Attack,BE1,19.44147843942505,False,800000.0
+536081,Lawrence Ofori,Ghana,Ghana,Midfield,PO1,20.594113620807665,False,2000000.0
+536455,Mory Bamba,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,,True,100000.0
+536831,Cedric Teguia,Cameroon,Spain,Attack,ES1,18.90485968514716,True,800000.0
+536835,Amad Diallo,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,18.143737166324435,True,50000000.0
+538006,Kwasi Sibo,Ghana,Ghana,Midfield,GB1,20.125941136208077,True,1500000.0
+538773,Chinedu Geoffrey,Nigeria,Nigeria,Attack,UKR1,21.913757700205338,False,1000000.0
+538874,Terem Moffi,Nigeria,Nigeria,Attack,BE1,20.62422997946612,True,25000000.0
+538972,Exaucé Mpembele Boula,DR Congo,France,Midfield,FR1,,True,200000.0
+539262,Philip Azango,Nigeria,Nigeria,Attack,BE1,,False,800000.0
+539612,Siriky Sanogo,Côte d'Ivoire,Cote d'Ivoire,Midfield,IT1,,True,100000.0
+543376,Fode Konaté,Mali,Mali,Defender,PO1,,False,300000.0
+543379,Abdoulaye Diaby,Mali,Mali,Defender,BE1,19.096509240246405,False,1200000.0
+543380,Ibrahim Kane,Mali,Mali,Midfield,UKR1,18.195756331279945,False,1000000.0
+543382,Mohamed Camara,Mali,Mali,Midfield,A1,19.006160164271048,True,30000000.0
+543387,Cheick Doucouré,Mali,Mali,Midfield,FR1,18.477754962354553,True,35000000.0
+543392,Lassana N'Diaye,Mali,Mali,Attack,RU1,,False,400000.0
+543409,Taofiq Jibril,Nigeria,Nigeria,Attack,PO1,,False,200000.0
+543493,Najeeb Yakubu,Ghana,Niger,Midfield,UKR1,18.340862422997947,False,900000.0
+543494,Abdul Yusif,Ghana,Ghana,Defender,SER1,22.89390828199863,False,700000.0
+543499,Mohammed Kudus,Ghana,Ghana,Attack,DK1,17.998631074606433,True,55000000.0
+543501,Ibrahim Sadiq,Ghana,Ghana,Attack,DK1,18.1492128678987,False,4000000.0
+543503,Eric Ayiah,Ghana,Ghana,Attack,FR1,,True,150000.0
+543529,Aguibou Camara,Guinea,Guinea,Midfield,GR1,20.147843942505133,False,5000000.0
+543537,Seydouba Cissé,Guinea,Guinea,Midfield,ES1,,True,
+544586,Kevin Pina,Cape Verde,Cape Verde,Midfield,PO1,23.64955509924709,False,5000000.0
+544784,Zaidu Sanusi,Nigeria,Nigeria,Defender,PO1,19.04996577686516,False,10000000.0
+544794,José Varela,Cape Verde,Cape Verde,Attack,PO1,,False,175000.0
+545400,Billal Messaoudi,Algeria,Algeria,Attack,BE1,23.693360711841205,False,850000.0
+545538,Lameck Banda,Zambia,Zambia,Attack,RU1,18.442162902121833,True,6000000.0
+546176,Brian Oddei,Ghana,Ghana,Attack,IT1,,True,1000000.0
+546415,András Németh,South Africa,Hungary,Attack,BE1,,False,2000000.0
+546527,Philip Yeboah,Ghana,Ghana,Attack,IT1,,True,200000.0
+548650,Osman Bukari,Ghana,Ghana,Attack,BE1,21.727583846680357,True,8000000.0
+548653,Kaya Makosso,Congo,Congo,Midfield,NO1,25.587953456536617,False,200000.0
+548671,Nasiru Moro,Ghana,Ghana,Defender,KR1,21.932922655715263,False,400000.0
+549545,Imadeddine Azzi,Algeria,Algeria,Defender,RU1,,False,
+549791,Augustus Kargbo,Sierra Leone,Sierra Leone,Attack,IT1,,True,650000.0
+549966,Jackson Muleka,DR Congo,DR Congo,Attack,BE1,20.930869267624914,False,6000000.0
+550696,Ibrahim Kargbo Jr.,Sierra Leone,Belgium,Attack,SER1,,False,300000.0
+550862,Haithem Loucif,Algeria,Algeria,Defender,C1,,False,650000.0
+551695,Lassina Traoré,Burkina Faso,Burkina Faso,Attack,NL1,18.46406570841889,False,9000000.0
+551752,Demba Seck,Senegal,Senegal,Attack,IT1,19.72895277207392,True,3000000.0
+552511,Aldaír Ferreira,Angola,Angola,Midfield,RO1,25.76865160848734,False,650000.0
+552534,Patrick,Cape Verde,Cape Verde,Attack,PO1,24.54757015742642,False,250000.0
+553072,Alfred Scriven,Kenya,Kenya,Attack,NO1,,False,
+553874,Youssouf Yalike,Côte d'Ivoire,Cote d'Ivoire,Midfield,ES1,,True,25000.0
+553913,Fallou Njie,Gambia,The Gambia,Defender,IT1,,True,50000.0
+554043,Rudy Monteiro,Cape Verde,Cape Verde,Attack,PO1,,False,
+554175,Alpha Diounkou,Senegal,Senegal,Defender,GB1,,True,300000.0
+554251,Yasser Larouci,Algeria,Algeria,Defender,FR1,20.569472963723477,True,3500000.0
+555703,Baba Fernandes,Guinea-Bissau,Portugal,Defender,PO1,,False,150000.0
+556865,Saad Agouzoul,Morocco,Morocco,Defender,BE1,22.8911704312115,True,1800000.0
+557012,Trova Boni,Burkina Faso,Burkina Faso,Defender,PO1,,False,450000.0
+559979,Abdel Abqar,Morocco,Morocco,Defender,ES1,23.310061601642712,True,7500000.0
+560593,Hicham Boudaoui,Algeria,Algeria,Midfield,FR1,19.942505133470227,True,15000000.0
+561653,Yves Kouadio,Côte d'Ivoire,Cote d'Ivoire,Defender,IT1,,True,75000.0
+562030,Musa Juwara,Gambia,The Gambia,Attack,IT1,18.015058179329227,True,2000000.0
+562391,Ema Twumasi,Ghana,Ghana,Defender,PL1,28.12046543463381,False,1200000.0
+562409,Afeez Aremu,Nigeria,Nigeria,Midfield,NO1,18.297056810403834,True,900000.0
+562734,Prince Ampem,Ghana,Ghana,Attack,KR1,19.805612594113622,False,2000000.0
+563335,Zourdine Thior,Senegal,Senegal,Attack,ES1,,True,300000.0
+563963,Mohammed Salisu,Ghana,Ghana,Defender,ES1,20.205338809034906,True,18000000.0
+564451,Youba Diarra,Mali,Mali,Midfield,A1,19.854893908281998,True,1000000.0
+564489,Kamal Sowah,Ghana,Ghana,Midfield,BE1,18.06160164271047,False,7000000.0
+564545,Edmond Tapsoba,Burkina Faso,Burkina Faso,Defender,PO1,20.407939767282684,True,45000000.0
+564841,Dramane Salou,Burkina Faso,Burkina Faso,Midfield,UKR1,,False,300000.0
+565045,Victor Olatunji,Nigeria,Nigeria,Attack,TS1,23.38398357289528,False,3000000.0
+565852,Ugochukwu Iwu,Nigeria,Armenia,Midfield,RU1,23.630390143737166,False,3000000.0
+566025,Mohamed Abdelmonem,Egypt,Egypt,Defender,FR1,25.574264202600958,True,4000000.0
+566068,Jonathan Cissé,Côte d'Ivoire,Cote d'Ivoire,Defender,RO1,26.247775496235455,False,800000.0
+566221,Bilal Hadraoui,Morocco,France,Defender,FR1,,True,50000.0
+566823,Achraf Dari,Morocco,Morocco,Defender,FR1,23.23066392881588,True,2500000.0
+566861,Issa Bah,Guinea,Luxembourg,Attack,SER1,22.614647501711158,False,700000.0
+567143,Basilio Ndong,Equatorial Guinea,Equatorial Guinea,Defender,RO1,,False,
+567217,Ebrima Colley,Gambia,The Gambia,Attack,IT1,20.0,True,4000000.0
+567586,Kouya Mabea,Côte d'Ivoire,Cote d'Ivoire,Defender,RO1,,False,500000.0
+567587,Habib Sylla,Côte d'Ivoire,Cote d'Ivoire,Defender,PO1,23.381245722108144,False,250000.0
+567738,Igoh Ogbu,Nigeria,Nigeria,Defender,NO1,18.026009582477755,False,11000000.0
+568216,Show,Angola,Angola,Midfield,PO1,20.438056125941138,False,2000000.0
+568532,Kuku Fidelis,Nigeria,Nigeria,Attack,PO1,,False,
+568693,Pape Matar Sarr,Senegal,Senegal,Midfield,FR1,18.0041067761807,True,45000000.0
+568695,Amadou N'Diaye,Senegal,Senegal,Attack,FR1,,True,300000.0
+568696,Cheikh Sabaly,Senegal,Senegal,Attack,FR1,19.326488706365502,True,4000000.0
+568698,Issa Soumaré,Senegal,Senegal,Attack,BE1,20.82135523613963,True,8000000.0
+568701,Lamine Gueye,Senegal,Senegal,Attack,FR1,22.302532511978097,True,3000000.0
+568702,Papa Ndiaga Yade,Senegal,Mauritania,Attack,FR1,19.485284052019164,True,3000000.0
+568728,Pape Sy,Senegal,Senegal,Goalkeeper,BE1,26.321697467488022,True,600000.0
+568733,Djibril Diop,Senegal,Senegal,Defender,C1,,False,
+568750,Mustafa Kizza,Uganda,Uganda,Defender,PO1,,False,400000.0
+568915,Yohana Oscar Mkomola,Tanzania,Tanzania,Attack,UKR1,,False,200000.0
+569056,Jean-Morel Poé,Côte d'Ivoire,Cote d'Ivoire,Attack,UKR1,25.76865160848734,False,500000.0
+569140,Lassine Sinayoko,Mali,Mali,Attack,FR1,19.561943874058862,True,10000000.0
+569375,Koba Koindredi,Djibouti,France,Midfield,ES1,20.262833675564682,True,4500000.0
+569384,Lucien Agoumé,Cameroon,France,Midfield,FR1,16.38877481177276,True,15000000.0
+569390,Julien Ponceau,Angola,France,Midfield,FR1,17.587953456536617,True,3500000.0
+569777,Alassane Ndao,Senegal,Senegal,Attack,TR1,23.055441478439427,False,4500000.0
+569955,Peter Michael,Nigeria,Nigeria,Attack,RO1,,False,
+570722,Fostave Mabani,DR Congo,Belgium,Midfield,BE1,,False,100000.0
+572097,Nadrey Dago,Côte d'Ivoire,Cote d'Ivoire,Attack,GR1,,False,400000.0
+572919,Mohamed Sankoh,Sierra Leone,Netherlands,Attack,L1,17.70841889117043,True,1000000.0
+574352,Chico Banza,Angola,Angola,Attack,PO1,25.683778234086244,False,800000.0
+575084,Kwaku Bonsu Osei,Ghana,Ghana,Attack,SER1,22.46406570841889,False,450000.0
+575610,Thibault Klidjé,Togo,Togo,Attack,C1,21.141683778234086,False,4000000.0
+576099,Joseph Anang,Ghana,Ghana,Goalkeeper,GB1,22.628336755646817,True,350000.0
+577439,Chriso,Côte d'Ivoire,Cote d'Ivoire,Midfield,DK1,22.548939082819988,False,500000.0
+578094,Fard Ibrahim,Ghana,Ghana,Defender,DK1,,False,150000.0
+579263,Augustine Boakye,Ghana,Ghana,Attack,A1,20.824093086926762,True,4000000.0
+579586,Rudolf Blagogee,Ghana,Ghana,Attack,UKR1,,False,50000.0
+579628,Leonard Owusu,Ghana,Ghana,Midfield,SER1,26.622861054072555,False,1500000.0
+579761,Tony Miettinen,Kenya,Finland,Defender,SE1,22.442162902121833,False,500000.0
+579975,Cletus Nombil,Ghana,Ghana,Midfield,TS1,23.4031485284052,False,450000.0
+580193,Bright Arrey-Mbi,Cameroon,Germany,Defender,L1,18.850102669404517,True,9000000.0
+581000,Eynel Soares,Cape Verde,Cape Verde,Attack,UKR1,25.37987679671458,False,475000.0
+581140,Joelson Fernandes,Guinea-Bissau,Portugal,Attack,C1,18.50513347022587,False,6000000.0
+581677,Nohan Kenneh,Liberia,Liberia,Midfield,SC1,19.471594798083505,False,600000.0
+583754,Louay Ben Hassine,Tunisia,Tunisia,Midfield,SER1,24.331279945242983,False,900000.0
+585339,Pape Habib Guèye,Senegal,Senegal,Attack,NO1,18.532511978097194,False,1500000.0
+589374,Milson,Angola,Angola,Attack,SER1,,False,900000.0
+589737,Kelvin Yeboah,Ghana,Italy,Attack,A1,18.151950718685832,True,7000000.0
+590926,Salem M'Bakata,DR Congo,France,Defender,FR1,20.199863107460644,True,700000.0
+591020,Ibra Koneh,Cameroon,Cameroon,Attack,PO1,,False,400000.0
+591796,Moussa Djitté,Senegal,Senegal,Attack,FR1,,True,2000000.0
+592400,Abdelkahar Kadri,Algeria,Algeria,Midfield,BE1,21.13347022587269,False,3300000.0
+592403,Adem Zorgane,Algeria,Algeria,Midfield,BE1,21.4839151266256,False,12000000.0
+593193,Augustin Drakpe,Togo,Togo,Defender,NL1,18.562628336755647,False,750000.0
+593319,Herman Moussaki,Congo,Congo,Attack,RO1,,False,500000.0
+593432,Mehdi Moubarik,Morocco,Morocco,Midfield,RU1,24.536618754277892,False,900000.0
+593480,Aymane Mourid,Morocco,Morocco,Midfield,RU1,25.149897330595483,False,700000.0
+593482,Azzedine Ounahi,Morocco,Morocco,Midfield,FR1,21.234770704996578,True,15000000.0
+594721,Melkamu Frauendorf,Ethiopia,Germany,Midfield,GB1,,True,
+595008,Bura Nogueira,Guinea-Bissau,Guinea-Bissau,Midfield,PO1,,False,300000.0
+595012,Ibrahima Camará,Guinea,Guinea,Midfield,PO1,20.016427104722794,False,800000.0
+595169,Ansou Sow,Senegal,Senegal,Attack,FR1,,True,250000.0
+596813,Dickson Abiama,Nigeria,Nigeria,Attack,L1,,True,900000.0
+598399,Marius Mouandilmadji,Chad,Chad,Attack,PO1,21.963039014373717,False,7000000.0
+598541,Paul Mensah,Ghana,Ghana,Midfield,RO1,21.752224503764545,False,400000.0
+599663,Faris Moumbagna,Cameroon,Cameroon,Attack,NO1,19.87953456536619,True,10000000.0
+599686,Isaac Atanga,Ghana,Ghana,Attack,DK1,,False,3000000.0
+599829,Oussama Falouh,Morocco,Morocco,Defender,FR1,,True,250000.0
+600481,Alhassan Yusuf,Nigeria,Nigeria,Midfield,SE1,18.017796030116358,False,6000000.0
+601816,Djegui Koita,Mali,Mali,Defender,FR1,,True,750000.0
+603541,Alioune Camara,Senegal,Senegal,Defender,BE1,,False,100000.0
+604293,Steve Kingue,Cameroon,Cameroon,Defender,PL1,25.00205338809035,False,900000.0
+604777,Guy-Marcelin Kilama,Cameroon,Cameroon,Defender,TR1,24.177960301163587,False,1400000.0
+604859,Abdussalam Magashy,Nigeria,Nigeria,Midfield,SE1,21.738535249828885,False,800000.0
+606160,Herculano Nabian,Guinea-Bissau,Portugal,Attack,IT1,,True,500000.0
+606718,Toti,Guinea-Bissau,Portugal,Defender,PO1,21.456536618754278,True,28000000.0
+606849,Makhtar Gueye,Senegal,Senegal,Attack,FR1,20.57221081451061,True,4000000.0
+607034,Akor Adams,Nigeria,Nigeria,Attack,NO1,21.94387405886379,True,15000000.0
+607226,Loum Tchaouna,Chad,France,Attack,FR1,17.812457221081452,True,15000000.0
+607249,Mathias Oyewusi,Nigeria,Nigeria,Attack,UKR1,,False,
+607377,Jean Jules,Cameroon,Cameroon,Midfield,PL1,23.359342915811087,False,1000000.0
+608977,Nana Antwi,Ghana,Ghana,Defender,RO1,,False,
+610414,Saeed Issah,Ghana,Ghana,Defender,RO1,21.00205338809035,False,175000.0
+610637,Edmund Addo,Ghana,Ghana,Midfield,SER1,22.666666666666668,False,1200000.0
+611070,Moha Keita,Senegal,Senegal,Attack,RO1,,False,
+612826,Silas,DR Congo,DR Congo,Attack,FR1,19.93429158110883,True,25000000.0
+613437,Zié Ouattara,Côte d'Ivoire,Cote d'Ivoire,Defender,PO1,20.476386036960985,False,1200000.0
+614157,Kelvin Boateng,Ghana,Ghana,Attack,TS1,22.858316221765914,False,600000.0
+614742,Drissa Camara,Côte d'Ivoire,Cote d'Ivoire,Midfield,IT1,19.364818617385353,True,3500000.0
+615618,Santiago Eneme,Equatorial Guinea,Equatorial Guinea,Midfield,TS1,23.789185489390828,False,2300000.0
+615636,Abdallahi Mahmoud,Mauritania,Mauritania,Midfield,ES1,,True,800000.0
+615667,Prestige Mboungou,Congo,Congo,Attack,SER1,23.975359342915812,False,3500000.0
+616638,Alassane Sidibe,Côte d'Ivoire,Cote d'Ivoire,Midfield,IT1,20.060232717316907,True,1000000.0
+617074,Ilaix Moriba,Guinea,Guinea,Midfield,ES1,18.4476386036961,True,25000000.0
+617698,Mohamed Guindo,Mali,Mali,Attack,BE1,,False,
+617699,Caleb Zady Sery,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,18.529774127310063,True,1800000.0
+619461,Mohamed Bamba,Côte d'Ivoire,Cote d'Ivoire,Attack,A1,21.6290212183436,True,6000000.0
+619468,Joseph Akomadi,Ghana,Ghana,Attack,TR1,,False,200000.0
+620015,Tenton Yenne,Nigeria,Nigeria,Attack,RU1,24.982888432580424,False,700000.0
+620307,Yannick Semedo,Cape Verde,Cape Verde,Midfield,PO1,,False,
+620696,Ibrahim Diabate,Côte d'Ivoire,Cote d'Ivoire,Attack,SE1,23.64681724845996,True,1500000.0
+623040,Yayah Kallon,Sierra Leone,Sierra Leone,Attack,IT1,20.00273785078713,True,2000000.0
+623851,Khadim Ndiaye,Senegal,Senegal,Goalkeeper,IT1,,True,250000.0
+623965,João Paulo,Cape Verde,Cape Verde,Midfield,PO1,23.121149897330596,False,900000.0
+624087,Yunusa Muritala,Nigeria,Nigeria,Attack,BE1,19.83025325119781,False,275000.0
+624132,Christos Retsos,South Africa,South Africa,Midfield,GR1,,False,100000.0
+624831,Taddeus Nkeng,Cameroon,Cameroon,Attack,UKR1,,False,300000.0
+624913,Parfait Guiagon,Côte d'Ivoire,Cote d'Ivoire,Attack,BE1,22.51334702258727,False,5000000.0
+624920,Béni Makouana,Congo,Congo,Attack,FR1,18.05886379192334,True,1200000.0
+625142,Zineddine Belaid,Algeria,Algeria,Defender,BE1,25.322381930184804,False,1800000.0
+625816,Kaly Sène,Senegal,Senegal,Attack,C1,,False,
+626899,Baba Alhassan,Ghana,Uganda,Midfield,RO1,20.761122518822724,False,1000000.0
+627034,Faustin Senghor,Senegal,Senegal,Defender,TR1,,False,300000.0
+627443,Mahamadou Ba,Mali,Mali,Midfield,TR1,,False,475000.0
+627924,Ousseynou Ndiaye,Senegal,Senegal,Midfield,FR1,,True,600000.0
+631278,Abbas Ibrahim,Nigeria,Nigeria,Midfield,PO1,,False,250000.0
+631472,Bruno Langa,Mozambique,Mozambique,Defender,PO1,23.665982203969882,True,1500000.0
+631693,Jesús Owono,Equatorial Guinea,Equatorial Guinea,Goalkeeper,ES1,21.333333333333332,True,1000000.0
+631704,Alassana Jatta,Gambia,The Gambia,Attack,DK1,20.56125941136208,False,400000.0
+632471,Cheikh Kane Sarr,Senegal,Senegal,Goalkeeper,ES1,,True,100000.0
+632872,Francisco Mwepu,Zambia,Zambia,Attack,ES1,,True,300000.0
+633398,Assil Jaziri,Tunisia,Tunisia,Midfield,FR1,,True,600000.0
+635802,Sudais Ali Baba,Nigeria,Nigeria,Attack,GR1,,False,250000.0
+637273,Mohammed Kamara,Liberia,Liberia,Attack,L1,21.180013689253936,True,2400000.0
+637514,Carl Davordzie,Ghana,Ghana,Attack,IT1,,True,25000.0
+637802,Sapara,Nigeria,Nigeria,Attack,PO1,23.93429158110883,False,300000.0
+638647,Tim Akinola,Nigeria,England,Midfield,SC1,,False,75000.0
+638920,Miguel Musset Quintais,DR Congo,DR Congo,Midfield,BE1,,False,75000.0
+638971,Ebube Duru,Nigeria,Nigeria,Defender,DK1,25.09514031485284,False,350000.0
+639281,Walter Bwalya,DR Congo,DR Congo,Attack,TR1,,False,550000.0
+640428,Eduardo Camavinga,Angola,France,Midfield,FR1,16.142368240930868,True,100000000.0
+640492,Faissal Zangré,Burkina Faso,Burkina Faso,Midfield,PO1,,False,
+640692,Oumar Sako,Côte d'Ivoire,Niger,Defender,A1,25.694729637234772,False,3500000.0
+640735,Abdoul Tapsoba,Burkina Faso,Burkina Faso,Attack,BE1,18.855578370978783,True,1000000.0
+640837,Abdul Ibrahim,Ghana,Ghana,Defender,PO1,,False,100000.0
+644032,Cheikh Niasse,Senegal,Senegal,Midfield,FR1,20.449007529089666,True,4000000.0
+644768,Joe-Loïc Affamah,Togo,France,Attack,FR1,,True,150000.0
+644771,Odilon Kossounou,Côte d'Ivoire,Cote d'Ivoire,Defender,SE1,18.02053388090349,True,35000000.0
+645764,Ahmed Kendouci,Algeria,Algeria,Midfield,C1,26.026009582477755,False,2500000.0
+646376,Franck Bahi,Guinea,Guinea,Defender,BE1,,False,150000.0
+646829,Nathaniel Adjei,Ghana,Ghana,Defender,SE1,19.89869952087611,True,2500000.0
+647484,Ebrima Darboe,Gambia,The Gambia,Midfield,IT1,,True,2000000.0
+647831,Geo Danny Ekra,Côte d'Ivoire,Cote d'Ivoire,Midfield,UKR1,,False,100000.0
+647950,Valentine Ozornwafor,Nigeria,Nigeria,Defender,TR1,20.082135523613964,True,750000.0
+647958,Ibrahim Aliyu,Nigeria,Nigeria,Attack,KR1,18.699520876112253,False,3000000.0
+648579,Adama Fofana,Côte d'Ivoire,Cote d'Ivoire,Attack,DK1,,False,250000.0
+648779,Wilfried Singo,Côte d'Ivoire,Cote d'Ivoire,Defender,IT1,18.51334702258727,True,28000000.0
+648812,Sabit Abdulai,Ghana,Ghana,Midfield,ES1,23.140314852840522,True,700000.0
+649016,El Bilal Touré,Côte d'Ivoire,Mali,Attack,FR1,18.250513347022586,True,20000000.0
+649019,Sambou Sissoko,Mali,Mali,Midfield,BE1,20.268309377138944,False,1200000.0
+649020,Boubacar Traoré,Mali,Mali,Midfield,FR1,18.0041067761807,True,6000000.0
+649022,Moussa Ndiaye,Senegal,Senegal,Defender,BE1,20.186173853524984,True,4000000.0
+649023,Formose Mendy,Senegal,Senegal,Defender,FR1,20.49281314168378,True,5000000.0
+649024,Lamine Diack,Senegal,Senegal,Midfield,TR1,21.68104038329911,True,1800000.0
+649025,Amadou Sagna,Senegal,Senegal,Attack,BE1,,False,800000.0
+649026,Moustapha Mbow,Senegal,Senegal,Defender,FR1,21.31416837782341,True,9000000.0
+649029,Mamadou Danfa,Senegal,Senegal,Attack,UKR1,,False,300000.0
+649030,Samba Diallo,Senegal,Senegal,Attack,UKR1,19.655030800821354,False,400000.0
+649032,Dialy Ndiaye,Senegal,Senegal,Goalkeeper,FR1,,True,150000.0
+649033,Dion Lopy,Senegal,Senegal,Midfield,FR1,19.408624229979466,True,10000000.0
+649035,Youssouph Badji,Senegal,Senegal,Attack,BE1,18.036960985626283,True,5000000.0
+649266,Jospin Nshimirimana,Burundi,Burundi,Midfield,TR1,,False,400000.0
+649272,Bienvenue Kanakimana,Burundi,Burundi,Attack,TS1,,False,
+649287,Issah Salou,Ghana,Niger,Midfield,DK1,,False,50000.0
+649452,Issa Kaboré,Burkina Faso,Burkina Faso,Defender,BE1,18.2943189596167,True,10000000.0
+649457,Jean Botué,Côte d'Ivoire,Burkina Faso,Attack,FR1,,True,900000.0
+649459,Salifou Diarrassouba,Côte d'Ivoire,Cote d'Ivoire,Midfield,C1,18.77344284736482,False,250000.0
+649490,Konan N’Dri,Côte d'Ivoire,Niger,Attack,BE1,18.261464750171115,True,2000000.0
+650944,Amankwah Forson,Ghana,Ghana,Midfield,A1,,False,
+651522,Griffin Sabatini,Zimbabwe,Switzerland,Midfield,UKR1,,False,100000.0
+655143,Josué Homawoo,Togo,Togo,Defender,FR1,21.631759069130734,True,2000000.0
+655420,Jordan Kadiri,Nigeria,Nigeria,Attack,NO1,21.470225872689937,False,900000.0
+656441,Jean Onana,Cameroon,Cameroon,Midfield,FR1,20.06297056810404,True,6000000.0
+656681,Victor Boniface,Nigeria,Nigeria,Attack,NO1,18.193018480492814,True,45000000.0
+657575,Abubakr Barry,Gambia,The Gambia,Midfield,A1,23.99726214921287,False,3000000.0
+657796,Alaa Ghram,Tunisia,Tunisia,Defender,UKR1,22.937713894592743,False,1500000.0
+658529,Maxwell Woledzi,Ghana,Ghana,Defender,DK1,17.998631074606433,False,3000000.0
+658531,Mohamed Diomandé,Côte d'Ivoire,Cote d'Ivoire,Midfield,DK1,18.182067077344286,False,8000000.0
+658533,Abu Francis,Ghana,Ghana,Midfield,DK1,18.17659137577002,True,2000000.0
+658534,Lasso Coulibaly,Côte d'Ivoire,Cote d'Ivoire,Attack,DK1,18.759753593429156,True,1500000.0
+658536,Simon Adingra,Côte d'Ivoire,Cote d'Ivoire,Attack,DK1,19.07460643394935,True,30000000.0
+658737,Mor Ndiaye,Senegal,Senegal,Midfield,PO1,21.66735112936345,False,850000.0
+660342,Gabriel Charpentier,Congo,Congo,Attack,IT1,21.30321697467488,True,3500000.0
+662208,Philippe Keny,Senegal,Senegal,Attack,TR1,23.28268309377139,False,2500000.0
+663239,Godfrey Stephen,Nigeria,Nigeria,Defender,TR1,,False,
+664617,Richard Friday,Nigeria,Nigeria,Attack,SE1,,False,
+666539,Beni Mukendi,Angola,Angola,Midfield,PO1,20.687200547570157,False,4000000.0
+666541,Domingos Andrade,Angola,Angola,Midfield,PO1,,False,
+666545,Capita,Angola,Angola,Attack,BE1,18.6694045174538,False,2000000.0
+666547,Zito Luvumbo,Angola,Angola,Attack,IT1,19.38398357289528,True,7500000.0
+666551,Maestro,Angola,Angola,Midfield,PO1,18.412046543463383,False,7000000.0
+666563,Kelvin John,Tanzania,Tanzania,Attack,BE1,18.713210130047912,False,750000.0
+666580,Akinkunmi Amoo,Nigeria,Nigeria,Attack,DK1,,False,4000000.0
+666589,Mubaraq Adeshina,Nigeria,Nigeria,Attack,GR1,19.68788501026694,False,125000.0
+666613,Samson Tijani,Nigeria,Nigeria,Midfield,A1,18.195756331279945,False,1500000.0
+666614,Clement Ikenna,Nigeria,Nigeria,Midfield,UKR1,21.911019849418206,False,400000.0
+666616,Olakunle Olusegun,Nigeria,Nigeria,Attack,RU1,20.188911704312115,False,2800000.0
+666922,Ibrahima Fofana,Guinea,Guinea,Defender,SE1,20.459958932238195,False,700000.0
+666924,Algassime Bah,Guinea,Guinea,Attack,GR1,20.632443531827516,False,450000.0
+666951,Saidou Alioum,Cameroon,Cameroon,Attack,SE1,19.51813826146475,False,900000.0
+666953,Steve Mvoué,Cameroon,Cameroon,Midfield,FR1,19.408624229979466,True,600000.0
+666971,Souleymane Faye,Senegal,Senegal,Attack,ES1,22.412046543463383,True,4000000.0
+666974,Mikayil Faye,Senegal,Senegal,Defender,ES1,19.964407939767284,True,10000000.0
+666975,Ousmane Ba,Senegal,Senegal,Goalkeeper,FR1,19.069130732375086,True,400000.0
+666977,Aliou Baldé,Senegal,Guinea,Attack,NL1,18.105407255304584,True,1800000.0
+667914,Paul Mukairu,Nigeria,Nigeria,Attack,TR1,19.449691991786448,True,3000000.0
+667965,Oussama Targhalline,Morocco,Morocco,Midfield,FR1,19.11567419575633,True,16000000.0
+667974,El Mehdi Maouhoub,Morocco,Morocco,Attack,RU1,21.218343600273784,False,1800000.0
+667991,Alaa Bellaarouch,Morocco,Morocco,Goalkeeper,FR1,20.410677618069816,True,2000000.0
+667999,Anas Nanah,Morocco,Morocco,Defender,FR1,,True,50000.0
+669000,Habib Keïta,Mali,Mali,Midfield,FR1,19.40041067761807,True,2500000.0
+670987,Tawanda Maswanhise,Zimbabwe,Zimbabwe,Attack,SC1,21.744010951403148,False,5000000.0
+671590,Daouda Guindo,Mali,Mali,Defender,A1,18.2258726899384,True,4500000.0
+671591,Dorgeles Nene,Mali,Mali,Attack,A1,18.034223134839152,False,20000000.0
+671593,Mamady Diambou,Mali,Mali,Midfield,A1,18.1492128678987,False,3500000.0
+671594,Kamory Doumbia,Mali,Mali,Midfield,FR1,19.364818617385353,True,9000000.0
+672597,Ibrahim Olawoyin,Nigeria,Nigeria,Midfield,TR1,25.114305270362767,False,2200000.0
+672933,Yaw Ackah,Ghana,Ghana,Midfield,PO1,20.082135523613964,False,900000.0
+673100,Afeez Nosiru,Nigeria,Nigeria,Midfield,GR1,,False,150000.0
+673359,Success Makanjuola,Nigeria,Nigeria,Attack,TS1,,False,
+673382,Yira Sor,Nigeria,Nigeria,Attack,TS1,20.54757015742642,False,5000000.0
+673513,Mohamed Belhadj Mahmoud,Tunisia,Tunisia,Midfield,C1,21.336071184120467,False,4000000.0
+673514,Abdoulaye Ndiaye,Senegal,Senegal,Defender,FR1,20.22450376454483,True,7000000.0
+674612,Youssouf Ndayishimiye,Burundi,Burundi,Defender,TR1,21.259411362080765,True,18000000.0
+675238,Richard Odada,Kenya,Kenya,Midfield,SER1,20.10130047912389,False,350000.0
+676476,Taofeek Ismaheel,Nigeria,Nigeria,Attack,NO1,20.501026694045173,True,1500000.0
+677278,Ibrahim Adel,Egypt,Egypt,Attack,DK1,24.78028747433265,False,3500000.0
+678100,Aziz Ouattara,Côte d'Ivoire,Cote d'Ivoire,Midfield,SE1,18.529774127310063,False,2000000.0
+678101,Loué Bayere Junior,Côte d'Ivoire,Cote d'Ivoire,Attack,SE1,18.50239561943874,False,600000.0
+678655,Philip Otele,Nigeria,Nigeria,Attack,RO1,22.746064339493497,True,5000000.0
+679280,Kalifa Kujabi,Gambia,The Gambia,Midfield,IT1,23.066392881587955,True,250000.0
+682794,Malik Abubakari,Ghana,Ghana,Attack,PO1,19.140314852840522,False,1000000.0
+683571,Tolu Arokodare,Nigeria,Nigeria,Attack,L1,19.81930184804928,True,25000000.0
+683895,Emmanuel Agbadou,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,23.208761122518823,True,20000000.0
+683952,Amadou Keita,Guinea,Guinea,Midfield,BE1,19.67419575633128,False,600000.0
+684317,Faroukou Cissé,Côte d'Ivoire,Germany,Defender,IT1,,True,200000.0
+684998,Kings Kangwa,Zambia,Zambia,Midfield,RU1,20.26009582477755,False,2000000.0
+685086,Pépé Bonet,DR Congo,DR Congo,Goalkeeper,FR1,,True,500000.0
+685589,Lawrence Nicholas,Nigeria,Nigeria,Midfield,RU1,20.758384668035593,False,500000.0
+685887,Matchoi Djaló,Guinea-Bissau,Portugal,Midfield,PO1,16.22450376454483,False,2000000.0
+686806,Sampson Dweh,Liberia,Liberia,Defender,TS1,21.77138945927447,False,6500000.0
+687035,Kelvin Ofori,Ghana,Ghana,Midfield,L1,,True,800000.0
+688707,Salis Abdul Samed,Ghana,Ghana,Midfield,FR1,19.312799452429843,True,18000000.0
+688770,Yusuf Abdulazeez,Nigeria,Nigeria,Attack,SE1,,False,
+689634,James Gomez,Gambia,The Gambia,Defender,DK1,18.182067077344286,False,1200000.0
+690002,Cory Sène,Senegal,Senegal,Defender,TS1,,False,
+690246,Francis Momoh,Nigeria,Nigeria,Attack,C1,18.351813826146476,False,900000.0
+690797,Stéphane Zobo,Cameroon,Cameroon,Attack,FR1,,True,150000.0
+692440,Al Hassan Touré,Guinea,Australia,Attack,TR1,23.129363449691994,True,500000.0
+693201,Momodou Bojang,Gambia,The Gambia,Attack,SC1,,False,75000.0
+693412,Chinonso Offor,Nigeria,Nigeria,Attack,BE1,22.27789185489391,False,1000000.0
+693637,Pape Meïssa Ba,Senegal,Senegal,Attack,PL1,,False,
+693647,Saminu Abdullahi,Nigeria,Nigeria,Midfield,RU1,,False,
+693906,Abdoulie Sanyang,Gambia,The Gambia,Attack,BE1,21.242984257357975,False,1500000.0
+694499,Boris Essele,Cameroon,Cameroon,Goalkeeper,FR1,,True,250000.0
+696598,Ibrahim Cissé,Côte d'Ivoire,Cote d'Ivoire,Defender,PO1,20.985626283367555,True,700000.0
+696600,Simon Ngapandouetnbu,Cameroon,Cameroon,Goalkeeper,FR1,16.49828884325804,True,400000.0
+696693,Loide Augusto,Angola,Angola,Attack,PO1,21.38261464750171,False,1500000.0
+698560,Cheick Condé,Guinea,Guinea,Midfield,TS1,19.496235455167692,True,4000000.0
+698812,Ahmad Ghali,Nigeria,Nigeria,Midfield,TS1,21.596167008898014,False,1300000.0
+698980,Adebayo Adeleye,Nigeria,Nigeria,Goalkeeper,GR1,25.149897330595483,False,500000.0
+699005,Anthony Uzodimma,Nigeria,Nigeria,Defender,TR1,20.331279945242983,False,750000.0
+699632,Abraham Marcus,Nigeria,Nigeria,Attack,PO1,20.49555099247091,False,2000000.0
+699783,Raphael Onyedika,Nigeria,Nigeria,Midfield,DK1,19.28542094455852,False,23000000.0
+699784,Justice Ohajunwa,Nigeria,Nigeria,Attack,KR1,23.67419575633128,False,350000.0
+700789,Nor Maviram,Nigeria,Nigeria,Defender,PO1,19.241615331964407,False,500000.0
+700998,Chaka Traorè,Côte d'Ivoire,Cote d'Ivoire,Attack,IT1,18.518822724161534,True,1500000.0
+701322,Mathew Anim Cudjoe,Ghana,Ghana,Midfield,SC1,,False,150000.0
+701325,Bruno Onyemaechi,Nigeria,Nigeria,Defender,PO1,22.245037645448324,False,3500000.0
+701979,Geny Catamo,Mozambique,Mozambique,Attack,PO1,21.013004791238878,False,25000000.0
+702082,Stephen Chinedu,Nigeria,Nigeria,Attack,SER1,,False,
+702441,Sinaly Diomandé,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,19.227926078028748,True,9000000.0
+702785,Ousmane Diawara,Mali,Sweden,Attack,A1,24.257357973990416,False,700000.0
+702911,Luis Asué,Equatorial Guinea,Equatorial Guinea,Attack,PO1,22.559890485968516,True,2500000.0
+703577,Kgaogelo Chauke,South Africa,South Africa,Midfield,GB1,,True,250000.0
+703710,Charles Petro,Malawi,Malawi,Midfield,RO1,21.894592744695416,False,800000.0
+704270,Sambou Soumano,Senegal,Senegal,Attack,FR1,20.993839835728952,True,4000000.0
+705416,Samuel Gueulette,Rwanda,Rwanda,Midfield,BE1,21.117043121149898,False,500000.0
+706176,Abdul Awudu,Ghana,Ghana,Attack,PO1,23.471594798083505,False,500000.0
+707063,Malick Mbaye,Senegal,Senegal,Attack,FR1,19.23340177960301,True,500000.0
+707229,Carmel Mabanza,DR Congo,DR Congo,Midfield,FR1,,True,
+707456,Fallou Sene,Senegal,Senegal,Attack,IT1,,True,200000.0
+708876,Moustafa Ava Dongo,DR Congo,DR Congo,Defender,BE1,,False,400000.0
+709006,Picas,Angola,Angola,Attack,PO1,20.88432580424367,False,400000.0
+709011,Sadat Anaku,Uganda,Uganda,Attack,SC1,,False,175000.0
+709445,Ernest Boahene,Ghana,Ghana,Defender,FR1,,True,150000.0
+709830,Francis Ezeh,Nigeria,Nigeria,Attack,SER1,,False,600000.0
+710671,Adama Boiro,Senegal,Spain,Defender,ES1,22.026009582477755,True,3000000.0
+711640,Régis N'Do,Mali,Burkina Faso,Attack,PO1,21.201916495550993,False,400000.0
+711988,Trésor Matondo,DR Congo,France,Midfield,FR1,,True,
+716680,Issa Fomba,Mali,Mali,Attack,TS1,,False,
+717118,Darlin Yongwa,Cameroon,Cameroon,Defender,FR1,21.77138945927447,True,6000000.0
+717585,Mory Gbane,Côte d'Ivoire,Cote d'Ivoire,Midfield,RU1,21.544147843942504,True,4000000.0
+718032,Stephane Keller,Cameroon,Cameroon,Defender,KR1,22.940451745379878,False,400000.0
+718034,Abde Rebbach,Algeria,Algeria,Attack,ES1,23.887748117727583,True,2500000.0
+718115,Zini,Angola,Angola,Attack,GR1,20.993839835728952,False,2500000.0
+718123,Samuel Nongoh,Cameroon,Cameroon,Attack,TR1,18.38193018480493,False,150000.0
+718232,Abdoulaye Kamara,Guinea,Guinea,Midfield,L1,,True,1500000.0
+718312,Hamzat Ojediran,Nigeria,Nigeria,Midfield,FR1,20.733744010951405,True,3000000.0
+718318,Ibrahim Said,Nigeria,Nigeria,Attack,DK1,18.308008213552363,False,2000000.0
+718643,Alioune Ndour,Senegal,Senegal,Attack,PO1,20.32854209445585,False,600000.0
+719654,Isaac Asante,Ghana,Belgium,Midfield,BE1,17.83983572895277,False,300000.0
+720868,Lamine Tall,Senegal,Senegal,Attack,IT1,,True,250000.0
+722365,Michael Agbekpornu,Ghana,Ghana,Midfield,KR1,,False,
+723416,Ahmad Ngouyamsa,Cameroon,Cameroon,Defender,FR1,,True,1000000.0
+723666,Loick Ayina,Congo,Congo,Defender,SC1,19.783709787816566,True,150000.0
+723771,Amadou Sarr,Senegal,Senegal,Attack,IT1,21.00479123887748,True,150000.0
+724428,Oula Traoré,Burkina Faso,Burkina Faso,Defender,UKR1,,False,200000.0
+724520,Abde Ezzalzouli,Morocco,Morocco,Attack,ES1,20.536618754277892,True,40000000.0
+728311,Edmilson Correia,Guinea-Bissau,Guinea-Bissau,Attack,FR1,,True,
+731876,Montasser Lahtimi,Morocco,Morocco,Attack,TR1,,False,850000.0
+731879,Hernâni,Guinea-Bissau,Portugal,Attack,PO1,21.828884325804243,False,500000.0
+733362,Meshack Ubochioma,Nigeria,Nigeria,Attack,SC1,22.677618069815196,False,300000.0
+734676,Jonas Adjetey,Ghana,Ghana,Defender,C1,18.639288158795345,True,8000000.0
+734799,Prince Adu,Ghana,Ghana,Attack,UKR1,19.93702943189596,False,3500000.0
+738154,Christopher Nwaeze,Nigeria,Nigeria,Defender,UKR1,21.22108145106092,False,300000.0
+738474,David Kalokoh,Sierra Leone,Netherlands,Attack,NL1,,False,300000.0
+738481,Emmanuel van de Blaak,Nigeria,Netherlands,Defender,NL1,20.59958932238193,False,500000.0
+739076,Aboubacar Lô,Senegal,Senegal,Defender,BE1,20.49555099247091,True,500000.0
+739277,Yannick Nkurunziza,Burundi,Burundi,Midfield,TR1,21.02943189596167,False,150000.0
+740039,John Nekadio,DR Congo,DR Congo,Defender,BE1,,False,150000.0
+740191,Kevin Doukoure,Côte d'Ivoire,Cote d'Ivoire,Midfield,RO1,,False,
+740674,Issouf Sissokho,Mali,Mali,Midfield,FR1,,True,800000.0
+742770,Mohamed Touré,Guinea,Australia,Attack,FR1,19.353867214236825,True,8000000.0
+743028,Oche Ochowechi,Nigeria,Nigeria,Attack,PO1,19.88501026694045,False,400000.0
+744063,Bamidele Yusuf,Nigeria,Nigeria,Attack,PO1,21.522245037645447,False,700000.0
+744186,Chico Lamba,Guinea-Bissau,Portugal,Defender,PO1,21.311430527036276,True,4000000.0
+744903,Ieltsin Camões,Angola,Cape Verde,Attack,NO1,,False,
+745436,Salim Abubakar,Ghana,Niger,Midfield,IT1,,True,100000.0
+746642,Isaac James,Nigeria,Nigeria,Defender,FR1,19.84120465434634,True,600000.0
+746695,Kamaldeen Sulemana,Ghana,Ghana,Attack,DK1,17.998631074606433,True,22000000.0
+746910,Mohamed Amoura,Algeria,Algeria,Attack,C1,21.305954825462013,True,32000000.0
+748070,Alou Kuol,Sudan,Australia,Attack,L1,20.98836413415469,True,400000.0
+748341,Essien Ededem,Nigeria,Nigeria,Midfield,RU1,25.300479123887747,False,350000.0
+748445,Yassine Titraoui,Algeria,Algeria,Midfield,BE1,20.9637234770705,False,7000000.0
+748795,Franklin Tebo Uchenna,Nigeria,Nigeria,Defender,SE1,21.560574948665298,False,3000000.0
+749552,Alieu Fadera,Gambia,The Gambia,Attack,BE1,19.748117727583846,True,5000000.0
+750771,Sadick Abubakar,Ghana,Ghana,Defender,SER1,24.61601642710472,False,500000.0
+752455,Chandrel Massanga,Congo,Congo,Midfield,TR1,24.032854209445585,False,1500000.0
+754158,Daniel Afriyie,Ghana,Ghana,Attack,C1,,False,
+756096,Benjamin Acquah,Ghana,Ghana,Midfield,PO1,24.04928131416838,False,600000.0
+766839,Usman Simbakoli,Central African Rep.,Central African Republic,Attack,FR1,,True,250000.0
+768380,Arouna Sangante,Senegal,Senegal,Defender,FR1,19.21971252566735,True,10000000.0
+768384,Momo Cissé,Guinea,Guinea,Attack,L1,,True,500000.0
+770436,Simon Ebonog,Cameroon,France,Midfield,FR1,19.874058863791923,True,4500000.0
+776798,Abdallah Sima,Senegal,Senegal,Attack,TS1,19.129363449691994,True,11000000.0
+776890,Nicolas Jackson,Gambia,Senegal,Attack,ES1,21.02943189596167,True,55000000.0
+779309,Abdoulaye Yahaya,Cameroon,Cameroon,Attack,BE1,22.351813826146476,False,450000.0
+780147,Rafiki Saïd,Comoros,Comoros,Attack,FR1,20.295687885010267,True,5000000.0
+780352,Bourama Fomba,Mali,Mali,Defender,UKR1,,False,350000.0
+780630,Willy Kambwala,DR Congo,France,Defender,GB1,19.351129363449694,True,5000000.0
+783635,Alan Do Marcolino,Gabon,Gabon,Attack,FR1,21.297741273100616,True,200000.0
+785967,Ibrahima Kébé,Mali,Mali,Midfield,ES1,19.912388774811774,True,600000.0
+786829,Pedro Lubamba,Angola,Angola,Attack,BE1,,False,25000.0
+787232,David Datro Fofana,Côte d'Ivoire,Cote d'Ivoire,Attack,NO1,18.116358658453116,True,12000000.0
+793509,Mamadou Maiga,Mali,Mali,Midfield,RU1,27.38672142368241,False,1200000.0
+794116,Ayoub Jabbari,Morocco,Morocco,Attack,FR1,21.418206707734427,True,1500000.0
+795657,Djeidi Gassama,Mauritania,Mauritania,Attack,FR1,18.806297056810404,True,7000000.0
+797867,Ibrahim Mustapha,Ghana,Ghana,Attack,SER1,20.035592060232716,False,1200000.0
+798404,Alidu Seidu,Ghana,Ghana,Defender,FR1,20.073921971252567,True,9000000.0
+798925,Fodé Doucouré,Mali,Mali,Defender,FR1,20.40520191649555,True,2000000.0
+798927,N'Dri Koffi,Côte d'Ivoire,Cote d'Ivoire,Attack,PO1,,False,1200000.0
+798972,Issouf Macalou,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,22.080766598220396,True,1200000.0
+800364,Hatim Es-Saoubi,Morocco,Morocco,Defender,BE1,24.61054072553046,False,1000000.0
+800976,Adamo Nagalo,Côte d'Ivoire,Burkina Faso,Defender,DK1,18.833675564681723,False,7000000.0
+801328,Emmanuel Danso,Ghana,Ghana,Midfield,NO1,21.76865160848734,False,400000.0
+804715,Nathan Monzango,DR Congo,France,Defender,TR1,,False,800000.0
+804934,Wilitty Younoussa,Cameroon,Cameroon,Midfield,FR1,,True,800000.0
+807124,Alioune Ndoye,Senegal,Senegal,Attack,C1,23.304585900068446,False,1000000.0
+807128,Saïdou Sow,Guinea,Guinea,Defender,FR1,17.99315537303217,True,6000000.0
+807165,Bamo Meïté,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,20.57494866529774,True,7000000.0
+807170,Djibril Bangoura,Guinea,Guinea,Attack,FR1,,True,150000.0
+807648,Abdoulaye Sylla,Guinea,Guinea,Defender,BE1,22.2943189596167,False,1800000.0
+807784,Jocelin Behiratche,Côte d'Ivoire,Cote d'Ivoire,Defender,UKR1,25.163586584531142,False,400000.0
+808348,Mamadou Sangaré,Mali,Mali,Midfield,A1,18.190280629705683,True,40000000.0
+809639,Koffi,Ghana,Ghana,Defender,ES1,,True,200000.0
+810213,Quadri Adediran,Nigeria,Nigeria,Attack,TS1,,False,
+813019,Sory Diarra,Mali,Mali,Attack,NO1,,False,
+816124,Noha Lemina,Gabon,Gabon,Midfield,FR1,18.036960985626283,True,500000.0
+820252,Benchimol,Cape Verde,Cape Verde,Attack,PO1,20.503764544832308,False,1200000.0
+822458,Bamba Dieng,Senegal,Senegal,Attack,FR1,21.27310061601643,True,15000000.0
+823231,Dango Ouattara,Burkina Faso,Burkina Faso,Attack,FR1,19.38398357289528,True,35000000.0
+824353,Seedy Jarju,Gambia,The Gambia,Defender,L1,18.67214236824093,True,200000.0
+824357,Djakaridja Junior Traoré,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,25.01574264202601,False,450000.0
+826377,Eric Ndizeye,Burundi,Burundi,Defender,TR1,,False,75000.0
+827950,Ousmane Camara,Guinea,Guinea,Attack,FR1,,True,150000.0
+829380,Ousmane N'Dong,Senegal,Senegal,Defender,RU1,25.83436002737851,False,1200000.0
+829410,Ethan Brooks,South Africa,South Africa,Midfield,GR1,23.83299110198494,False,1000000.0
+829949,Norbert Haymamba,Cameroon,Cameroon,Goalkeeper,PO1,,False,200000.0
+830452,Vando Félix,Guinea-Bissau,Guinea-Bissau,Attack,PO1,22.390143737166323,False,1000000.0
+833315,Novatus Miroshi,Tanzania,Tanzania,Midfield,BE1,19.82751540041068,False,5000000.0
+836132,Boubacar Fall,Senegal,Senegal,Goalkeeper,FR1,19.920602327173167,True,300000.0
+836428,Borel Tomandzoto,Congo,Congo,Midfield,UKR1,21.519507186858316,False,300000.0
+836441,Gaspar,Angola,Angola,Defender,PO1,24.758384668035593,True,3500000.0
+837005,Raymond Owusu,Ghana,Ghana,Attack,UKR1,19.197809719370294,False,400000.0
+837093,Fred Gnalega,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,,True,150000.0
+837329,Jean N'Guessan,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,18.206707734428473,True,1200000.0
+837746,Godwin Agbevor,Ghana,Ghana,Attack,A1,,False,
+840254,Nadhir Benbouali,Algeria,Algeria,Attack,BE1,22.261464750171115,False,1500000.0
+840521,Franck Tchassem,Cameroon,Cameroon,Attack,RO1,,False,
+840538,Christ Afalna,Cameroon,Cameroon,Attack,RO1,22.579055441478438,False,600000.0
+840920,Mahmoud Bentayg,Morocco,Morocco,Defender,FR1,23.81656399726215,True,1000000.0
+841501,Cedrik Gbo,Côte d'Ivoire,Cote d'Ivoire,Midfield,BE1,,False,300000.0
+842074,Imourane Hassane,Benin,Benin,Midfield,C1,21.374401095140314,False,1000000.0
+842764,Moudjatovic,Côte d'Ivoire,Cote d'Ivoire,Attack,PO1,22.272416153319643,False,200000.0
+842780,Houssem Mrezigue,Algeria,Algeria,Midfield,PO1,23.433264887063654,False,1200000.0
+844299,Mohamed Jaouab,Morocco,Morocco,Defender,FR1,21.130732375085557,True,600000.0
+844566,Aziz Kayondo,Uganda,Uganda,Defender,TS1,21.763175906913073,False,1000000.0
+846123,Mbouri Yamkam,Cameroon,Cameroon,Defender,SER1,,False,
+846333,Ibrahim Zubairu,Ghana,Ghana,Attack,SER1,,False,
+847256,Dimitri Legbo,Côte d'Ivoire,Cote d'Ivoire,Attack,KR1,24.396988364134156,False,500000.0
+847257,Ange Ahoussou,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,18.524298425735797,True,2500000.0
+847262,Seydou Traoré,Côte d'Ivoire,Cote d'Ivoire,Attack,C1,18.56810403832991,False,600000.0
+847278,Karim Konaté,Côte d'Ivoire,Cote d'Ivoire,Attack,A1,18.27789185489391,False,25000000.0
+847279,Oumar Diakité,Côte d'Ivoire,Cote d'Ivoire,Attack,A1,18.064339493497606,True,9000000.0
+847484,Pedro Bondo,Angola,Angola,Defender,PO1,20.18069815195072,False,2000000.0
+851220,Amine Sbaï,Morocco,Morocco,Attack,FR1,24.922655715263517,True,4000000.0
+852024,Bénie Traoré,Côte d'Ivoire,Cote d'Ivoire,Attack,SE1,18.17385352498289,True,10000000.0
+852858,Mbaye Ndiaye,Senegal,Senegal,Attack,PL1,20.301163586584533,False,3000000.0
+853535,Bouly Junior Sambou,Senegal,Senegal,Attack,TR1,25.177275838466805,False,800000.0
+854382,Monsef Bakrar,Algeria,Algeria,Attack,KR1,21.530458590006845,False,3000000.0
+854488,Joffrey Bazié,Burkina Faso,Burkina Faso,Attack,PO1,20.736481861738536,True,100000.0
+855014,Kévin Keben,Cameroon,Cameroon,Defender,FR1,18.428473648186174,True,500000.0
+855607,Bryan Nokoue,Cameroon,Cameroon,Defender,FR1,,True,200000.0
+855615,Abdoulaye Bakayoko,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,,True,600000.0
+856056,Assane Seck,Senegal,Senegal,Attack,IT1,18.46132785763176,True,300000.0
+857079,Mohamed Belloumi,Algeria,Algeria,Attack,PO1,21.08145106091718,False,4000000.0
+858650,El Mami Tetah,Mauritania,Mauritania,Attack,TR1,,False,300000.0
+858677,Peter Amoran,Nigeria,Sweden,Defender,IT1,,True,
+858772,Fernand Goure,Côte d'Ivoire,Cote d'Ivoire,Attack,BE1,19.32101300479124,False,400000.0
+859182,Musah Mohammed,Ghana,Ghana,Midfield,TR1,19.06365503080082,False,1000000.0
+859396,Metinho,DR Congo,DR Congo,Midfield,FR1,18.250513347022586,True,8000000.0
+860255,Haqi Osman,Ghana,Ghana,Attack,TR1,18.806297056810404,False,400000.0
+860256,Philip Awuku,Ghana,Ghana,Defender,TR1,,False,325000.0
+860297,Papa Daniel,Nigeria,Nigeria,Midfield,TR1,19.085557837097877,False,250000.0
+861221,Ebenezer Annan,Ghana,Ghana,Defender,SER1,,False,200000.0
+862297,Nasser Djiga,Burkina Faso,Burkina Faso,Defender,C1,18.625598904859686,True,10000000.0
+862733,Freddy Bomo,Cameroon,Switzerland,Midfield,C1,,False,
+862996,Hervé Touré,Côte d'Ivoire,Cote d'Ivoire,Midfield,SER1,25.738535249828885,False,200000.0
+863190,Mohamed Azzi,Algeria,Algeria,Defender,RU1,22.76249144421629,False,1000000.0
+863745,Emmanuel Essiam,Ghana,Ghana,Midfield,C1,18.04243668720055,False,800000.0
+863811,Lamin Jawara,Gambia,The Gambia,Defender,DK1,,False,50000.0
+863919,Yvan Dibango,Cameroon,Cameroon,Defender,UKR1,20.501026694045173,False,1800000.0
+864120,James Ampofo,Ghana,Ghana,Attack,NO1,21.724845995893222,False,300000.0
+864121,Abdul Fatawu,Ghana,Ghana,Attack,PO1,18.313483915126625,True,20000000.0
+864665,Henry Atola Meja,Kenya,Kenya,Midfield,SE1,20.04928131416838,False,150000.0
+866250,Seydou Fini,Côte d'Ivoire,Italy,Attack,BE1,17.66735112936345,True,1000000.0
+867107,Saná Gomes,Guinea-Bissau,Guinea-Bissau,Defender,PO1,,False,300000.0
+867545,Larsson Coulibaly,Côte d'Ivoire,Cote d'Ivoire,Midfield,IT1,,True,50000.0
+867947,Moses Abbey,Ghana,Ghana,Midfield,RO1,22.97056810403833,False,200000.0
+869458,Omar Sadik,Morocco,Morocco,Attack,ES1,,True,
+869462,Yassine Khalifi,Morocco,Morocco,Midfield,BE1,19.928815879534564,False,1300000.0
+869901,Messias,Angola,Angola,Defender,PO1,,False,
+872123,Moussa Kyabou,Mali,Mali,Midfield,TR1,27.21423682409309,False,700000.0
+872295,Collins Sichenje,Kenya,Kenya,Defender,SER1,,False,
+872380,Felix Afena-Gyan,Ghana,Ghana,Attack,IT1,,True,6000000.0
+875178,Willy Kumado,Ghana,Ghana,Defender,DK1,19.707049965776864,False,1200000.0
+875412,Manssour Fofana,Côte d'Ivoire,Cote d'Ivoire,Attack,GR1,,False,350000.0
+876631,Habib Diarra,Senegal,Senegal,Midfield,FR1,18.491444216290212,True,35000000.0
+877620,Moussa Mané,Senegal,Italy,Defender,IT1,,True,50000.0
+878247,Ismahila Ouédraogo,Burkina Faso,Burkina Faso,Midfield,GR1,22.713210130047912,False,1200000.0
+880330,Moïse Sahi Dion,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,19.529089664613277,True,3000000.0
+881512,Donaldoni Zambou Nguemechieu,Cameroon,Cameroon,Attack,GR1,,False,250000.0
+881610,David Ankeye,Nigeria,Nigeria,Attack,SE1,18.68583162217659,True,2000000.0
+882089,Adam Yakubu,Nigeria,Nigeria,Midfield,UKR1,20.914442162902123,False,600000.0
+883168,Aaron Essel,Ghana,Ghana,Midfield,SC1,18.940451745379878,False,250000.0
+885445,Hamza Igamane,Morocco,Morocco,Attack,SC1,21.672826830937716,True,18000000.0
+885694,Depú,Angola,Angola,Attack,PO1,23.06365503080082,False,500000.0
+887054,Cheikh Diamanka,Senegal,Senegal,Attack,ES1,,True,
+890368,Djé D'Avilla,Côte d'Ivoire,Cote d'Ivoire,Midfield,PO1,20.281998631074607,False,4000000.0
+890819,William Akio,Kenya,Southern Sudan,Attack,SC1,,False,150000.0
+892417,Uba Charles,Nigeria,Nigeria,Defender,NO1,20.407939767282684,False,1000000.0
+898140,Antonio Van Wyk,South Africa,South Africa,Attack,A1,22.43668720054757,False,1000000.0
+899867,Jing Reec,Egypt,Australia,Attack,DK1,20.05201916495551,False,150000.0
+900938,Junior Olaitan,Benin,Benin,Midfield,FR1,21.31416837782341,True,7000000.0
+902862,Achraf Laâziri,Morocco,Morocco,Defender,FR1,19.980835044490075,True,800000.0
+905408,Mamadou Camara,Senegal,Senegal,Midfield,FR1,,True,250000.0
+906329,Roger Fernandes,Guinea-Bissau,Portugal,Attack,PO1,15.60848733744011,False,22000000.0
+909138,Daniel Sosah,Ghana,Niger,Attack,UKR1,24.484599589322382,False,800000.0
+911400,Egas Cacintura,Angola,Angola,Midfield,RU1,23.731690622861056,False,2500000.0
+911985,Mohamed Koné,Côte d'Ivoire,Cote d'Ivoire,Goalkeeper,FR1,20.317590691307323,True,2000000.0
+913361,Soufiane Benjdida,Morocco,Morocco,Attack,BE1,,False,600000.0
+916497,Massamba N'Diaye,Senegal,Senegal,Goalkeeper,FR1,21.817932922655714,True,500000.0
+916920,Shavy Babicka,Gabon,Gabon,Attack,FR1,23.630390143737166,True,3500000.0
+918969,Lamine Camara,Senegal,Senegal,Midfield,FR1,19.496235455167692,True,40000000.0
+920470,Tochukwu Nnadi,Nigeria,Nigeria,Midfield,BE1,20.555783709787818,True,4500000.0
+921655,Ismaël Koné,Côte d'Ivoire,Canada,Midfield,GB1,20.54483230663929,True,25000000.0
+922792,Mouhamed El Bachir Ngom,Senegal,Senegal,Defender,C1,25.73579739904175,False,800000.0
+923759,Valentin Atangana,Cameroon,France,Midfield,FR1,17.848049281314168,True,18000000.0
+924447,Tunde Akinsola,Nigeria,Nigeria,Attack,ES1,20.309377138945926,True,800000.0
+926954,Yannick Agnero,Côte d'Ivoire,Cote d'Ivoire,Attack,DK1,19.359342915811087,False,2000000.0
+928758,Charly Keita,Côte d'Ivoire,France,Attack,FR1,23.61122518822724,True,600000.0
+929090,Franculino,Guinea-Bissau,Guinea-Bissau,Attack,DK1,19.006160164271048,False,22000000.0
+929600,Friday Etim,Nigeria,Nigeria,Attack,PO1,20.112251882272417,False,600000.0
+929612,Danel Dongmo,Cameroon,Cameroon,Midfield,RO1,24.569472963723477,False,450000.0
+929899,Rahim Alhassane,Nigeria,Niger,Defender,ES1,22.535249828884325,True,2000000.0
+932340,Buba Jammeh,Gambia,The Gambia,Attack,PO1,22.21218343600274,False,
+934420,Ibrahima Sow,Senegal,Senegal,Attack,ES1,,True,200000.0
+934838,Royce Openda,Gabon,Gabon,Attack,FR1,,True,100000.0
+935229,Marvel,Morocco,Spain,Defender,ES1,,True,1000000.0
+935508,Victor Eletu,Nigeria,Nigeria,Midfield,IT1,,True,400000.0
+935760,Rafiu Durosinmi,Nigeria,Nigeria,Attack,TS1,19.000684462696782,True,7500000.0
+936176,Michael Ologo,Nigeria,Nigeria,Defender,TR1,,False,850000.0
+936723,Souleymane Coulibaly,Mali,Cote d'Ivoire,Defender,SE1,,False,
+938148,Landry Farré,Côte d'Ivoire,Spain,Defender,ES1,,True,
+938734,Junior Bita,Côte d'Ivoire,Spain,Midfield,ES1,,True,50000.0
+939479,Mohamed Nasraoui,Tunisia,Tunisia,Defender,KR1,22.869267624914443,False,700000.0
+940764,Peter Ademo,Nigeria,Nigeria,Midfield,RO1,,False,
+941649,Divine Teah,Liberia,Liberia,Midfield,TS1,,False,
+944124,Lass Sangaré,Côte d'Ivoire,Cote d'Ivoire,Midfield,ES1,,True,150000.0
+944724,Ali Youssif,Libya,Libya,Defender,FR1,24.531143052703626,True,2500000.0
+946025,Francis Nzaba,Congo,Congo,Defender,TR1,,False,250000.0
+949111,Aliou Thiaré,Senegal,Senegal,Defender,FR1,20.531143052703626,True,1500000.0
+949113,Pape Demba Diop,Senegal,Senegal,Midfield,BE1,19.006160164271048,True,9000000.0
+949114,Babacar Mboup,Senegal,Senegal,Attack,SER1,22.677618069815196,False,550000.0
+952979,Timothy Ouma,Kenya,Kenya,Midfield,SE1,18.168377823408623,False,3000000.0
+953150,Hazem Mastouri,Tunisia,Tunisia,Attack,RU1,28.164271047227928,False,900000.0
+953522,Ime Ndon,Nigeria,Nigeria,Attack,RO1,22.587268993839835,False,350000.0
+955070,Ernest Nuamah,Ghana,Ghana,Attack,DK1,18.168377823408623,True,20000000.0
+956050,Bill Antonio,Zimbabwe,Zimbabwe,Attack,BE1,21.32785763175907,False,1200000.0
+956604,Miguel Chaiwa,Zambia,Zambia,Midfield,C1,18.064339493497606,False,3000000.0
+956920,Nestory Irankunda,Tanzania,Australia,Attack,C1,18.902121834360027,True,8000000.0
+961937,Romeo Amane,Côte d'Ivoire,Cote d'Ivoire,Midfield,SE1,18.882956878850102,False,5000000.0
+962555,Abakar Sylla,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,19.515400410677618,True,15000000.0
+964239,Endris Scaramelli,Ethiopia,Italy,Midfield,IT1,,True,25000.0
+967948,Garang Kuol,Egypt,Australia,Attack,SC1,18.324435318275153,False,1000000.0
+969192,Ebenezer Akinsanmiro,Nigeria,Nigeria,Midfield,IT1,19.59753593429158,True,7000000.0
+969447,Dermane Karim,Togo,Togo,Midfield,BE1,21.05407255304586,True,3500000.0
+970137,Beyatt Lekoueiry,Mauritania,Mauritania,Midfield,KR1,19.326488706365502,False,1500000.0
+970279,Jacques Ekomié,Gabon,Gabon,Defender,FR1,18.86652977412731,True,9000000.0
+972353,Ebrima Singhateh,Gambia,The Gambia,Attack,TS1,20.369609856262834,False,850000.0
+972465,Tani Oluwaseyi,Nigeria,Canada,Attack,ES1,25.28952772073922,True,8000000.0
+972730,Mawuli Mensah,Ghana,Ghana,Midfield,ES1,,True,
+973085,Carlos Baleba,Cameroon,Cameroon,Midfield,FR1,18.491444216290212,True,60000000.0
+973449,Rogers Mato,Uganda,Uganda,Attack,SC1,22.305270362765228,False,700000.0
+973461,Travis Mutyaba,Uganda,Uganda,Midfield,FR1,19.15400410677618,True,450000.0
+973852,Jocelyn Janneh,Sierra Leone,Sierra Leone,Midfield,TR1,,False,200000.0
+974251,Lass Kourouma,Guinea,Guinea,Midfield,ES1,,True,500000.0
+974982,Ousmane Diomande,Côte d'Ivoire,Cote d'Ivoire,Defender,DK1,18.573579739904176,False,45000000.0
+975321,Mohamed Yasser,Egypt,Egypt,Attack,TS1,20.799452429842574,False,500000.0
+976234,Martin Ndzie,Cameroon,Cameroon,Midfield,A1,22.55715263518138,False,2500000.0
+976271,Lassine Soumaoro,Mali,Mali,Defender,FR1,,True,100000.0
+979410,Mohammed Fuseini,Ghana,Ghana,Attack,A1,20.125941136208077,False,4500000.0
+979551,Pathé Mboup,Senegal,Senegal,Attack,BE1,19.88227241615332,True,3000000.0
+980190,Emmanuel Dzigbah,Ghana,Ghana,Midfield,SER1,18.026009582477755,False,150000.0
+981197,Frederic Soelle Soelle,Senegal,Belgium,Attack,BE1,17.516769336071185,False,400000.0
+981516,Munashe Garananga,Zimbabwe,Zimbabwe,Defender,BE1,23.0362765229295,False,2500000.0
+982081,Oluwaseun Adewumi,Nigeria,Austria,Midfield,GB1,19.515400410677618,True,800000.0
+982267,Ibrahim Sulemana,Ghana,Ghana,Midfield,IT1,19.110198494182068,True,7000000.0
+983198,Godswill Vadze,Ghana,Ghana,Midfield,SER1,22.88021902806297,False,350000.0
+983364,Freddy Mbemba,DR Congo,France,Attack,BE1,,False,
+984674,Pape Youssou Niang,Senegal,Senegal,Midfield,BE1,20.550308008213552,False,50000.0
+984699,Yaël Nandjou,Senegal,France,Defender,FR1,18.986995208761122,True,150000.0
+985825,Chibuike Nwaiwu,Nigeria,Nigeria,Defender,A1,21.11978097193703,False,10000000.0
+986288,Sidiki Chérif,Guinea,Guinea,Attack,FR1,16.542094455852155,True,18000000.0
+986760,Mohamed Soumah,Guinea,Guinea,Defender,SE1,22.89390828199863,False,400000.0
+986786,Salifou Soumah,Guinea,Guinea,Attack,FR1,18.803559206023273,True,1200000.0
+987355,Lucas Jetten,South Africa,Netherlands,Defender,NL1,,False,700000.0
+987700,Jonathan Okoronkwo,Nigeria,Nigeria,Attack,TR1,,False,800000.0
+987811,Ifeanyi David Nduka,Nigeria,Nigeria,Midfield,RU1,,False,350000.0
+988862,Moustapha Cissé,Guinea,Guinea,Attack,IT1,18.795345653661876,True,1000000.0
+989824,Ben Hamed Touré,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,100000.0
+991054,Terry Yegbe,Ghana,Ghana,Defender,SE1,23.017111567419576,True,3000000.0
+991487,Abdoul Ouattara,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,19.195071868583163,True,15000000.0
+992414,Prince Mbatshi Mukuba,DR Congo,DR Congo,Defender,FR1,,True,
+996665,Alie Conteh,Sierra Leone,Sierra Leone,Attack,NO1,,False,
+998742,Shola Ogundana,Nigeria,Nigeria,Attack,UKR1,20.522929500342233,False,800000.0
+1000828,Sidi Bane,Senegal,Senegal,Defender,PO1,,False,
+1001017,Roan Nogha,Cameroon,Cameroon,Midfield,TS1,,False,
+1003166,Ekerette Udom,Nigeria,Nigeria,Defender,GR1,21.675564681724847,False,100000.0
+1003546,Mark Ugboh,Nigeria,Nigeria,Goalkeeper,DK1,18.663928815879533,False,200000.0
+1004346,Pape Führer,Senegal,Senegal,Attack,PO1,,False,
+1004834,George Ilenikhena,Nigeria,Nigeria,Attack,FR1,16.37782340862423,True,15000000.0
+1011469,Emmanuel Yeboah,Ghana,Ghana,Attack,RO1,19.345653661875428,False,1200000.0
+1012052,Samuel Akere,Nigeria,Nigeria,Attack,PL1,21.371663244353183,False,1200000.0
+1012534,Yankuba Minteh,Gambia,The Gambia,Attack,DK1,18.26420260095825,True,45000000.0
+1013774,Marciano Sanca,Guinea-Bissau,Guinea-Bissau,Attack,ES1,19.578370978781656,True,1000000.0
+1015619,Ahmed Abdullahi,Nigeria,Nigeria,Attack,BE1,20.032854209445585,True,1000000.0
+1016556,Ato Ampah,Ghana,England,Attack,GB1,,True,
+1018259,Gift Orban,Nigeria,Nigeria,Attack,BE1,20.542094455852155,True,20000000.0
+1021025,Noah Yannick,Cameroon,Cameroon,Defender,C1,,False,
+1021818,Isaac Pappoe,Ghana,Ghana,Midfield,SC1,21.53593429158111,False,400000.0
+1021819,Alex Opoku Sarfo,Ghana,Ghana,Midfield,RU1,20.889801505817932,False,1000000.0
+1026014,Samba Diba,Senegal,Senegal,Midfield,GR1,,False,
+1026255,Saná Fernandes,Guinea-Bissau,Portugal,Attack,IT1,17.308692676249144,True,800000.0
+1027216,François Mughe,Cameroon,Cameroon,Attack,FR1,19.039014373716633,True,1000000.0
+1027557,Plamedi Nsingi,DR Congo,DR Congo,Attack,FR1,,True,
+1028125,Abdellah Baallal,Morocco,Morocco,Midfield,FR1,,True,100000.0
+1033040,Mark Assinor,Ghana,Ghana,Attack,UKR1,23.967145790554415,False,1500000.0
+1033919,Mahamadou Doumbia,Mali,Mali,Midfield,DK1,18.168377823408623,False,9000000.0
+1034853,Nobel Mendy,Senegal,Senegal,Defender,FR1,18.822724161533195,True,7500000.0
+1036405,Omar Fayed,Egypt,Egypt,Defender,TR1,20.11772758384668,False,1000000.0
+1036407,Eyad El Askalany,Egypt,Egypt,Defender,RU1,19.1129363449692,False,500000.0
+1038308,Michel Mboula,Gabon,Gabon,Defender,FR1,21.760438056125942,True,1200000.0
+1038348,Ibrahima Sory Bangoura,Guinea,Guinea,Midfield,BE1,19.98904859685147,False,8000000.0
+1038785,Kufre Eta,Cameroon,Cameroon,Defender,SER1,21.13347022587269,False,700000.0
+1038821,Fallou Fall,Senegal,Senegal,Defender,FR1,20.210814510609172,True,3000000.0
+1038950,Karl Etta Eyong,Cameroon,Cameroon,Attack,ES1,21.713894592744694,True,20000000.0
+1040824,James Ndjeungoue,Cameroon,Cameroon,Defender,BE1,21.82340862422998,False,700000.0
+1041532,Djibril Soumaré,Senegal,Senegal,Midfield,PO1,21.522245037645447,True,1500000.0
+1041630,Prosper Obah,Nigeria,Nigeria,Attack,PO1,20.602327173169062,False,4000000.0
+1041861,Moussa Yeo,Mali,Mali,Attack,A1,18.182067077344286,False,8000000.0
+1042014,Thierry Etoungou,Cameroon,Cameroon,Defender,SER1,,False,
+1043471,Augusto Dabó,Guinea-Bissau,Guinea-Bissau,Defender,PO1,18.299794661190965,False,300000.0
+1043831,Miro,Angola,Angola,Attack,PO1,21.251197809719372,False,1000000.0
+1044315,Abundance Salaou,Côte d'Ivoire,Cote d'Ivoire,Midfield,SE1,,False,
+1044893,Yaya Fofana,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,,True,150000.0
+1045884,Christian Mba,Nigeria,Nigeria,Attack,UKR1,25.251197809719372,False,600000.0
+1045972,Mario Dorgeles,Côte d'Ivoire,Cote d'Ivoire,Midfield,DK1,18.0041067761807,False,10000000.0
+1047422,Chukwudi Igbokwe,Nigeria,Nigeria,Attack,TS1,23.11841204654346,False,225000.0
+1049965,Gora Diouf,Senegal,Senegal,Defender,C1,18.915811088295687,False,4000000.0
+1053160,Ibrahima Diaby,Guinea,France,Midfield,BE1,18.29158110882957,False,1500000.0
+1053246,Chidera Okoh,Nigeria,Nigeria,Attack,TS1,20.418891170431213,False,500000.0
+1054933,Daouda Doumbia,Mali,Mali,Midfield,ES1,,True,
+1056096,Eghosa Bello,Nigeria,Nigeria,Attack,ES1,,True,50000.0
+1056187,Ziyad Salifu,Ghana,Ghana,Attack,SE1,18.652977412731005,False,100000.0
+1057565,Chris-Kévin Nadje,Côte d'Ivoire,Cote d'Ivoire,Midfield,NL1,,False,
+1059814,Kelliano,Angola,Angola,Midfield,PO1,20.503764544832308,False,800000.0
+1060543,Bakary Konaté,Mali,Mali,Defender,UKR1,21.218343600273784,False,800000.0
+1060859,Christopher Simon,Senegal,Senegal,Midfield,PL1,,False,
+1061282,Assane Diao,Senegal,Senegal,Attack,ES1,18.069815195071868,True,30000000.0
+1062513,Karlson Nwanege,Cameroon,Sweden,Defender,IT1,21.17180013689254,True,200000.0
+1063475,Mouhamed Tidjane Traore,Côte d'Ivoire,Cote d'Ivoire,Defender,TS1,22.458590006844627,False,600000.0
+1065901,Midana Cassamá,Guinea-Bissau,Guinea-Bissau,Attack,PO1,,False,250000.0
+1066904,Jaurès Assoumou,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,20.752908966461327,True,3000000.0
+1067904,Bazoumana Touré,Côte d'Ivoire,Cote d'Ivoire,Attack,SE1,18.00684462696783,True,40000000.0
+1068245,Umeh Emmanuel,Nigeria,Nigeria,Attack,C1,19.852156057494867,False,2000000.0
+1069038,Christ-Emmanuel Letono Mbondi,Cameroon,Cameroon,Attack,FR1,,True,
+1071430,Lassine Diarra,Mali,Mali,Goalkeeper,FR1,,True,50000.0
+1071651,Ousmane Sow,Senegal,France,Attack,PL1,24.588637919233403,False,2200000.0
+1071742,Adem Arous,Tunisia,Tunisia,Defender,TR1,21.130732375085557,False,4000000.0
+1071956,Emmanuel Biumla,Côte d'Ivoire,France,Defender,FR1,18.146475017111566,True,4000000.0
+1072392,Alpha Turay,Sierra Leone,Sierra Leone,Defender,SER1,,False,
+1073602,Kayode Saliman,Nigeria,Nigeria,Attack,SER1,22.5160848733744,False,500000.0
+1074628,Arthur Avom,Cameroon,Cameroon,Midfield,FR1,19.54277891854894,True,20000000.0
+1074629,Ivan Djantou,Cameroon,Cameroon,Attack,DK1,22.299794661190965,False,250000.0
+1077256,Nito,Guinea-Bissau,Guinea-Bissau,Defender,PO1,,False,
+1080788,Muhammed Bah,Gambia,The Gambia,Midfield,IT1,,True,
+1087022,Serigne Faye,Senegal,Senegal,Attack,FR1,,True,300000.0
+1088199,Arsène Kouassi,Côte d'Ivoire,Burkina Faso,Defender,FR1,20.673511293634498,True,15000000.0
+1089156,Aboubacar Cisse,Senegal,Senegal,Attack,SER1,21.360711841204655,False,350000.0
+1089203,Hamady Diop,Senegal,Senegal,Defender,SER1,,False,
+1091130,Clinton,Nigeria,Nigeria,Attack,PO1,21.730321697467488,False,200000.0
+1092151,David Okoromi,Nigeria,Nigeria,Attack,TS1,,False,
+1094135,Reda Laalaoui,Morocco,Morocco,Midfield,BE1,20.32854209445585,False,850000.0
+1094927,Claude Kouakou,Côte d'Ivoire,Cote d'Ivoire,Midfield,A1,,False,
+1099652,Patrick Ouotro,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,18.798083504449007,True,
+1099668,Ousmane Diao,Senegal,Senegal,Defender,DK1,20.06297056810404,False,8000000.0
+1099726,Papa Amadou Diallo,Senegal,Senegal,Attack,FR1,18.628336755646817,True,1000000.0
+1102761,Serif Nhaga,Guinea-Bissau,Portugal,Defender,FR1,,True,
+1103445,Ismael Maiga,Côte d'Ivoire,Cote d'Ivoire,Defender,SER1,19.16769336071184,False,250000.0
+1103981,Nathaniel Opoku,Ghana,Ghana,Attack,BE1,21.527720739219713,False,800000.0
+1104114,Anthony Dennis,Nigeria,Nigeria,Midfield,TR1,19.025325119780973,False,8000000.0
+1104233,Semeu Commey,Ghana,Ghana,Defender,PO1,20.73100616016427,False,300000.0
+1105787,Evans Botchway,Ghana,Ghana,Attack,SE1,18.151950718685832,False,200000.0
+1105810,Job Ochieng,Kenya,Kenya,Attack,ES1,,True,
+1106650,Tochukwu Raymond,Nigeria,Nigeria,Midfield,A1,21.765913757700204,False,250000.0
+1107265,Ime Okon,South Africa,South Africa,Defender,L1,,True,
+1107314,Taonsa Axel,Côte d'Ivoire,Cote d'Ivoire,Midfield,SE1,20.97741273100616,False,550000.0
+1108145,Cheick Oumar Konaté,Mali,Mali,Defender,FR1,18.833675564681723,True,2000000.0
+1108323,Toheeb Dare Bamigboye,Nigeria,Nigeria,Defender,SER1,,False,
+1110406,Ibrahim Osman,Ghana,Ghana,Attack,DK1,18.088980150581794,True,16000000.0
+1111025,Baboucarr Faal,Gambia,The Gambia,Attack,UKR1,21.894592744695416,False,2500000.0
+1111044,Mamour Ndiaye,Senegal,Senegal,Goalkeeper,NO1,18.299794661190965,False,1200000.0
+1111050,Mouhamed Guèye,Senegal,Senegal,Midfield,BE1,,False,
+1111051,Mamadou Gning,Senegal,Senegal,Midfield,GR1,18.102669404517453,False,100000.0
+1111215,Karamba Gassama,Gambia,The Gambia,Midfield,TR1,21.026694045174537,False,500000.0
+1111241,Mame Mor Faye,Senegal,Senegal,Attack,TR1,18.015058179329227,False,275000.0
+1111589,El Hadji Malick Diouf,Senegal,Senegal,Defender,NO1,18.1492128678987,True,28000000.0
+1111663,Kingstone Mutandwa,Zambia,Zambia,Attack,IT1,21.152635181382614,True,3500000.0
+1111684,John Paul Dembe,Uganda,Uganda,Attack,SE1,18.034223134839152,False,350000.0
+1111775,Ibrahima Seck,Senegal,Senegal,Midfield,PL1,,False,
+1111776,Ibou Sané,Senegal,Senegal,Attack,FR1,18.316221765913756,True,300000.0
+1111777,Sadibou Sané,Senegal,Senegal,Defender,FR1,19.1129363449692,True,7000000.0
+1111843,Mahmudu Bajo,Gambia,The Gambia,Midfield,SER1,20.960985626283367,False,2500000.0
+1111912,Adama Bojang,Gambia,The Gambia,Attack,FR1,19.189596167008897,True,1000000.0
+1112528,Hadji Issa Moustapha,Cameroon,Cameroon,Defender,BE1,20.698151950718685,False,200000.0
+1113451,Kojo Peprah Oppong,Ghana,Ghana,Defender,SE1,18.661190965092402,True,10000000.0
+1113528,Christ Makosso,Congo,Congo,Defender,FR1,19.143052703627653,True,600000.0
+1114187,Taufik Seidu,Ghana,Spain,Midfield,ES1,,True,
+1115074,Mollo Bessala,Cameroon,Cameroon,Attack,UKR1,20.295687885010267,False,500000.0
+1117720,Philippe Ndinga,Gabon,Congo,Defender,SE1,20.18343600273785,False,1200000.0
+1117771,Ange Lago,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,100000.0
+1118503,Habib Coulibaly,Côte d'Ivoire,Cote d'Ivoire,Defender,A1,21.66461327857632,False,400000.0
+1119447,Christopher Bonsu Baah,Ghana,Ghana,Attack,NO1,18.288843258042437,False,14000000.0
+1120020,Valy Konaté,Côte d'Ivoire,Cote d'Ivoire,Defender,BE1,18.628336755646817,False,1300000.0
+1121041,Kwadwo Opoku Ackah,Ghana,Ghana,Defender,SER1,,False,
+1121298,Juma Bah,Sierra Leone,Sierra Leone,Defender,ES1,18.376454483230663,True,10000000.0
+1122196,Aaron Bibout,Cameroon,Cameroon,Attack,SE1,20.539356605065024,False,3500000.0
+1122606,King Faisal,Ghana,Ghana,Attack,GR1,,False,
+1123335,Hamza Bellari,Morocco,Morocco,Attack,ES1,,True,200000.0
+1123952,Alama Bayo,Guinea,Belgium,Attack,BE1,17.4072553045859,False,400000.0
+1124005,Christantus Uche,Nigeria,Nigeria,Attack,ES1,21.11978097193703,True,15000000.0
+1125610,Moctar Diop,Senegal,Senegal,Attack,NO1,18.24229979466119,False,750000.0
+1126888,Lamine Fanne,Senegal,Spain,Midfield,SE1,,False,
+1129892,Israel Isaac Ayuma,Nigeria,Nigeria,Midfield,KR1,18.89664613278576,False,300000.0
+1129893,Charles Adah Agada,Nigeria,Nigeria,Attack,KR1,18.45037645448323,False,150000.0
+1129903,Salim Fago Lawal,Nigeria,Nigeria,Attack,KR1,20.54757015742642,False,1800000.0
+1129935,Momoh Kamara,Sierra Leone,Sierra Leone,Midfield,SE1,20.88432580424367,False,100000.0
+1133732,Abdou Aziz Fall,Senegal,Senegal,Midfield,TR1,18.360027378507873,False,100000.0
+1133733,Yaya Diémé,Senegal,Senegal,Attack,FR1,,True,300000.0
+1133734,Fallou Fall,Senegal,Senegal,Midfield,FR1,,True,
+1133737,Lamine Sadio,Senegal,Senegal,Midfield,DK1,18.023271731690624,False,850000.0
+1133928,Angel Yondjo Matah,Cameroon,Cameroon,Attack,FR1,,True,
+1133929,Harouna Djibirin,Cameroon,Cameroon,Attack,FR1,18.652977412731005,True,1500000.0
+1133963,Simon Karshe Cletus,Nigeria,Nigeria,Midfield,KR1,,False,
+1134201,Cardoso Varela,Angola,Portugal,Attack,KR1,16.670773442847366,False,1000000.0
+1134250,Hamza Koutoune,Morocco,Morocco,Defender,FR1,,True,
+1134251,Abdelhamid Ait Boudlal,Morocco,Morocco,Defender,FR1,18.21218343600274,True,12000000.0
+1137664,Oumar Diouf,Senegal,Senegal,Attack,TR1,20.175222450376456,False,1000000.0
+1138758,Geovany Quenda,Guinea-Bissau,Portugal,Attack,PO1,17.17180013689254,True,45000000.0
+1144153,Abderrahmane Sarr,Mauritania,Mauritania,Goalkeeper,NO1,20.83230663928816,False,
+1144999,Luck Zogbé,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,18.590006844626966,True,3000000.0
+1145064,Cyriaque Irié,Côte d'Ivoire,Burkina Faso,Attack,FR1,18.036960985626283,True,8000000.0
+1149096,Emmanuel Godwin,Nigeria,Nigeria,Defender,TS1,20.643394934976044,False,700000.0
+1149188,Rockson Yeboah,Ghana,Ghana,Defender,SE1,20.035592060232716,False,300000.0
+1149925,Facinet Conte,Guinea,Guinea,Attack,FR1,18.269678302532512,True,800000.0
+1150411,Atule Collins,Nigeria,Nigeria,Attack,SER1,,False,
+1153105,Yassir Zabiri,Morocco,Morocco,Attack,PO1,19.50444900752909,True,9000000.0
+1155608,Amady Camara,Mali,Mali,Attack,A1,18.595482546201232,True,2000000.0
+1155715,Mohamed Sanogo,Mali,Mali,Midfield,KR1,18.82546201232033,False,250000.0
+1157676,Adonija Ouanda,Côte d'Ivoire,Canada,Attack,TS1,20.71457905544148,False,600000.0
+1159661,Eddy Doué,Côte d'Ivoire,Cote d'Ivoire,Midfield,PO1,20.11772758384668,False,400000.0
+1159786,Shandre Campbell,South Africa,South Africa,Attack,BE1,19.55373032169747,False,1000000.0
+1160122,Lorenzo Youndje,Cameroon,Belgium,Defender,BE1,18.47501711156742,False,400000.0
+1162593,Mohamed Hassan Fofana,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,18.151950718685832,False,50000.0
+1164662,Nouhoum Kamissoko,Mali,Mali,Midfield,FR1,,True,
+1167022,Axel Kouame,Côte d'Ivoire,Cote d'Ivoire,Midfield,SE1,21.87542778918549,False,900000.0
+1174506,Cheick Mamadou Diabaté,Côte d'Ivoire,Cote d'Ivoire,Defender,A1,20.098562628336754,False,1000000.0
+1174741,Emmanuel Sieh,Liberia,Liberia,Attack,SER1,,False,
+1175086,Samukele Kabini,South Africa,South Africa,Defender,NO1,21.02943189596167,False,2500000.0
+1176215,Bahmed Deuff,Mauritania,Mauritania,Midfield,FR1,19.329226557152634,True,1500000.0
+1176295,Pape Moussa Fall,Senegal,Senegal,Attack,BE1,19.148528405201915,True,3500000.0
+1176345,Mahamadou Nagida,Cameroon,Cameroon,Defender,FR1,19.00889801505818,True,7000000.0
+1176365,Madiodio Dia,Senegal,Senegal,Defender,NO1,,False,
+1176866,Motez Nourani,Tunisia,Tunisia,Attack,TR1,21.998631074606433,False,250000.0
+1178474,Amadou Koné,Mali,Cote d'Ivoire,Midfield,FR1,19.132101300479125,True,7000000.0
+1178475,Mohamed Bamba,Côte d'Ivoire,Cote d'Ivoire,Midfield,PO1,20.32306639288159,False,3000000.0
+1178485,Papa Amady Gadio,Senegal,Senegal,Midfield,RU1,23.89596167008898,False,450000.0
+1178488,Idrissa Gueye,Senegal,Senegal,Attack,FR1,18.31895961670089,True,8000000.0
+1178489,Alpha Touré,Senegal,Senegal,Midfield,FR1,18.46132785763176,True,5000000.0
+1178758,Malick Yalcouyé,Mali,Cote d'Ivoire,Midfield,SE1,18.203969883641342,True,17000000.0
+1179260,Mohamed Cherif Haidara,Guinea,Guinea,Midfield,DK1,18.754277891854894,False,600000.0
+1179514,Ousmane Condé,Guinea,Guinea,Attack,TS1,20.859685147159478,False,350000.0
+1179658,Peter Itodo,Nigeria,Nigeria,Attack,UKR1,22.105407255304584,False,1800000.0
+1180835,Issiaga Camara,Guinea,Guinea,Midfield,FR1,19.408624229979466,True,300000.0
+1182738,Abdoulaye Faye,Senegal,Senegal,Defender,SE1,18.924024640657084,True,4500000.0
+1182739,Severin Nioule,Côte d'Ivoire,Cote d'Ivoire,Attack,SE1,,False,
+1183198,Bema Sina,Ghana,Ghana,Defender,ES1,,True,
+1183575,Pape Diong,Senegal,Senegal,Midfield,FR1,18.067077344284737,True,1000000.0
+1183858,Saah Moses Jr.,Liberia,Liberia,Midfield,SE1,,False,
+1184662,Ejike Opara,Nigeria,Nigeria,Attack,PO1,,False,
+1184663,Ajia Yakub,Nigeria,Nigeria,Goalkeeper,SER1,,False,
+1185785,Moussa Samake,Mali,Mali,Attack,RO1,,False,
+1187211,Thierno Bah,Guinea,France,Midfield,FR1,,True,
+1187458,Botche Candé,Guinea-Bissau,Guinea-Bissau,Midfield,PO1,,False,
+1188077,Francis Nwokeabia,Nigeria,Nigeria,Midfield,SER1,19.12662559890486,False,150000.0
+1189317,Amadou Cissé,Guinea,Guinea,Defender,FR1,,True,
+1191154,Ibrahima Ba,Senegal,Senegal,Defender,FR1,18.351813826146476,True,12000000.0
+1193174,Mamadou Fall,Senegal,Senegal,Defender,SER1,20.076659822039698,False,500000.0
+1196586,Abba Adam Musa,Nigeria,Nigeria,Attack,SER1,,False,
+1196743,Mustapha Abiodun,Nigeria,Nigeria,Attack,SER1,,False,
+1200278,Afolabi Soliu,Nigeria,Nigeria,Attack,TS1,19.89596167008898,False,1500000.0
+1200289,Hamidou Makalou,Mali,Mali,Midfield,FR1,18.666666666666668,True,1000000.0
+1200313,Clayton Diandy,Guinea-Bissau,Senegal,Attack,GR1,18.0041067761807,False,900000.0
+1200365,Sekou Matar Sagna,Senegal,Senegal,Midfield,KR1,,False,
+1200366,Arona Fall,Senegal,Senegal,Attack,KR1,,False,
+1203026,Wilfried Ndollo Bille,Cameroon,Cameroon,Defender,FR1,,True,
+1203035,Rony Mimb Baheng,Cameroon,Cameroon,Defender,FR1,,True,300000.0
+1203845,Anas El Mahraoui,Morocco,Morocco,Attack,RU1,24.42984257357974,False,550000.0
+1210116,Abdoulaye Camara,Guinea,France,Midfield,IT1,16.79671457905544,True,1500000.0
+1214946,Sid Ahmed Aissaoui,Algeria,Algeria,Midfield,RU1,19.107460643394933,False,150000.0
+1216111,Alex Sola,Angola,Angola,Midfield,PO1,21.54688569472964,False,300000.0
+1217375,Boni Amian,Côte d'Ivoire,Cote d'Ivoire,Midfield,RU1,20.761122518822724,False,200000.0
+1227246,Mahamadou Balde,Senegal,Spain,Attack,GR1,,False,
+1228320,Pape Sissoko,Mali,Mali,Attack,FR1,19.540041067761805,True,100000.0
+1228946,Adama Dramé,Côte d'Ivoire,Cote d'Ivoire,Defender,A1,20.54483230663929,False,350000.0
+1229808,Abdoulie Manneh,Gambia,The Gambia,Attack,SE1,19.33744010951403,False,2500000.0
+1229924,Adama Sidibeh,Gambia,The Gambia,Attack,SC1,25.8507871321013,False,500000.0
+1230201,Sixtus Ogbuehi,Nigeria,Nigeria,Attack,BE1,22.360027378507873,True,200000.0
+1231401,Victor Orakpo,Nigeria,Nigeria,Attack,FR1,,True,
+1233166,Wisdom Aondowase Sule,Nigeria,Nigeria,Attack,KR1,22.10814510609172,False,300000.0
+1233996,Gaoussou Diarra,Mali,Mali,Attack,TR1,21.73305954825462,False,2400000.0
+1234104,Sidoine Fogning,Cameroon,Cameroon,Defender,PO1,23.24435318275154,False,500000.0
+1237295,Sheriff Stowe,Nigeria,Nigeria,Defender,SER1,19.058179329226558,False,
+1237306,Hafiz Umar Ibrahim,Nigeria,Nigeria,Attack,FR1,19.529089664613277,True,800000.0
+1237998,Richmond Gyamfi,Ghana,Ghana,Attack,DK1,19.43874058863792,False,600000.0
+1238634,Youssoupha Sanyang,Gambia,The Gambia,Attack,SE1,18.986995208761122,False,3000000.0
+1238800,Glenn Ngosso,Cameroon,Cameroon,Attack,FR1,,True,
+1240762,Araphat Mohammed,Ghana,Ghana,Attack,DK1,18.234086242299796,False,50000.0
+1240763,Caleb Yirenkyi,Ghana,Ghana,Midfield,DK1,19.04996577686516,False,10000000.0
+1241219,Kaly,Angola,Angola,Defender,PO1,21.180013689253936,False,400000.0
+1242920,Emmanuel Adimchukwunobi,Nigeria,Nigeria,Midfield,SER1,,False,
+1246704,Morrison Agyemang,Ghana,Ghana,Defender,KR1,19.15400410677618,False,1200000.0
+1247360,Ivan M'Bahia,Côte d'Ivoire,Cote d'Ivoire,Defender,FR1,19.208761122518823,True,50000.0
+1249340,Alassane Diatta,Senegal,Senegal,Midfield,ES1,,True,
+1267429,Levy Nene,Mali,Cote d'Ivoire,Attack,DK1,18.29158110882957,False,1000000.0
+1279526,Christ Inao Oulaï,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,18.250513347022586,True,23000000.0
+1279570,Muhammed Suso,Gambia,The Gambia,Attack,TS1,,False,
+1280281,Abdoulie Ceesay,Gambia,The Gambia,Attack,L1,20.996577686516083,True,1000000.0
+1281438,Ousman Ceesay,Gambia,The Gambia,Attack,TS1,,False,25000.0
+1283409,Abdou Aziz Ndiaye,Senegal,Senegal,Defender,DK1,,False,
+1284784,Abdoul Karim Traoré,Guinea,Guinea,Attack,BE1,18.48596851471595,False,1000000.0
+1285089,Prince Benjamin Obasi,Nigeria,Nigeria,Attack,SER1,,False,
+1289190,Mohamed Bangoura,Guinea,Guinea,Midfield,C1,18.444900752908968,False,350000.0
+1291929,Yvan Zaddy,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,,True,
+1294653,Marius Tresor Doh,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,,False,
+1300650,Oriyomi Lebi,Nigeria,Nigeria,Attack,SER1,18.12457221081451,False,300000.0
+1300866,Issiaka Dembele,Côte d'Ivoire,Cote d'Ivoire,Midfield,SER1,19.159479808350444,False,300000.0
+1302766,Steve Noode,Cameroon,Cameroon,Defender,A1,,False,
+1303880,Skima Togbe,Ghana,Ghana,Midfield,SER1,19.044490075290895,False,1500000.0
+1305075,Douglas Owusu,Ghana,Ghana,Attack,SER1,18.349075975359344,False,4500000.0
+1305235,Josué Tiendrébéogo,Burkina Faso,Burkina Faso,Midfield,SER1,23.211498973305954,False,500000.0
+1305470,Mohamed Touré,Guinea,Guinea,Attack,TS1,20.27652292950034,False,2000000.0
+1305564,Jean Ives Valou,Côte d'Ivoire,Cote d'Ivoire,Defender,ES1,,True,300000.0
+1306851,Hakim Sulemana,Ghana,Ghana,Attack,DK1,19.43600273785079,False,50000.0
+1307004,Nathan Mbala,DR Congo,DR Congo,Attack,FR1,17.95208761122519,True,4500000.0
+1307109,Georges Gomis,Senegal,Senegal,Defender,FR1,,True,
+1308235,Issa Koné,Côte d'Ivoire,Cote d'Ivoire,Defender,A1,,False,
+1310513,Aristide Zossou,Côte d'Ivoire,Cote d'Ivoire,Attack,FR1,,True,
+1310998,Mame Alassane Niang,Senegal,Senegal,Attack,NO1,20.16974674880219,False,1800000.0
+1312719,Samba Diatara,Senegal,Senegal,Defender,SE1,22.132785763175907,False,
+1314154,David Benjamin,Nigeria,Nigeria,Missing,NO1,18.02053388090349,False,
+1317245,Fallou Faye,Senegal,Senegal,Midfield,KR1,,False,
+1318916,Chris Grombahi,Côte d'Ivoire,Portugal,Attack,PO1,,False,
+1321322,Davy Gui,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,18.548939082819988,True,600000.0
+1322090,Jocelin Ta Bi,Côte d'Ivoire,Cote d'Ivoire,Attack,GB1,20.933607118412045,True,3000000.0
+1322998,Bosiako Francis Antwi,Ghana,Ghana,Attack,SER1,,False,
+1332184,Jerry Afriyie,Ghana,Ghana,Attack,BE1,18.704996577686515,False,1200000.0
+1337084,Papa Ba,Senegal,Senegal,Attack,ES1,,True,50000.0
+1339250,Ibraheem Mahfus Ajasa,Nigeria,Nigeria,Attack,RU1,19.62217659137577,False,200000.0
+1363293,Patrick Zabi,Côte d'Ivoire,Cote d'Ivoire,Midfield,FR1,,True,
+1363814,Precious Benjamin,Nigeria,Nigeria,Attack,L1,18.748802190280628,True,250000.0
+1364454,Christian Kofane,Cameroon,Cameroon,Attack,L1,18.9596167008898,True,40000000.0
+1365842,El Hadji Seck,Senegal,Senegal,Attack,BE1,,False,
+1367276,Ibrahim Alani,Nigeria,Nigeria,Midfield,ES1,18.924024640657084,True,500000.0
+1368527,Oskar Cotton,Egypt,Sweden,Defender,SE1,18.94592744695414,False,100000.0
+1371156,Bernard Acheampong,Ghana,Ghana,Attack,SE1,,False,
+1371196,Toffic Sulemana,Ghana,Ghana,Attack,SER1,,False,
+1371221,Cheikh Mbacké Diop,Senegal,Senegal,Defender,KR1,18.68583162217659,False,1000000.0
+1371793,Paul Mendy,Senegal,Senegal,Attack,IT1,19.140314852840522,True,7000000.0
+1372149,Gibril Sosseh,Gambia,The Gambia,Midfield,SE1,18.094455852156056,False,450000.0
+1372881,Alpha Baldé,Senegal,Senegal,Defender,A1,,False,
+1373497,Cherno Saho,Gambia,The Gambia,Attack,KR1,20.082135523613964,False,250000.0
+1375972,Timileyin Joseph,Nigeria,Nigeria,Midfield,SER1,,False,
+1375974,Ezekiel Ruben,Nigeria,Nigeria,Defender,SER1,18.64476386036961,False,
+1376277,Ikechukwu Ifeanyi,Nigeria,Nigeria,Midfield,SER1,,False,
+1376570,Daniel Asiedu,Ghana,Ghana,Defender,C1,,False,
+1378239,Vasco Sumo,Liberia,Liberia,Attack,SER1,,False,
+1378324,Felix Osei Agyemang,Ghana,Ghana,Midfield,SER1,,False,
+1380311,Prince Amoako Junior,Ghana,Ghana,Attack,DK1,18.017796030116358,False,7000000.0
+1380482,Cyril Edudzi,Ghana,Ghana,Attack,DK1,19.96167008898015,False,400000.0
+1384394,Ryan Ogam,Kenya,Kenya,Attack,A1,20.695414099931554,False,300000.0
+1384865,Ibrahim Adewale,Nigeria,Nigeria,Attack,SE1,19.359342915811087,False,200000.0
+1390649,Yan Diomande,Côte d'Ivoire,Cote d'Ivoire,Attack,ES1,18.132785763175907,True,90000000.0
+1396324,Ibrahim Yusuf Omosanya,Nigeria,Nigeria,Midfield,SER1,19.10198494182067,False,50000.0
+1396595,Renato Nhaga,Guinea-Bissau,Guinea-Bissau,Midfield,PO1,18.26694045174538,False,6000000.0
+1400025,Mutari Momoh,Nigeria,Nigeria,Defender,KR1,,False,
+1401544,Bidemi Amole,Nigeria,Nigeria,Attack,SE1,18.3709787816564,False,
+1401774,Ousseynou Fall Seck,Senegal,Senegal,Midfield,DK1,18.190280629705683,False,25000.0
+1401779,Jules Ahoka,DR Congo,DR Congo,Midfield,BE1,19.33744010951403,False,300000.0
+1404902,Diaa Eddine Mechid,Algeria,Algeria,Attack,RU1,19.64681724845996,False,200000.0
+1406422,Amad Keita,Senegal,Senegal,Missing,KR1,18.94318959616701,False,25000.0
+1416741,Jean Batoum,Cameroon,Cameroon,Attack,PL1,23.876796714579054,False,350000.0
+1417090,Alagie Wally,Gambia,The Gambia,Attack,UKR1,19.274469541409992,False,200000.0
+1420734,Peter Sunday,Nigeria,Nigeria,Defender,NO1,18.455852156057496,False,
+1433563,Abdulmalik Mohammed,Nigeria,Nigeria,Defender,SER1,18.206707734428473,False,150000.0
+1433564,Samson Nwulu,Nigeria,Nigeria,Midfield,SER1,,False,
+1436267,Courage Otokwefor,Nigeria,Nigeria,Attack,SE1,18.16563997262149,False,100000.0
+1436657,Moussa Diallo,Senegal,Senegal,Attack,SE1,18.368240930869266,False,150000.0
+1442800,Prince Martor Jr.,Liberia,Liberia,Attack,TR1,,False,
+1444158,Lamine Bèye,Senegal,Senegal,Midfield,PO1,,False,
+1446018,Abdoulie Tamba,Gambia,The Gambia,Defender,SE1,,False,
+1457367,Ali Badra Diabaté,Côte d'Ivoire,Cote d'Ivoire,Defender,TR1,19.077344284736483,False,1000000.0
+1458978,Bachir Gueye,Senegal,Senegal,Attack,TR1,22.51334702258727,False,100000.0
+1459389,Daniel James Wisdom,Nigeria,Nigeria,Attack,SER1,,False,
+1460062,Daniel Gasenu,Ghana,Ghana,Midfield,UKR1,,False,
+1465651,Dauda Johnson Agwom,Nigeria,Nigeria,Attack,SER1,,False,
+1465735,Daniel Akrofi,Ghana,Ghana,Midfield,SER1,,False,
+1466135,Ali Umar,Ghana,Ghana,Midfield,SER1,,False,
+1476968,Huseini Nakoha,Ghana,Ghana,Defender,ES1,,True,
+1491276,Losika Ratshukudu,Botswana,Botswana,Attack,KR1,20.024640657084188,False,50000.0
+1497653,Bara Sapoko Ndiaye,Senegal,Senegal,Midfield,L1,18.00958247775496,True,4000000.0
+1498276,Ahmed Traore,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,18.72416153319644,False,400000.0
+1500143,Moussa Kone,Côte d'Ivoire,Cote d'Ivoire,Attack,TR1,18.017796030116358,False,100000.0
+1504764,Alasana Samateh,Gambia,The Gambia,Attack,KR1,,False,
+1506539,Peter Nnaemeka Ugwuodo,Nigeria,Nigeria,Attack,KR1,18.94592744695414,False,
+1511508,Yaya Onogo,Côte d'Ivoire,Cote d'Ivoire,Midfield,TR1,18.132785763175907,False,
+1511602,Michael Idowu,Nigeria,Nigeria,Attack,RO1,19.45516769336071,False,50000.0
+1516172,Bonaventure Lendambi,Congo,Congo,Attack,SE1,,False,
+1516761,Daniel Ose Friday,Nigeria,Nigeria,Attack,SER1,18.360027378507873,False,50000.0
+1517316,Emmanuel Egeoluoha,Nigeria,Nigeria,Attack,SER1,,False,
+1522139,Filipe Jose Quissequel,Angola,Angola,Missing,KR1,,False,
+1522779,David Niyo,Rwanda,Rwanda,Midfield,UKR1,,False,50000.0
+1527806,Ebou Sama,Gambia,The Gambia,Missing,KR1,,False,

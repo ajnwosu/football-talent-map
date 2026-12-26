@@ -1,0 +1,54 @@
+{
+  "data_cutoff": "2026-07-06",
+  "african_born_players": 3096,
+  "african_born_in_europe": 2667,
+  "birth_countries": 49,
+  "top_birth_countries": {
+    "Nigeria": 371,
+    "Senegal": 330,
+    "Ghana": 294,
+    "Côte d'Ivoire": 287,
+    "Cameroon": 215
+  },
+  "top5_share": 0.561,
+  "reached_big5_share": 0.384,
+  "median_age_first_eu_move": 20.0,
+  "share_of_new_arrivals_born_in_africa": {
+    "2008_2014": 0.043,
+    "2015_2025": 0.074
+  },
+  "stepping_stone_big5_rate": {
+    "Serbia": 0.0,
+    "Ukraine": 0.04,
+    "Czechia": 0.115,
+    "Russia": 0.133,
+    "Türkiye": 0.217,
+    "Denmark": 0.283,
+    "Sweden": 0.3,
+    "Portugal": 0.331,
+    "Norway": 0.359,
+    "Austria": 0.372,
+    "Belgium": 0.422,
+    "Switzerland": 0.441
+  },
+  "peak_median_value_age": {
+    "african_born": 29,
+    "others": 28
+  },
+  "peak_median_value_eur_m": {
+    "african_born": 3.0,
+    "others": 1.25
+  },
+  "diaspora_share_of_african_citizens": 0.405,
+  "kmeans": {
+    "k": 4,
+    "silhouette": 0.206,
+    "players": 963,
+    "archetype_sizes": {
+      "Smaller-league pros": 283,
+      "Big 5 regulars": 252,
+      "Long climbers": 225,
+      "Late arrivals": 203
+    }
+  }
+}
