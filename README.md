@@ -51,7 +51,8 @@ Football is one of Africa's biggest talent exports, and most of the value it cre
 
 - **Flow map with filters:** pick a birth country, a first European league or a range of years, and the routes, the counts and the headline numbers update. Drag to pan, scroll to zoom, hover any route or league for counts.
 - **Player search:** type a name to see where that player's European story started, their peak value and career type. The map jumps to their country.
-- **Every chart is hoverable:** the Sankey, the growth trend, stepping-stone leagues, value by age, academies, the diaspora chart, and a scatter of all clustered players by career type (click a type in the legend to show only that group).
+- **Easy to read and move around:** a menu at the top jumps to each section, every chart has a short "look for" note, colours are colourblind-safe, the layout works on phones, and the page switches to dark mode when your device does.
+- **Every chart is hoverable:** the Sankey, the growth trend, stepping-stone leagues, value by age, academies, the diaspora chart, and one panel per career type with every clustered player.
 
 The page is one HTML file that loads Plotly from its CDN, so it works on GitHub Pages or opened straight from your computer while online. The notebook's last section rebuilds it with `scripts/build_site.py`.
 

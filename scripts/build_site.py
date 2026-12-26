@@ -120,11 +120,11 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
     # Archetypes: one small panel per career type, same axes, one dot per player
     from plotly.subplots import make_subplots
     arche_order = list(prof.index)
-    arche_colors = dict(zip(arche_order, [ACCENT, BLUE, "#00b894", INK2]))
+    arche_colors = dict(zip(arche_order, [ACCENT, BLUE, "#00b894", "#8a8a8a"]))
     pa = players.dropna(subset=["archetype", "age"])
-    f = make_subplots(rows=1, cols=len(arche_order), shared_xaxes=True, shared_yaxes=True,
-                      subplot_titles=[f"{a} ({int((pa.archetype == a).sum())})" for a in arche_order],
-                      horizontal_spacing=0.025)
+    f = make_subplots(rows=2, cols=2, shared_xaxes=True, shared_yaxes=True,
+                      subplot_titles=[f"{a} ({int((pa.archetype == a).sum())} players)" for a in arche_order],
+                      horizontal_spacing=0.04, vertical_spacing=0.12)
     for i, arch in enumerate(arche_order, start=1):
         d = pa[pa.archetype == arch]
         f.add_trace(go.Scatter(x=d.age.round(1).tolist(), y=(d.peak / 1e6).round(2).tolist(), mode="markers", name=arch,
@@ -132,13 +132,13 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
                                customdata=np.c_[d.name, d.birth, d.league].tolist(),
                                hovertemplate="<b>%{customdata[0]}</b> (" + arch + ")<br>Born in %{customdata[1]}<br>"
                                              "First league: %{customdata[2]} at %{x}<br>Peak value €%{y}m<extra></extra>"),
-                    row=1, col=i)
-    _layout(f, height=430, margin=dict(l=10, r=10, t=40, b=50))
+                    row=(i - 1) // 2 + 1, col=(i - 1) % 2 + 1)
+    _layout(f, height=640, margin=dict(l=10, r=10, t=40, b=50))
     f.update_annotations(font=dict(size=14, color=INK))
     f.update_xaxes(range=[15.3, 30.5], dtick=4)
-    f.update_xaxes(title="Age at first European move", row=1, col=2)
+    f.update_xaxes(title="Age at first European move", row=2)
     f.update_yaxes(type="log", tickvals=[0.1, 1, 10, 100], ticktext=["€0.1m", "€1m", "€10m", "€100m"], range=[-1.7, 2.3])
-    f.update_yaxes(title="Peak market value", row=1, col=1)
+    f.update_yaxes(title="Peak market value", col=1)
     figs["archetypes"] = _fig_json(f)
 
     arche_cards = [dict(name=a, players=int(prof.loc[a, "players"]), age=round(float(prof.loc[a, "age_first_eu"]), 1),
@@ -167,123 +167,282 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta name="description" content="Where Africa's footballers go in Europe, how they get there, and how their value grows. Interactive data story.">
 <meta property="og:title" content="African Football Talent Map">
 <meta property="og:description" content="2,667 African-born players, 49 countries, 23 European leagues. Explore the routes, the stepping stones and the value curve.">
+<meta name="color-scheme" content="light dark">
 <script src="https://cdn.plot.ly/plotly-__PLOTLYJS__.min.js" charset="utf-8"></script>
 <style>
-  :root { color-scheme: light; --ink:#191919; --ink2:#666; --grid:#e6e6e6; --accent:#f47230; --surface:#f7f7f7; }
+  :root {
+    color-scheme: light;
+    --bg:#ffffff; --surface:#f5f5f4; --surface-2:#ececea; --border:#e2e2e0;
+    --ink:#191919; --ink2:#55534f; --ink3:#6b6863;
+    --accent:#f47230; --accent-text:#b8501a; --blue:#257de0; --focus:#257de0;
+    --nav-bg:rgba(255,255,255,0.92);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg:#161616; --surface:#202020; --surface-2:#2a2a2a; --border:#333333;
+      --ink:#efefef; --ink2:#b4b2ad; --ink3:#9a9892;
+      --accent:#e76624; --accent-text:#ff9a5c; --blue:#338ced; --focus:#6aabf1;
+      --nav-bg:rgba(22,22,22,0.92);
+    }
+  }
   * { box-sizing: border-box; }
-  body { margin:0; font-family: Inter, Helvetica, Arial, sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
-  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 2.3rem; line-height:1.15; margin: 0 0 8px; }
-  h2 { font-size: 1.45rem; margin: 56px 0 4px; }
-  .lede { font-size: 1.15rem; color: var(--ink2); max-width: 780px; margin: 0 0 24px; }
-  .sub { color: var(--ink2); margin: 0 0 14px; max-width: 820px; }
-  .tag { display:inline-block; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); font-weight:700; margin-bottom:8px; }
-  .tiles { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:12px; margin: 16px 0 8px; }
-  .tile { background:var(--surface); border-radius:10px; padding:14px 16px; }
-  .tile b { display:block; font-size:1.7rem; line-height:1.2; }
-  .tile span { color:var(--ink2); font-size:.9rem; }
-  .filters { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; margin: 8px 0 10px; }
-  .filters label { font-size:.85rem; color:var(--ink2); display:flex; flex-direction:column; gap:4px; }
-  select, input[type=search] { font: inherit; font-size:.95rem; padding:7px 10px; border:1px solid #ccc; border-radius:8px; background:#fff; min-width:150px; }
-  button { font: inherit; font-size:.9rem; padding:7px 14px; border:1px solid #ccc; border-radius:8px; background:#fff; cursor:pointer; }
-  button:hover { border-color: var(--ink); }
-  .note { font-size:.85rem; color:var(--ink2); min-height:1.2em; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin:0; font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; font-size:17px; color:var(--ink);
+         background:var(--bg); line-height:1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+  .skip { position:absolute; left:-9999px; top:8px; background:var(--ink); color:var(--bg); padding:8px 14px; border-radius:8px; z-index:20; }
+  .skip:focus { left:12px; }
+
+  /* sticky section menu */
+  nav.top { position: sticky; top: 0; z-index: 10; background: var(--nav-bg); backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+  nav.top .inner { max-width: 1120px; margin: 0 auto; padding: 0 20px; display:flex; align-items:center; gap: 18px; }
+  nav.top .brand { font-weight: 700; white-space: nowrap; text-decoration: none; padding: 14px 0; font-size: .95rem; }
+  nav.top .brand span { color: var(--accent-text); }
+  nav.top ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; flex: 1; }
+  nav.top ul::-webkit-scrollbar { display: none; }
+  nav.top a.link { display:block; padding: 8px 12px; border-radius: 999px; text-decoration: none; color: var(--ink2);
+                   font-size: .9rem; white-space: nowrap; min-height: 40px; line-height: 24px; }
+  nav.top a.link:hover { background: var(--surface); color: var(--ink); }
+  nav.top a.link.active { background: var(--ink); color: var(--bg); }
+
+  main { max-width: 1120px; margin: 0 auto; padding: 40px 20px 80px; }
+  header.hero { padding: 8px 0 8px; }
+  .tag { display:inline-block; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--accent-text); font-weight:700; margin-bottom:10px; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height:1.1; margin: 0 0 14px; letter-spacing: -0.02em; }
+  .lede { font-size: 1.2rem; color: var(--ink2); max-width: 760px; margin: 0 0 14px; }
+  .meta { font-size: .9rem; color: var(--ink3); margin: 0 0 22px; }
+  .tiles { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap:12px; margin: 8px 0 0; }
+  .tile { background:var(--surface); border-radius:14px; padding:16px 18px; }
+  .tile b { display:block; font-size:1.9rem; line-height:1.15; letter-spacing:-0.01em; }
+  .tile span { color:var(--ink2); font-size:.92rem; }
+
+  section.block { padding-top: 64px; }
+  section.block > h2 { font-size: 1.6rem; line-height:1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .step { font-size:.8rem; font-weight:700; color:var(--ink3); letter-spacing:.06em; text-transform:uppercase; margin-bottom:6px; }
+  .sub { color: var(--ink2); margin: 0 0 14px; max-width: 760px; }
+  .look { display:flex; gap:12px; align-items:flex-start; background: var(--surface); border-left: 4px solid var(--accent);
+          border-radius: 10px; padding: 12px 16px; margin: 0 0 18px; max-width: 860px; }
+  .look b { white-space: nowrap; }
+  .look p { margin:0; }
+  .chart-wrap { background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: 10px 8px 4px; }
   .chart { width:100%; }
   .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-  @media (max-width: 820px) { .grid2 { grid-template-columns: 1fr; } h1 { font-size:1.8rem; } }
-  .card { background:var(--surface); border-radius:10px; padding:16px 18px; margin-top:10px; display:none; }
-  .card h3 { margin:0 0 6px; font-size:1.15rem; }
-  .card dl { display:grid; grid-template-columns: max-content 1fr; gap:4px 14px; margin:0; font-size:.95rem; }
+  .grid2 > section.block { padding-top: 64px; }
+
+  .filters { display:grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap:12px; align-items:end; margin: 0 0 10px; }
+  .filters label { font-size:.85rem; color:var(--ink2); display:flex; flex-direction:column; gap:6px; font-weight:600; }
+  select, input[type=search] { font: inherit; font-size:1rem; padding:10px 12px; border:1px solid var(--border); border-radius:10px;
+          background:var(--bg); color:var(--ink); min-height:44px; width:100%; }
+  select:hover, input[type=search]:hover { border-color: var(--ink3); }
+  button { font: inherit; font-size:.95rem; font-weight:600; padding:10px 16px; border:1px solid var(--border); border-radius:10px;
+           background:var(--surface); color:var(--ink); cursor:pointer; min-height:44px; }
+  button:hover { background: var(--surface-2); }
+  .note { font-size:.88rem; color:var(--ink3); min-height:1.4em; margin: 0 0 8px; }
+  .legend-row { display:flex; flex-wrap:wrap; gap: 18px; font-size:.88rem; color:var(--ink2); margin: 8px 6px 6px; }
+  .legend-row i { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:6px; vertical-align:-1px; }
+  .legend-row i.line { width:22px; height:4px; border-radius:2px; vertical-align:3px; }
+
+  .search-row { display:flex; gap:12px; flex-wrap:wrap; max-width: 620px; }
+  .search-row input { flex: 1; min-width: 220px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin: 10px 0 0; }
+  .chips button { font-weight:500; font-size:.88rem; padding:6px 12px; min-height:36px; border-radius:999px; }
+  .card { background:var(--surface); border-radius:14px; padding:18px 20px; margin-top:14px; display:none; max-width: 620px; }
+  .card h3 { margin:0 0 8px; font-size:1.2rem; }
+  .card dl { display:grid; grid-template-columns: max-content 1fr; gap:6px 16px; margin:0; font-size:.97rem; }
   .card dt { color:var(--ink2); }
-  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap:12px; margin-top:12px; }
-  .acard { background:var(--surface); border-radius:10px; padding:14px 16px; border-top:4px solid; }
-  .acard h4 { margin:0 0 4px; font-size:1.05rem; }
-  .acard p { margin:2px 0; font-size:.9rem; color:var(--ink2); }
-  footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--grid); color: var(--ink2); font-size:.85rem; }
-  a { color: inherit; }
+  .card dd { margin:0; }
+
+  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap:12px; margin: 0 0 16px; }
+  .acard { background:var(--surface); border-radius:14px; padding:16px 18px; border-top:5px solid; }
+  .acard h4 { margin:0 0 6px; font-size:1.05rem; }
+  .acard p { margin:3px 0; font-size:.92rem; color:var(--ink2); }
+
+  .totop { position: fixed; right: 18px; bottom: 18px; z-index: 9; border-radius: 999px; padding: 10px 16px;
+           box-shadow: 0 4px 14px rgba(0,0,0,.12); opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .totop.show { opacity: 1; pointer-events: auto; }
+  footer { margin-top: 72px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--ink3); font-size:.88rem; }
+
+  @media (max-width: 860px) {
+    .grid2 { grid-template-columns: 1fr; gap: 0; }
+    .filters { grid-template-columns: 1fr 1fr; }
+    .filters button { grid-column: span 2; }
+    nav.top .brand { display: none; }
+    body { font-size: 16px; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <div class="tag">Where Data Meets Human Stories</div>
-  <h1>African Football Talent Map</h1>
-  <p class="lede">Every season, hundreds of players born in Africa sign for European clubs. Behind each move is a story: an academy in Dakar or Accra, a first contract in Belgium or Portugal, a family watching from home. Explore where they go, how they get there, and how their value grows.</p>
-
-  <p class="sub"><b>Years covered:</b> transfers up to July 2026. A few go back to 1993, but 93% are from 2012 onward.</p>
-  <div class="tiles" id="tiles"></div>
-
-  <h2>Routes from Africa to Europe</h2>
-  <p class="sub">Each line runs from a birth country to the league where that player first played in Europe. Thicker lines mean more players. Hover a line or a league for counts, and use the filters to follow one country, one league or one period.</p>
-  <div class="filters">
-    <label>Birth country <select id="f-country"></select></label>
-    <label>First European league <select id="f-league"></select></label>
-    <label>First move from <select id="f-from"></select></label>
-    <label>to <select id="f-to"></select></label>
-    <button id="f-reset" type="button">Reset</button>
+<a class="skip" href="#routes">Skip to the map</a>
+<nav class="top" aria-label="Sections">
+  <div class="inner">
+    <a class="brand" href="#top">⚽ African Football <span>Talent Map</span></a>
+    <ul>
+      <li><a class="link" href="#routes">Map</a></li>
+      <li><a class="link" href="#find">Find a player</a></li>
+      <li><a class="link" href="#start">Where careers start</a></li>
+      <li><a class="link" href="#growth">Growth</a></li>
+      <li><a class="link" href="#stepping">Stepping stones</a></li>
+      <li><a class="link" href="#value">Value</a></li>
+      <li><a class="link" href="#academies">Academies</a></li>
+      <li><a class="link" href="#diaspora">Diaspora</a></li>
+      <li><a class="link" href="#careers">Career types</a></li>
+    </ul>
   </div>
-  <div class="note" id="map-note"></div>
-  <div id="map" class="chart" style="height:680px"></div>
+</nav>
 
-  <h2>Find a player</h2>
-  <p class="sub">Search any of the African-born players in the data to see where their European story started.</p>
-  <input type="search" id="search" list="names" placeholder="Type a name, e.g. Sadio Mané" style="width:100%;max-width:420px">
-  <datalist id="names"></datalist>
-  <div class="card" id="card"></div>
+<main id="top">
+  <header class="hero">
+    <div class="tag">Where Data Meets Human Stories</div>
+    <h1>African Football Talent Map</h1>
+    <p class="lede">Every season, hundreds of players born in Africa sign for European clubs. Behind each move is a story: an academy in Dakar or Accra, a first contract in Belgium or Portugal, a family watching from home. Explore where they go, how they get there, and how their value grows.</p>
+    <p class="meta"><b>Years covered:</b> transfers up to July 2026, 93% of them from 2012 onward · <b>Source:</b> Transfermarkt open data (CC0)</p>
+    <div class="tiles" id="tiles" aria-live="polite"></div>
+  </header>
 
-  <h2>Where careers start</h2>
-  <p class="sub">Top 10 birth countries (left) and first European league (right). Orange bands lead into the Big 5: Premier League, LaLiga, Serie A, Bundesliga and Ligue 1.</p>
-  <div id="sankey" class="chart"></div>
+  <section class="block" id="routes" aria-labelledby="h-routes">
+    <div class="step">1 · The big picture</div>
+    <h2 id="h-routes">Routes from Africa to Europe</h2>
+    <p class="sub">Each line runs from a birth country to the league where that player first played in Europe. Thicker lines mean more players.</p>
+    <div class="look"><b>Look for</b><p>How many routes head to France, Portugal and Belgium. Pick a country to follow its players, or a league to see who arrives there.</p></div>
+    <div class="filters">
+      <label for="f-country">Birth country <select id="f-country"></select></label>
+      <label for="f-league">First European league <select id="f-league"></select></label>
+      <label for="f-from">First move from <select id="f-from"></select></label>
+      <label for="f-to">to <select id="f-to"></select></label>
+      <button id="f-reset" type="button">Reset filters</button>
+    </div>
+    <p class="note" id="map-note" aria-live="polite"></p>
+    <div class="chart-wrap">
+      <div class="legend-row" aria-hidden="true">
+        <span><i style="background:var(--accent)"></i>Birth country</span>
+        <span><i style="background:var(--ink)"></i>European league (size = first arrivals)</span>
+        <span><i class="line" style="background:var(--accent);opacity:.6"></i>Route (thicker = more players)</span>
+      </div>
+      <div id="map" class="chart" role="img" aria-label="Map of routes from African birth countries to first European leagues"></div>
+    </div>
+  </section>
+
+  <section class="block" id="find" aria-labelledby="h-find">
+    <div class="step">2 · The people</div>
+    <h2 id="h-find">Find a player</h2>
+    <p class="sub">Search any of the African-born players in the data to see where their European story started. The map above jumps to their country.</p>
+    <div class="search-row">
+      <input type="search" id="search" list="names" placeholder="Type a name, e.g. Sadio Mané" aria-label="Player name">
+    </div>
+    <datalist id="names"></datalist>
+    <div class="chips" id="chips" aria-label="Try a player"></div>
+    <div class="card" id="card" aria-live="polite"></div>
+  </section>
+
+  <section class="block" id="start" aria-labelledby="h-start">
+    <div class="step">3 · First stops</div>
+    <h2 id="h-start">Where careers start</h2>
+    <p class="sub">Top 10 birth countries (left) and the first European league (right).</p>
+    <div class="look"><b>Look for</b><p>Orange bands lead straight into the Big 5 (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1). Most players start somewhere else first.</p></div>
+    <div class="chart-wrap"><div id="sankey" class="chart"></div></div>
+  </section>
 
   <div class="grid2">
-    <div>
-      <h2>The flow is growing</h2>
+    <section class="block" id="growth" aria-labelledby="h-growth">
+      <div class="step">4 · Trend</div>
+      <h2 id="h-growth">The flow is growing</h2>
       <p class="sub">Share of each year's newcomers to Europe's 14 core leagues who were born in Africa.</p>
-      <div id="share" class="chart"></div>
-    </div>
-    <div>
-      <h2>Stepping stones to the Big 5</h2>
+      <div class="look"><b>Look for</b><p>The jump around 2015: from about 1 in 23 newcomers to about 1 in 14.</p></div>
+      <div class="chart-wrap"><div id="share" class="chart"></div></div>
+    </section>
+    <section class="block" id="stepping" aria-labelledby="h-stepping">
+      <div class="step">5 · Pathways</div>
+      <h2 id="h-stepping">Stepping stones to the Big 5</h2>
       <p class="sub">Players whose first European league was outside the Big 5: how many later reached it.</p>
-      <div id="gate" class="chart"></div>
-    </div>
+      <div class="look"><b>Look for</b><p>Switzerland and Belgium send over 40% on to the Big 5. Serbia and Ukraine send almost none.</p></div>
+      <div class="chart-wrap"><div id="gate" class="chart"></div></div>
+    </section>
   </div>
 
-  <h2>How value grows over a career</h2>
-  <p class="sub">Median Transfermarkt value at the time of each move into a European club. African-born players move at higher values at every age, which most likely reflects the higher bar they clear to get a European move, not a premium they are paid.</p>
-  <div id="value" class="chart"></div>
+  <section class="block" id="value" aria-labelledby="h-value">
+    <div class="step">6 · Value</div>
+    <h2 id="h-value">How value grows over a career</h2>
+    <p class="sub">Median Transfermarkt value at the time of each move into a European club, by age.</p>
+    <div class="look"><b>Look for</b><p>The orange line sits above the blue at every age. That most likely reflects the higher bar African-born players clear to get a European move, not a premium they are paid.</p></div>
+    <div class="chart-wrap"><div id="value-chart" class="chart"></div></div>
+  </section>
 
   <div class="grid2">
-    <div>
-      <h2>Academies that open the door</h2>
+    <section class="block" id="academies" aria-labelledby="h-academies">
+      <div class="step">7 · Origins</div>
+      <h2 id="h-academies">Academies that open the door</h2>
       <p class="sub">African clubs that sent players straight into a European league.</p>
-      <div id="academies" class="chart"></div>
-    </div>
-    <div>
-      <h2>Two homes</h2>
-      <p class="sub">Players with an African first citizenship who were born outside Africa, by country.</p>
-      <div id="diaspora" class="chart"></div>
-    </div>
+      <div class="look"><b>Look for</b><p>Génération Foot (Senegal), Right to Dream (Ghana) and ASEC Mimosas (Côte d'Ivoire) lead.</p></div>
+      <div class="chart-wrap"><div id="academies-chart" class="chart"></div></div>
+    </section>
+    <section class="block" id="diaspora" aria-labelledby="h-diaspora">
+      <div class="step">8 · Identity</div>
+      <h2 id="h-diaspora">Two homes</h2>
+      <p class="sub">Players with an African first citizenship who were born outside Africa.</p>
+      <div class="look"><b>Look for</b><p>North Africa: about 7 in 10 Moroccan players in the data were born abroad, mostly in France.</p></div>
+      <div class="chart-wrap"><div id="diaspora-chart" class="chart"></div></div>
+    </section>
   </div>
 
-  <h2>Four career types (machine learning)</h2>
-  <p class="sub">KMeans clustering on six career features finds four common paths. Each panel is one career type and each dot is a player (hover for the name). Players who first moved by about 21 can end up on any path; most who moved after 22 are late arrivals with short, lower-value careers.</p>
-  <div class="cards" id="arch-cards"></div>
-  <div id="archetypes" class="chart"></div>
+  <section class="block" id="careers" aria-labelledby="h-careers">
+    <div class="step">9 · Machine learning</div>
+    <h2 id="h-careers">Four career types</h2>
+    <p class="sub">KMeans clustering on six career features finds four common paths. Each panel is one type and each dot is a player (hover for the name).</p>
+    <div class="look"><b>Look for</b><p>Players who first moved by about 21 end up on every path. Most who moved after 22 are late arrivals with short, lower-value careers.</p></div>
+    <div class="cards" id="arch-cards"></div>
+    <div class="chart-wrap"><div id="archetypes" class="chart"></div></div>
+  </section>
 
   <footer>
     <p id="source"></p>
-    <p>Method, code and limits: see the project README. Values are Transfermarkt estimates, not fees. Coverage of older careers is thinner, so trends use shares rather than counts.</p>
+    <p>Values are Transfermarkt estimates, not fees. Coverage of older careers is thinner, so trends use shares rather than counts. Method, code and limits are in the project README on GitHub.</p>
   </footer>
 </main>
+<button class="totop" id="totop" type="button" aria-label="Back to top">↑ Top</button>
 
 <script id="payload" type="application/json">__PAYLOAD__</script>
 <script>
 const P = JSON.parse(document.getElementById('payload').textContent);
-const COL = Object.fromEntries(P.columns.map((c, i) => [c, i]));
 const rows = P.players.map(r => Object.fromEntries(P.columns.map((c, i) => [c, r[i]])));
-const M = P.meta, ACCENT = '#f47230', INK = '#191919', INK2 = '#666666';
-const CFG = {displaylogo: false, responsive: true, modeBarButtonsToRemove: ['lasso2d', 'select2d']};
-const fmtEur = v => v >= 1e6 ? '€' + (v / 1e6).toFixed(v >= 1e7 ? 0 : 1) + 'm' : '€' + Math.round(v / 1e3) + 'k';
+const M = P.meta;
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+const narrow = () => window.innerWidth < 700;
 
+// Light and dark themes: same hues, stepped for each surface
+const THEMES = {
+  light: {bg: '#ffffff', ink: '#191919', ink2: '#55534f', grid: '#ececea', axis: '#c9c7c2', landAf: '#e3e1dc', landOther: '#f0efeb',
+          landLine: '#ffffff', accent: '#f47230', muted: '#bdbab4', other: '#257de0', aqua: '#00b894'},
+  dark:  {bg: '#161616', ink: '#efefef', ink2: '#b4b2ad', grid: '#2c2c2c', axis: '#4a4a4a', landAf: '#3a3936', landOther: '#2a2a28',
+          landLine: '#161616', accent: '#e76624', muted: '#6b6964', other: '#338ced', aqua: '#00a888'}
+};
+let T = mq.matches ? THEMES.dark : THEMES.light;
+// colours baked into the Python figures, swapped per theme
+const SWAP = () => ({'#f47230': T.accent, '#c4c4c4': T.muted, '#191919': T.ink, '#666666': T.other, '#257de0': T.other,
+                     '#e6e6e6': T.grid, 'white': T.bg, '#ffffff': T.bg, '#00b894': T.aqua});
+function recolour(obj) {
+  const sw = SWAP();
+  const walk = o => {
+    if (Array.isArray(o)) return o.map(walk);
+    if (o && typeof o === 'object') { const n = {}; for (const k in o) n[k] = walk(o[k]); return n; }
+    if (typeof o === 'string') {
+      if (sw[o]) return sw[o];
+      if (o.startsWith('rgba(244,114,48')) return o.replace('244,114,48', mq.matches ? '231,102,36' : '244,114,48');
+      if (o.startsWith('rgba(160,160,160')) return mq.matches ? 'rgba(120,118,114,0.45)' : o;
+    }
+    return o;
+  };
+  return walk(obj);
+}
+const CFG = {displaylogo: false, responsive: true, modeBarButtonsToRemove: ['lasso2d', 'select2d', 'autoScale2d'],
+             toImageButtonOptions: {format: 'png', scale: 2}};
+const fmtEur = v => v >= 1e6 ? '€' + (v / 1e6).toFixed(v >= 1e7 ? 0 : 1) + 'm' : '€' + Math.round(v / 1e3) + 'k';
+const baseLayout = () => ({paper_bgcolor: T.bg, plot_bgcolor: T.bg,
+  font: {family: 'Inter, "Segoe UI", Helvetica, Arial, sans-serif', size: 14, color: T.ink},
+  hoverlabel: {bgcolor: T.bg, bordercolor: T.axis, font: {color: T.ink, size: 14}}});
 document.getElementById('source').textContent = P.source;
 
 // ---------- filters ----------
@@ -305,7 +464,6 @@ function filtered() {
   return rows.filter(r => (!c || r.birth === c) && (!l || r.league === l) &&
     (a === null || (r.year && r.year >= a)) && (b === null || (r.year && r.year <= b)));
 }
-
 function tiles(sel) {
   const n = sel.length, nc = new Set(sel.map(r => r.birth)).size, nl = new Set(sel.map(r => r.league)).size;
   const b5 = n ? sel.filter(r => r.big5).length / n : 0;
@@ -317,15 +475,13 @@ function tiles(sel) {
     .map(([v, t]) => `<div class="tile"><b>${v}</b><span>${t}</span></div>`).join('');
 }
 
-// ---------- map ----------
-// Drawn on a plain x/y plot (longitude, latitude) with Natural Earth outlines, so it needs no map tiles.
+// ---------- map (plain x/y plot with Natural Earth outlines, so it needs no map tiles) ----------
 function landTrace(rings, color) {
   const x = [], y = [];
   rings.forEach(r => { r.forEach(p => { x.push(p[0]); y.push(p[1]); }); x.push(null); y.push(null); });
   return {type: 'scatter', mode: 'lines', x, y, fill: 'toself', fillcolor: color,
-          line: {color: '#ffffff', width: 0.6}, hoverinfo: 'skip', showlegend: false};
+          line: {color: T.landLine, width: 0.6}, hoverinfo: 'skip', showlegend: false};
 }
-const LAND = [landTrace(M.land.other, '#eeeeee'), landTrace(M.land.africa, '#e2e2e2')];
 function arcPts(o, d, k = 0.22, n = 24) {
   let cx = (o[0] + d[0]) / 2 - (d[1] - o[1]) * k, cy = (o[1] + d[1]) / 2 + (d[0] - o[0]) * k;
   if (d[1] - o[1] < 0) { cx = (o[0] + d[0]) / 2 + (d[1] - o[1]) * k; cy = (o[1] + d[1]) / 2 - (d[0] - o[0]) * k; }
@@ -343,45 +499,42 @@ function drawMap() {
   const entries = Object.entries(routes).sort((a, b) => a[1] - b[1]);
   const minN = (fC.value || fL.value) ? 1 : (narrowed ? 3 : 8);
   const shown = entries.filter(([, n]) => n >= minN);
-  const traces = LAND.slice();
+  const traces = [landTrace(M.land.other, T.landOther), landTrace(M.land.africa, T.landAf)];
   shown.forEach(([k, n]) => {
     const [c, l] = k.split('|'), [x, y] = arcPts(M.origin_xy[c], M.league_xy[l]);
-    const label = `${c} → ${M.league_name[l]}: ${n} player${n > 1 ? 's' : ''}`;
-    traces.push({type: 'scatter', mode: 'lines', x, y, line: {width: Math.min(0.6 + n / 6, 14), color: ACCENT},
-      opacity: 0.4, hoverinfo: 'text', text: Array(x.length).fill(label), showlegend: false});
+    const label = `<b>${c} → ${M.league_name[l]}</b><br>${n} player${n > 1 ? 's' : ''}`;
+    traces.push({type: 'scatter', mode: 'lines', x, y, line: {width: Math.min(0.8 + n / 6, 14), color: T.accent},
+      opacity: 0.45, hoverinfo: 'text', hoverlabel: {namelength: 0}, text: Array(x.length).fill(label), showlegend: false});
   });
   const byL = {}, byC = {};
   sel.forEach(r => { byL[r.league] = (byL[r.league] || 0) + 1; byC[r.birth] = (byC[r.birth] || 0) + 1; });
   const L = Object.keys(byL), C = Object.keys(byC);
   traces.push({type: 'scatter', mode: 'markers', x: C.map(c => M.origin_xy[c][0]), y: C.map(c => M.origin_xy[c][1]),
-    marker: {size: C.map(c => 5 + Math.sqrt(byC[c]) * 1.1), color: ACCENT, line: {color: 'white', width: 1}},
+    marker: {size: C.map(c => 8 + Math.sqrt(byC[c]) * 1.1), color: T.accent, line: {color: T.bg, width: 1.5}},
     hoverinfo: 'text', text: C.map(c => `<b>${c}</b><br>${byC[c]} players in Europe`), showlegend: false});
   traces.push({type: 'scatter', mode: 'markers', x: L.map(l => M.league_xy[l][0]), y: L.map(l => M.league_xy[l][1]),
-    marker: {size: L.map(l => 6 + Math.sqrt(byL[l]) * 1.4), color: INK, line: {color: 'white', width: 1.5}},
+    marker: {size: L.map(l => 8 + Math.sqrt(byL[l]) * 1.4), color: T.ink, line: {color: T.bg, width: 2}},
     hoverinfo: 'text', text: L.map(l => `<b>${M.league_name[l]}</b><br>${byL[l]} first arrivals`), showlegend: false});
-  const ax = {visible: false, showgrid: false, zeroline: false, fixedrange: false};
-  const layout = {height: 680, margin: {l: 0, r: 0, t: 0, b: 0}, paper_bgcolor: 'white', plot_bgcolor: 'white',
+  const ax = {visible: false, showgrid: false, zeroline: false};
+  const layout = Object.assign(baseLayout(), {height: narrow() ? 520 : 680, margin: {l: 0, r: 0, t: 0, b: 0},
     showlegend: false, hovermode: 'closest', dragmode: 'pan',
-    font: {family: 'Inter, Helvetica, Arial, sans-serif', size: 13, color: INK}, hoverlabel: {bgcolor: 'white'},
-    xaxis: Object.assign({range: [-26, 50]}, ax),
-    yaxis: Object.assign({range: [-36, 66], scaleanchor: 'x', scaleratio: 1.15}, ax)};
-  Plotly.react('map', traces, layout, Object.assign({scrollZoom: true}, CFG));
+    xaxis: Object.assign({range: narrow() ? [-20, 42] : [-26, 50]}, ax),
+    yaxis: Object.assign({range: [-36, 66], scaleanchor: 'x', scaleratio: 1.15}, ax)});
+  Plotly.react('map', traces, layout, Object.assign({scrollZoom: false}, CFG));
   const hidden = entries.length - shown.length;
-  let note = `${sel.length.toLocaleString()} players shown · drag to pan, scroll to zoom, double-click to reset`;
-  if (hidden > 0) note += ` · ${hidden} smaller routes (under ${minN} players) not drawn; pick a country or league to see them all`;
+  let note = `${sel.length.toLocaleString()} players shown · drag to move, use + and − in the corner to zoom, double-click to reset`;
+  if (hidden > 0) note += ` · ${hidden} smaller routes (under ${minN} players) hidden; pick a country or league to see them all`;
   if (narrowed) note += ' · year filters include only players whose first European move is on record';
   document.getElementById('map-note').textContent = note;
 }
 [fC, fL, fF, fT].forEach(el => el.addEventListener('change', drawMap));
 document.getElementById('f-reset').addEventListener('click', () => { [fC, fL, fF, fT].forEach(e => e.value = ''); drawMap(); });
-drawMap();
 
 // ---------- player search ----------
 document.getElementById('names').innerHTML = rows.map(r => `<option value="${r.name.replace(/"/g, '&quot;')}">`).join('');
-const card = document.getElementById('card');
-document.getElementById('search').addEventListener('input', e => {
-  const q = e.target.value.trim().toLowerCase();
-  const hits = rows.filter(r => r.name.toLowerCase() === q);
+const card = document.getElementById('card'), search = document.getElementById('search');
+function showPlayer(q) {
+  const hits = rows.filter(r => r.name.toLowerCase() === q.trim().toLowerCase());
   if (!hits.length) { card.style.display = 'none'; return; }
   card.style.display = 'block';
   card.innerHTML = hits.map(r => `<h3>${r.name}</h3><dl>
@@ -391,20 +544,56 @@ document.getElementById('search').addEventListener('input', e => {
     <dt>Age at first move</dt><dd>${r.age !== null ? r.age.toFixed(1) : 'not on record'}</dd>
     <dt>Reached the Big 5</dt><dd>${r.big5 ? 'Yes' : 'No'}</dd>
     <dt>Peak market value</dt><dd>${r.peak ? fmtEur(r.peak) : '–'}</dd>
-    <dt>Career type</dt><dd>${r.archetype || 'not clustered (fewer than 3 moves on record)'}</dd></dl>`).join('<hr>');
-  const r = hits[0];
-  fC.value = r.birth; fL.value = ''; fF.value = ''; fT.value = ''; drawMap();
+    <dt>Career type</dt><dd>${r.archetype || 'not grouped (fewer than 3 moves on record)'}</dd></dl>`).join('<hr>');
+  fC.value = hits[0].birth; fL.value = ''; fF.value = ''; fT.value = ''; drawMap();
+}
+search.addEventListener('input', e => showPlayer(e.target.value));
+const SUGGEST = rows.slice().sort((a, b) => (b.peak || 0) - (a.peak || 0)).slice(0, 6).map(r => r.name);
+document.getElementById('chips').innerHTML = SUGGEST.map(n => `<button type="button" data-name="${n.replace(/"/g, '&quot;')}">${n}</button>`).join('');
+document.getElementById('chips').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; search.value = b.dataset.name; showPlayer(b.dataset.name);
 });
 
 // ---------- static-data charts ----------
-for (const id of ['sankey', 'share', 'gate', 'value', 'academies', 'diaspora', 'archetypes']) {
-  const f = P.figs[id];
-  Plotly.newPlot(id, f.data, f.layout, CFG);
+const CHARTS = {sankey: 'sankey', share: 'share', gate: 'gate', value: 'value-chart', academies: 'academies-chart',
+                diaspora: 'diaspora-chart', archetypes: 'archetypes'};
+function drawCharts() {
+  for (const [key, id] of Object.entries(CHARTS)) {
+    const f = recolour(P.figs[key]);
+    const layout = Object.assign({}, f.layout, baseLayout());
+    for (const k in layout) if (/^[xy]axis/.test(k)) layout[k] = Object.assign({}, layout[k],
+      {gridcolor: T.grid, linecolor: T.axis, tickfont: {color: T.ink2}, title: layout[k].title ? Object.assign({}, layout[k].title, {font: {color: T.ink2}}) : undefined});
+    if (layout.annotations) layout.annotations = layout.annotations.map(a => Object.assign({}, a, {font: {size: 14, color: T.ink}}));
+    if (layout.legend) layout.legend = Object.assign({}, layout.legend, {font: {color: T.ink}});
+    if (key === 'sankey') layout.font = Object.assign({}, layout.font, {size: narrow() ? 11 : 13});
+    Plotly.react(id, f.data, layout, CFG);
+  }
 }
-document.getElementById('arch-cards').innerHTML = P.archetypes.map(a => `<div class="acard" style="border-top-color:${a.color}">
+const ACOLOUR = c => (recolour({c}).c);
+document.getElementById('arch-cards').innerHTML = P.archetypes.map(a => `<div class="acard" style="border-top-color:${ACOLOUR(a.color)}">
   <h4>${a.name}</h4><p>${a.players} players · first move at ${a.age}</p>
   <p>${a.leagues} leagues · ${a.years} years in Europe</p><p>Typical peak €${a.peak}m · ${Math.round(a.big5 * 100)}% of moves to the Big 5</p>
   <p>e.g. ${a.examples}</p></div>`).join('');
+
+function drawAll() { T = mq.matches ? THEMES.dark : THEMES.light; drawMap(); drawCharts(); }
+drawAll();
+(mq.addEventListener ? mq.addEventListener('change', drawAll) : mq.addListener(drawAll));
+let lastNarrow = narrow();
+window.addEventListener('resize', () => { if (narrow() !== lastNarrow) { lastNarrow = narrow(); drawAll(); } });
+
+// ---------- navigation: highlight the section on screen, back-to-top button ----------
+const links = [...document.querySelectorAll('nav.top a.link')];
+const byId = Object.fromEntries(links.map(a => [a.getAttribute('href').slice(1), a]));
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) {
+    links.forEach(a => a.classList.remove('active'));
+    const a = byId[e.target.id]; if (a) { a.classList.add('active'); a.scrollIntoView({block: 'nearest', inline: 'nearest'}); }
+  }});
+}, {rootMargin: '-45% 0px -50% 0px'});
+Object.keys(byId).forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
+const totop = document.getElementById('totop');
+window.addEventListener('scroll', () => totop.classList.toggle('show', window.scrollY > 900), {passive: true});
+totop.addEventListener('click', () => window.scrollTo({top: 0, behavior: 'smooth'}));
 </script>
 </body>
 </html>
