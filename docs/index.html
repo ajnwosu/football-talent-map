@@ -357,12 +357,13 @@ function drawMap() {
     hoverinfo: 'text', text: L.map(l => `<b>${M.league_name[l]}</b><br>${byL[l]} first arrivals`), showlegend: false});
   const ax = {visible: false, showgrid: false, zeroline: false};
   const layout = Object.assign(baseLayout(), {height: narrow() ? 520 : 680, margin: {l: 0, r: 0, t: 0, b: 0},
-    showlegend: false, hovermode: 'closest', dragmode: 'pan',
+    showlegend: false, hovermode: 'closest', dragmode: false,
     xaxis: Object.assign({range: narrow() ? [-20, 42] : [-26, 50]}, ax),
     yaxis: Object.assign({range: [-36, 66], scaleanchor: 'x', scaleratio: 1.15}, ax)});
-  Plotly.react('map', traces, layout, Object.assign({scrollZoom: false}, CFG));
+  Plotly.react('map', traces, layout, Object.assign({}, CFG, {scrollZoom: false, displayModeBar: true,
+    modeBarButtonsToRemove: ['lasso2d', 'select2d', 'autoScale2d', 'zoom2d']}));
   const hidden = entries.length - shown.length;
-  let note = `${sel.length.toLocaleString()} players shown · drag to move, use + and − in the corner to zoom, double-click to reset`;
+  let note = `${sel.length.toLocaleString()} players shown · hover a line or dot for counts · use + and − in the chart's corner to zoom, or the arrows icon to drag the map`;
   if (hidden > 0) note += ` · ${hidden} smaller routes (under ${minN} players) hidden; pick a country or league to see them all`;
   if (narrowed) note += ' · year filters include only players whose first European move is on record';
   document.getElementById('map-note').textContent = note;
@@ -406,7 +407,9 @@ function drawCharts() {
     if (layout.annotations) layout.annotations = layout.annotations.map(a => Object.assign({}, a, {font: {size: 14, color: T.ink}}));
     if (layout.legend) layout.legend = Object.assign({}, layout.legend, {font: {color: T.ink}});
     if (key === 'sankey') layout.font = Object.assign({}, layout.font, {size: narrow() ? 11 : 13});
-    Plotly.react(id, f.data, layout, CFG);
+    layout.dragmode = false;
+    for (const k in layout) if (/^[xy]axis/.test(k)) layout[k].fixedrange = true;
+    Plotly.react(id, f.data, layout, Object.assign({}, CFG, {displayModeBar: false, scrollZoom: false}));
   }
 }
 const ACOLOUR = c => (recolour({c}).c);
@@ -423,11 +426,12 @@ window.addEventListener('resize', () => { if (narrow() !== lastNarrow) { lastNar
 
 // ---------- navigation: highlight the section on screen, back-to-top button ----------
 const links = [...document.querySelectorAll('nav.top a.link')];
+const navList = document.querySelector('nav.top ul');
 const byId = Object.fromEntries(links.map(a => [a.getAttribute('href').slice(1), a]));
 const obs = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) {
     links.forEach(a => a.classList.remove('active'));
-    const a = byId[e.target.id]; if (a) { a.classList.add('active'); a.scrollIntoView({block: 'nearest', inline: 'nearest'}); }
+    const a = byId[e.target.id]; if (a) { a.classList.add('active'); navList.scrollTo({left: Math.max(0, a.offsetLeft - 24), behavior: 'auto'}); }
   }});
 }, {rootMargin: '-45% 0px -50% 0px'});
 Object.keys(byId).forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
