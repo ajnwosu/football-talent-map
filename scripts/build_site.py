@@ -117,21 +117,28 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
     f.update_xaxes(tickformat=".0%", range=[0, 1.08])
     figs["diaspora"] = _fig_json(f)
 
-    # Archetypes: one dot per player (age at first move vs peak value), coloured by archetype
+    # Archetypes: one small panel per career type, same axes, one dot per player
+    from plotly.subplots import make_subplots
     arche_order = list(prof.index)
     arche_colors = dict(zip(arche_order, [ACCENT, BLUE, "#00b894", INK2]))
-    f = go.Figure()
     pa = players.dropna(subset=["archetype", "age"])
-    for arch in arche_order:
+    f = make_subplots(rows=1, cols=len(arche_order), shared_xaxes=True, shared_yaxes=True,
+                      subplot_titles=[f"{a} ({int((pa.archetype == a).sum())})" for a in arche_order],
+                      horizontal_spacing=0.025)
+    for i, arch in enumerate(arche_order, start=1):
         d = pa[pa.archetype == arch]
         f.add_trace(go.Scatter(x=d.age.round(1).tolist(), y=(d.peak / 1e6).round(2).tolist(), mode="markers", name=arch,
-                               marker=dict(size=8, color=arche_colors[arch], opacity=0.7, line=dict(color="white", width=1)),
+                               marker=dict(size=7, color=arche_colors[arch], opacity=0.75, line=dict(color="white", width=1)),
                                customdata=np.c_[d.name, d.birth, d.league].tolist(),
                                hovertemplate="<b>%{customdata[0]}</b> (" + arch + ")<br>Born in %{customdata[1]}<br>"
-                                             "First league: %{customdata[2]} at %{x}<br>Peak value €%{y}m<extra></extra>"))
-    _layout(f, height=480, showlegend=True, legend=dict(orientation="h", y=1.1, x=0, itemclick="toggle"))
-    f.update_xaxes(title="Age at first European move")
-    f.update_yaxes(title="Peak market value (€m, log scale)", type="log")
+                                             "First league: %{customdata[2]} at %{x}<br>Peak value €%{y}m<extra></extra>"),
+                    row=1, col=i)
+    _layout(f, height=430, margin=dict(l=10, r=10, t=40, b=50))
+    f.update_annotations(font=dict(size=14, color=INK))
+    f.update_xaxes(range=[15.3, 30.5], dtick=4)
+    f.update_xaxes(title="Age at first European move", row=1, col=2)
+    f.update_yaxes(type="log", tickvals=[0.1, 1, 10, 100], ticktext=["€0.1m", "€1m", "€10m", "€100m"], range=[-1.7, 2.3])
+    f.update_yaxes(title="Peak market value", row=1, col=1)
     figs["archetypes"] = _fig_json(f)
 
     arche_cards = [dict(name=a, players=int(prof.loc[a, "players"]), age=round(float(prof.loc[a, "age_first_eu"]), 1),
@@ -258,7 +265,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   </div>
 
   <h2>Four career types (machine learning)</h2>
-  <p class="sub">KMeans clustering on six career features finds four common paths. Each dot is a player: hover for the name, click a type in the legend to show only that group.</p>
+  <p class="sub">KMeans clustering on six career features finds four common paths. Each panel is one career type and each dot is a player (hover for the name). Players who first moved by about 21 can end up on any path; most who moved after 22 are late arrivals with short, lower-value careers.</p>
   <div class="cards" id="arch-cards"></div>
   <div id="archetypes" class="chart"></div>
 
