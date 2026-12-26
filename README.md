@@ -8,6 +8,8 @@
 
 Every season, hundreds of players born in Africa sign for European clubs. Behind each move is a story: an academy in Dakar or Accra, a first contract in Belgium or Portugal, a family watching from home. This project uses open Transfermarkt data on **50,149 players** and **175,165 transfers** to map those journeys: **2,667 African-born players** from **49 countries** across **23 European leagues**.
 
+**Years covered:** transfers up to **July 2026**. A few go back to 1993, but 93% are from **2012 onward**, so the findings mainly describe 2012 to 2026.
+
 ## Why it matters
 
 Football is one of Africa's biggest talent exports, and most of the value it creates is booked in Europe. Knowing which routes work, which academies open doors and when players peak helps players, families, academies and federations make better decisions, and it puts real numbers behind stories that are usually told as anecdotes.
@@ -84,7 +86,7 @@ All numbers are in [`outputs/metrics.json`](outputs/metrics.json).
 | File | Rows | Source | Licence |
 |---|---|---|---|
 | `data/raw/players.csv` | 50,149 players | [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) via [Kaggle](https://www.kaggle.com/datasets/davidcariboo/player-scores) | CC0 1.0 |
-| `data/raw/transfers.csv` | 175,165 moves | same | CC0 1.0 |
+| `data/raw/transfers.csv` | 175,165 moves (1993 to July 2026, 93% from 2012 on) | same | CC0 1.0 |
 | `data/raw/clubs.csv`, `competitions.csv` | 796 clubs, 65 competitions | same | CC0 1.0 |
 | `data/naturalearth_lowres_africa_europe_asia.geojson` | country outlines | [Natural Earth](https://www.naturalearthdata.com/) | public domain |
 

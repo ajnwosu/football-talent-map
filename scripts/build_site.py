@@ -202,6 +202,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   <h1>African Football Talent Map</h1>
   <p class="lede">Every season, hundreds of players born in Africa sign for European clubs. Behind each move is a story: an academy in Dakar or Accra, a first contract in Belgium or Portugal, a family watching from home. Explore where they go, how they get there, and how their value grows.</p>
 
+  <p class="sub"><b>Years covered:</b> transfers up to July 2026. A few go back to 1993, but 93% are from 2012 onward.</p>
   <div class="tiles" id="tiles"></div>
 
   <h2>Routes from Africa to Europe</h2>
