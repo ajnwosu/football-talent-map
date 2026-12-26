@@ -129,7 +129,7 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
                            hovertemplate="%{y}: %{x:.0%} born in the country<br>(of %{customdata} capped players)<extra></extra>"))
         f.add_trace(go.Bar(x=nat.born_elsewhere.tolist(), y=nat.index.tolist(), orientation="h", name="Born elsewhere",
                            marker=dict(color=ACCENT, line=dict(color="white", width=2)),
-                           text=[f"{v:.0%}" for v in nat.born_elsewhere], textposition="inside", insidetextanchor="end",
+                           text=[f"{v:.0%}" if v >= 0.05 else "" for v in nat.born_elsewhere], textposition="inside", textangle=0, insidetextanchor="end",
                            textfont=dict(color="white", size=12),
                            customdata=np.c_[nat.players, nat.top_birthplaces.replace("", "elsewhere in Africa")].tolist(),
                            hovertemplate="%{y}: %{x:.0%} born elsewhere<br>Mostly %{customdata[1]}<br>(of %{customdata[0]} capped players)<extra></extra>"))
