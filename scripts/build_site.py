@@ -133,9 +133,9 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
                            textfont=dict(color="white", size=12),
                            customdata=np.c_[nat.players, nat.top_birthplaces.replace("", "elsewhere in Africa")].tolist(),
                            hovertemplate="%{y}: %{x:.0%} born elsewhere<br>Mostly %{customdata[1]}<br>(of %{customdata[0]} capped players)<extra></extra>"))
-        _layout(f, height=560, barmode="stack", showlegend=True, legend=dict(orientation="h", y=1.06, x=0, traceorder="normal"),
+        _layout(f, height=560, barmode="stack", showlegend=True, legend=dict(orientation="h", y=1.0, yanchor="bottom", x=0, traceorder="normal"),
                 uniformtext=dict(minsize=11, mode="show"),
-                margin=dict(l=10, r=20, t=30, b=40))
+                margin=dict(l=10, r=20, t=60, b=40))
         f.update_xaxes(tickformat=".0%", range=[0, 1])
         figs["nations"] = _fig_json(f)
         r = route_cmp
