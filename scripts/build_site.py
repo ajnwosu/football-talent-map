@@ -583,8 +583,12 @@ function drawAll() { T = mq.matches ? THEMES.dark : THEMES.light; drawMap(); dra
 drawAll();
 (mq.addEventListener ? mq.addEventListener('change', drawAll) : mq.addListener(drawAll));
 let lastNarrow = narrow();
-window.addEventListener('resize', () => { if (narrow() !== lastNarrow) { lastNarrow = narrow(); drawAll(); }
-  ['map'].concat(Object.values(CHARTS)).forEach(id => { const el = document.getElementById(id); if (el && el.data) Plotly.Plots.resize(el); }); });
+let resizeTimer;
+window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => {
+  if (narrow() === lastNarrow) return;
+  lastNarrow = narrow();
+  ['map'].concat(Object.values(CHARTS)).forEach(id => Plotly.purge(id));
+  drawAll(); }, 250); });
 
 // ---------- navigation: highlight the section on screen, back-to-top button ----------
 const links = [...document.querySelectorAll('nav.top a.link')];
