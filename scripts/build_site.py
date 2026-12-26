@@ -46,7 +46,8 @@ def land_rings(geojson_path, bbox=(-30, -40, 55, 72)):
 
 
 def build_site(out_path, players, routes_meta, share, gate, med, counts, academies, academy_country,
-               dia, prof, examples, flows, left, right, big5_names, metrics, source, geojson_path):
+               dia, prof, examples, flows, left, right, big5_names, metrics, source, geojson_path,
+               nat=None, route_cmp=None, stars_born_elsewhere=None):
     """players: one row per African-born player in Europe with columns
     name, birth, cit, pos, league, year, age, big5, peak, archetype."""
     figs = {}
@@ -117,6 +118,37 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
     f.update_xaxes(tickformat=".0%", range=[0, 1.08])
     figs["diaspora"] = _fig_json(f)
 
+    # National teams: born in the country vs born elsewhere, stacked to 100%
+    nat_html = ""
+    if nat is not None:
+        f = go.Figure()
+        home = (1 - nat.born_elsewhere)
+        f.add_trace(go.Bar(x=home.tolist(), y=nat.index.tolist(), orientation="h", name="Born in the country",
+                           marker=dict(color=BLUE, line=dict(color="white", width=2)),
+                           customdata=nat.players.tolist(),
+                           hovertemplate="%{y}: %{x:.0%} born in the country<br>(of %{customdata} capped players)<extra></extra>"))
+        f.add_trace(go.Bar(x=nat.born_elsewhere.tolist(), y=nat.index.tolist(), orientation="h", name="Born elsewhere",
+                           marker=dict(color=ACCENT, line=dict(color="white", width=2)),
+                           text=[f"{v:.0%}" for v in nat.born_elsewhere], textposition="inside", insidetextanchor="end",
+                           textfont=dict(color="white"),
+                           customdata=np.c_[nat.players, nat.top_birthplaces.replace("", "elsewhere in Africa")].tolist(),
+                           hovertemplate="%{y}: %{x:.0%} born elsewhere<br>Mostly %{customdata[1]}<br>(of %{customdata[0]} capped players)<extra></extra>"))
+        _layout(f, height=560, barmode="stack", showlegend=True, legend=dict(orientation="h", y=1.06, x=0),
+                margin=dict(l=10, r=20, t=30, b=40))
+        f.update_xaxes(tickformat=".0%", range=[0, 1])
+        figs["nations"] = _fig_json(f)
+        r = route_cmp
+        def row(label, fmt, key):
+            return (f"<tr><th scope='row'>{label}</th><td>{fmt(r.loc['Born in the country', key])}</td>"
+                    f"<td>{fmt(r.loc['Born elsewhere', key])}</td></tr>")
+        nat_html = ("<table class='cmp'><thead><tr><th scope='col'></th><th scope='col'><i style='background:var(--blue)'></i>Born in the country</th>"
+                    "<th scope='col'><i style='background:var(--accent)'></i>Born elsewhere</th></tr></thead><tbody>"
+                    + row("Players at clubs in the data", lambda v: f"{int(v):,}", "players")
+                    + row("Typical peak value", lambda v: f"€{v:.1f}m", "median_peak_eur_m")
+                    + row("At a Big 5 club now", lambda v: f"{v:.0%}", "at_big5_club")
+                    + row("Typical caps", lambda v: f"{v:g}", "median_caps")
+                    + "</tbody></table>")
+
     # Archetypes: one small panel per career type, same axes, one dot per player
     from plotly.subplots import make_subplots
     arche_order = list(prof.index)
@@ -147,7 +179,7 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
                         examples=examples.get(a, ""), color=arche_colors[a]) for a in arche_order]
 
     from plotly.offline import get_plotlyjs_version
-    page = TEMPLATE.replace("__PLOTLYJS__", get_plotlyjs_version())
+    page = TEMPLATE.replace("__PLOTLYJS__", get_plotlyjs_version()).replace("__NATCMP__", nat_html)
     routes_meta = dict(routes_meta, land=land_rings(geojson_path))
     payload = dict(players=json.loads(players.to_json(orient="values")), columns=list(players.columns),
                    meta=routes_meta, figs=figs, archetypes=arche_cards, metrics=metrics, source=source)
@@ -262,6 +294,13 @@ TEMPLATE = r"""<!DOCTYPE html>
   .acard h4 { margin:0 0 6px; font-size:1.05rem; }
   .acard p { margin:3px 0; font-size:.92rem; color:var(--ink2); }
 
+  table.cmp { width:100%; border-collapse:collapse; margin: 0 0 16px; font-size:.97rem; background:var(--surface); border-radius:14px; overflow:hidden; }
+  table.cmp th, table.cmp td { padding:10px 14px; text-align:left; border-bottom:1px solid var(--border); }
+  table.cmp tbody tr:last-child th, table.cmp tbody tr:last-child td { border-bottom:0; }
+  table.cmp thead th { font-weight:600; font-size:.9rem; }
+  table.cmp tbody th { font-weight:400; color:var(--ink2); }
+  table.cmp td { font-weight:600; font-variant-numeric: tabular-nums; }
+  table.cmp i { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; }
   .totop { position: fixed; right: 18px; bottom: 18px; z-index: 9; border-radius: 999px; padding: 10px 16px;
            box-shadow: 0 4px 14px rgba(0,0,0,.12); opacity: 0; pointer-events: none; transition: opacity .2s; }
   .totop.show { opacity: 1; pointer-events: auto; }
@@ -290,6 +329,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <li><a class="link" href="#value">Value</a></li>
       <li><a class="link" href="#academies">Academies</a></li>
       <li><a class="link" href="#diaspora">Diaspora</a></li>
+      <li><a class="link" href="#nations">National teams</a></li>
       <li><a class="link" href="#careers">Career types</a></li>
     </ul>
   </div>
@@ -389,8 +429,18 @@ TEMPLATE = r"""<!DOCTYPE html>
     </section>
   </div>
 
+  <section class="block" id="nations" aria-labelledby="h-nations">
+    <div class="step">9 · National teams</div>
+    <h2 id="h-nations">Two routes to one shirt</h2>
+    <p class="sub">Players with senior caps for an African country: born there, or born elsewhere (mostly in Europe). Teams with 25 or more capped players in the data.</p>
+    <div class="look"><b>Look for</b><p>North Africa and DR Congo draw most of their players from the diaspora; Nigeria, Senegal and Ghana mostly from home. Among players at clubs in the leagues the data follows, those born elsewhere are more often at Big 5 clubs, but once picked, both groups play about as often.</p></div>
+    __NATCMP__
+    <div class="chart-wrap"><div id="nations-chart" class="chart"></div></div>
+    <p class="note">Born elsewhere has held at about 40% for players born from 1986 to after 1999, so this is not a new trend. Players at African clubs appear only when the data picked them up from international matches, so home-based players are undercounted.</p>
+  </section>
+
   <section class="block" id="careers" aria-labelledby="h-careers">
-    <div class="step">9 · Machine learning</div>
+    <div class="step">10 · Machine learning</div>
     <h2 id="h-careers">Four career types</h2>
     <p class="sub">KMeans clustering on six career features finds four common paths. Each panel is one type and each dot is a player (hover for the name).</p>
     <div class="look"><b>Look for</b><p>Players who first moved by about 21 end up on every path. Most who moved after 22 are late arrivals with short, lower-value careers.</p></div>
@@ -558,7 +608,7 @@ document.getElementById('chips').addEventListener('click', e => {
 
 // ---------- static-data charts ----------
 const CHARTS = {sankey: 'sankey', share: 'share', gate: 'gate', value: 'value-chart', academies: 'academies-chart',
-                diaspora: 'diaspora-chart', archetypes: 'archetypes'};
+                diaspora: 'diaspora-chart', nations: 'nations-chart', archetypes: 'archetypes'};
 function drawCharts() {
   for (const [key, id] of Object.entries(CHARTS)) {
     const f = recolour(P.figs[key]);

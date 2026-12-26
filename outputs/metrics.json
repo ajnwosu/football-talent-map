@@ -40,6 +40,23 @@
     "others": 1.25
   },
   "diaspora_share_of_african_citizens": 0.405,
+  "national_teams": {
+    "capped_players": 1589,
+    "born_elsewhere_share": 0.388,
+    "median_peak_eur_m": {
+      "Born elsewhere": 4.0,
+      "Born in the country": 3.25
+    },
+    "at_big5_club": {
+      "Born elsewhere": 0.424,
+      "Born in the country": 0.292
+    },
+    "born_elsewhere_by_birth_year": {
+      "1986-92": 0.449,
+      "1993-98": 0.389,
+      "1999+": 0.378
+    }
+  },
   "kmeans": {
     "k": 4,
     "silhouette": 0.206,
