@@ -10,7 +10,7 @@ import numpy as np
 import plotly.graph_objects as go
 
 INK, INK2, GRID, GREY = "#191919", "#666666", "#e6e6e6", "#c4c4c4"
-ACCENT, BLUE = "#f47230", "#257de0"
+ACCENT, BLUE = "#0f766e", "#8a8781"
 FONT = dict(family="Inter, Helvetica, Arial, sans-serif", size=13, color=INK)
 
 
@@ -62,7 +62,7 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
                   color=[INK] * len(left) + [ACCENT if n in big5_names else INK for n in right],
                   hovertemplate="%{label}: %{value} players<extra></extra>"),
         link=dict(source=flows.src.map(idx).tolist(), target=flows.dst.map(idx).tolist(), value=flows.n.tolist(),
-                  color=["rgba(244,114,48,0.45)" if d in big5_names else "rgba(160,160,160,0.35)" for d in flows.dst],
+                  color=["rgba(15,118,110,0.45)" if d in big5_names else "rgba(160,160,160,0.35)" for d in flows.dst],
                   hovertemplate="%{source.label} → %{target.label}: %{value} players<extra></extra>")))
     figs["sankey"] = _fig_json(_layout(sk, height=620, margin=dict(l=10, r=10, t=10, b=10)))
 
@@ -124,7 +124,7 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
         f = go.Figure()
         home = (1 - nat.born_elsewhere)
         f.add_trace(go.Bar(x=home.tolist(), y=nat.index.tolist(), orientation="h", name="Born in the country",
-                           marker=dict(color=BLUE, line=dict(color="white", width=2)),
+                           marker=dict(color=GREY, line=dict(color="white", width=2)),
                            customdata=nat.players.tolist(),
                            hovertemplate="%{y}: %{x:.0%} born in the country<br>(of %{customdata} capped players)<extra></extra>"))
         f.add_trace(go.Bar(x=nat.born_elsewhere.tolist(), y=nat.index.tolist(), orientation="h", name="Born elsewhere",
@@ -142,7 +142,7 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
         def row(label, fmt, key):
             return (f"<tr><th scope='row'>{label}</th><td>{fmt(r.loc['Born in the country', key])}</td>"
                     f"<td>{fmt(r.loc['Born elsewhere', key])}</td></tr>")
-        nat_html = ("<table class='cmp'><thead><tr><th scope='col'></th><th scope='col'><i style='background:var(--blue)'></i>Born in the country</th>"
+        nat_html = ("<table class='cmp'><thead><tr><th scope='col'></th><th scope='col'><i style='background:var(--muted)'></i>Born in the country</th>"
                     "<th scope='col'><i style='background:var(--accent)'></i>Born elsewhere</th></tr></thead><tbody>"
                     + row("Players at clubs in the data", lambda v: f"{int(v):,}", "players")
                     + row("Typical peak value", lambda v: f"€{v:.1f}m", "median_peak_eur_m")
@@ -153,7 +153,7 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
     # Archetypes: one small panel per career type, same axes, one dot per player
     from plotly.subplots import make_subplots
     arche_order = list(prof.index)
-    arche_colors = dict(zip(arche_order, [ACCENT, BLUE, "#00b894", "#8a8a8a"]))
+    arche_colors = dict(zip(arche_order, [ACCENT] * 4))  # panels are titled, so one accent is enough
     pa = players.dropna(subset=["archetype", "age"])
     f = make_subplots(rows=2, cols=2, shared_xaxes=True, shared_yaxes=True,
                       subplot_titles=[f"{a} ({int((pa.archetype == a).sum())} players)" for a in arche_order],
@@ -207,7 +207,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     color-scheme: light;
     --bg:#ffffff; --surface:#f5f5f4; --surface-2:#ececea; --border:#e2e2e0;
     --ink:#191919; --ink2:#55534f; --ink3:#6b6863;
-    --accent:#f47230; --accent-text:#b8501a; --blue:#257de0; --focus:#257de0;
+    --accent:#0f766e; --accent-text:#0f766e; --blue:#0f766e; --focus:#0f766e; --muted:#bdbab4;
     --nav-bg:rgba(255,255,255,0.92);
   }
   @media (prefers-color-scheme: dark) {
@@ -215,7 +215,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       color-scheme: dark;
       --bg:#161616; --surface:#202020; --surface-2:#2a2a2a; --border:#333333;
       --ink:#efefef; --ink2:#b4b2ad; --ink3:#9a9892;
-      --accent:#e76624; --accent-text:#ff9a5c; --blue:#338ced; --focus:#6aabf1;
+      --accent:#1aa596; --accent-text:#4fd1c1; --blue:#1aa596; --focus:#4fd1c1; --muted:#6b6964;
       --nav-bg:rgba(22,22,22,0.92);
     }
   }
@@ -384,7 +384,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     <div class="step">3 · First stops</div>
     <h2 id="h-start">Where careers start</h2>
     <p class="sub">Top 10 birth countries (left) and the first European league (right).</p>
-    <div class="look"><b>Look for</b><p>Orange bands lead straight into the Big 5 (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1). Most players start somewhere else first.</p></div>
+    <div class="look"><b>Look for</b><p>Teal bands lead straight into the Big 5 (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1). Most players start somewhere else first.</p></div>
     <div class="chart-wrap"><div id="sankey" class="chart"></div></div>
   </section>
 
@@ -409,7 +409,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     <div class="step">6 · Value</div>
     <h2 id="h-value">How value grows over a career</h2>
     <p class="sub">Median Transfermarkt value at the time of each move into a European club, by age.</p>
-    <div class="look"><b>Look for</b><p>The orange line sits above the blue at every age. That most likely reflects the higher bar African-born players clear to get a European move, not a premium they are paid.</p></div>
+    <div class="look"><b>Look for</b><p>The teal line sits above the grey at every age. That most likely reflects the higher bar African-born players clear to get a European move, not a premium they are paid.</p></div>
     <div class="chart-wrap"><div id="value-chart" class="chart"></div></div>
   </section>
 
@@ -467,13 +467,13 @@ const narrow = () => window.innerWidth < 700;
 // Light and dark themes: same hues, stepped for each surface
 const THEMES = {
   light: {bg: '#ffffff', ink: '#191919', ink2: '#55534f', grid: '#ececea', axis: '#c9c7c2', landAf: '#e3e1dc', landOther: '#f0efeb',
-          landLine: '#ffffff', accent: '#f47230', muted: '#bdbab4', other: '#257de0', aqua: '#00b894'},
+          landLine: '#ffffff', accent: '#0f766e', muted: '#bdbab4', other: '#8a8781', aqua: '#0f766e'},
   dark:  {bg: '#161616', ink: '#efefef', ink2: '#b4b2ad', grid: '#2c2c2c', axis: '#4a4a4a', landAf: '#3a3936', landOther: '#2a2a28',
-          landLine: '#161616', accent: '#e76624', muted: '#6b6964', other: '#338ced', aqua: '#00a888'}
+          landLine: '#161616', accent: '#1aa596', muted: '#6b6964', other: '#9a9892', aqua: '#1aa596'}
 };
 let T = mq.matches ? THEMES.dark : THEMES.light;
 // colours baked into the Python figures, swapped per theme
-const SWAP = () => ({'#f47230': T.accent, '#c4c4c4': T.muted, '#191919': T.ink, '#666666': T.other, '#257de0': T.other,
+const SWAP = () => ({'#0f766e': T.accent, '#8a8781': T.other, '#c4c4c4': T.muted, '#191919': T.ink, '#666666': T.other, '#257de0': T.other,
                      '#e6e6e6': T.grid, 'white': T.bg, '#ffffff': T.bg, '#00b894': T.aqua});
 function recolour(obj) {
   const sw = SWAP();
@@ -482,7 +482,7 @@ function recolour(obj) {
     if (o && typeof o === 'object') { const n = {}; for (const k in o) n[k] = walk(o[k]); return n; }
     if (typeof o === 'string') {
       if (sw[o]) return sw[o];
-      if (o.startsWith('rgba(244,114,48')) return o.replace('244,114,48', mq.matches ? '231,102,36' : '244,114,48');
+      if (o.startsWith('rgba(15,118,110')) return o.replace('15,118,110', mq.matches ? '26,165,150' : '15,118,110');
       if (o.startsWith('rgba(160,160,160')) return mq.matches ? 'rgba(120,118,114,0.45)' : o;
     }
     return o;
