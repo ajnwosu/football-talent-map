@@ -25,6 +25,7 @@ Football is one of Africa's biggest talent exports, and most of the value it cre
 | 💎 | **Côte d'Ivoire leads on value.** Its African-born players add up to €1.66bn in combined peak market value, ahead of Nigeria (€1.36bn) and Senegal (€1.25bn). |
 | 🏫 | **Academies open the door.** Génération Foot (Senegal) and Right to Dream (Ghana) each sent 13 players straight into a European league, ASEC Mimosas (Côte d'Ivoire) 11. |
 | 🛂 | **Two homes.** 40% of players with an African first citizenship were born outside Africa, mostly in France (714). For Morocco it is 70%, Algeria 64% and Tunisia 63%. |
+| 🎯 | **Who makes the Big 5? (logistic regression)** For 316 players who started outside the Big 5 between 2008 and 2021, each extra year of age at the first move cut the odds of later reaching it by about a fifth, starting in Eastern Europe cut them to about a quarter of Portugal's, and coming straight from an African club made no clear difference. The model ranks unseen players only a little better than chance (cross-validated AUC 0.64): 61% of its top quarter made it, against 25% of its bottom quarter. With a 5:1 cost rule it does no better than keeping everyone on the shortlist. |
 | 👕 | **Two routes to one shirt.** Of 1,589 players with senior caps for an African country, **39%** were born elsewhere, mostly in France (315). Comoros (91%), Cape Verde (67%), DR Congo (64%), Tunisia (61%) and Morocco (60%) lean on the diaspora; Nigeria (18%), Senegal (24%) and Ghana (27%) mostly pick home-born players. Among players at clubs in the data, those born elsewhere are more often at a Big 5 club (**42% vs 29%**), yet both groups win about the same number of caps. The share has held near 40% for players born from 1986 to after 1999. |
 | 🤖 | **Four career archetypes** (KMeans): *Big 5 regulars*, *Long climbers* (many clubs and leagues over about 10 years, the path of Sadio Mané, Mohamed Salah and Victor Osimhen), *Late arrivals* (first move around 24) and *Smaller-league pros*. |
 
@@ -43,6 +44,9 @@ Football is one of Africa's biggest talent exports, and most of the value it cre
 <p float="left">
   <img src="charts/06_peak_value_by_country.png" width="49%" />
   <img src="charts/10_national_teams.png" width="49%" />
+</p>
+<p float="left">
+  <img src="charts/11_who_makes_big5.png" width="70%" />
 </p>
 
 ![Career archetypes](charts/09_career_archetypes.png)
@@ -101,6 +105,7 @@ The raw CSVs are not committed (about 38 MB). Details are in [`data/SOURCES.md`]
 - **"First European league" is the first recorded top-flight move.** A player who started in a second division is counted from their first top-flight move. For players with no move on record (often academy graduates who never changed club), the current or last club's league is used.
 - **Club leagues are current.** A club is placed in the league it plays in now, not at the time of the move.
 - **Values are Transfermarkt estimates**, not fees, taken at the time of each transfer. The `player_valuations` history table was not used.
+- **Who makes the Big 5 is a small sample.** The logistic regression uses 316 players and ranks them only a little better than chance, so read its odds ratios as patterns, not rules.
 - **National teams are a stand-in.** "Plays for the team" means senior caps plus an African first citizenship, because the dataset's national-team field is mostly empty. Players at African clubs appear only when picked up from international matches, so home-based players are undercounted.
 - **One citizenship.** Transfermarkt lists a first citizenship, which is not always the national team a player chose.
 - **The academy list is hand-filtered** from the top origin clubs, so smaller African clubs may be missing.

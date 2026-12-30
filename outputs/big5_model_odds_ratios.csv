@@ -1,0 +1,13 @@
+,odds_ratio,low_90,high_90,clear
+Each year older at first move,0.781,0.667,0.877,True
+Each 5 cm taller,1.252,1.097,1.528,True
+10x higher value at first move,2.466,1.341,5.806,True
+No value on record at first move,0.36,0.211,0.559,True
+First league: Belgium (vs Portugal),0.95,0.508,1.853,False
+First league: Switzerland or Austria (vs Portugal),1.688,0.823,3.718,False
+First league: Netherlands or Scotland (vs Portugal),2.117,0.557,9.284,False
+First league: Nordic (vs Portugal),1.125,0.62,2.214,False
+First league: Türkiye or Greece (vs Portugal),0.68,0.256,1.63,False
+First league: Eastern Europe (vs Portugal),0.283,0.109,0.683,True
+Midfielder (vs other positions),0.611,0.386,1.002,False
+Came straight from an African club,1.026,0.584,1.817,False

@@ -47,7 +47,7 @@ def land_rings(geojson_path, bbox=(-30, -40, 55, 72)):
 
 def build_site(out_path, players, routes_meta, share, gate, med, counts, academies, academy_country,
                dia, prof, examples, flows, left, right, big5_names, metrics, source, geojson_path,
-               nat=None, route_cmp=None, stars_born_elsewhere=None):
+               nat=None, route_cmp=None, stars_born_elsewhere=None, lr=None):
     """players: one row per African-born player in Europe with columns
     name, birth, cit, pos, league, year, age, big5, peak, archetype."""
     figs = {}
@@ -150,6 +150,31 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
                     + row("Typical caps", lambda v: f"{v:g}", "median_caps")
                     + "</tbody></table>")
 
+    # Who makes the Big 5: odds ratios with 90% intervals, log scale
+    lr_html = ""
+    if lr is not None:
+        o = lr["odds"][::-1]
+        f = go.Figure(go.Scatter(
+            x=[r["odds_ratio"] for r in o], y=[r["name"] for r in o], mode="markers",
+            marker=dict(size=11, color=[ACCENT if r["clear"] else GREY for r in o], line=dict(color="white", width=1.5)),
+            error_x=dict(type="data", symmetric=False, thickness=3, width=0,
+                         array=[r["high_90"] - r["odds_ratio"] for r in o],
+                         arrayminus=[r["odds_ratio"] - r["low_90"] for r in o], color=GREY),
+            customdata=[[r["low_90"], r["high_90"], "clearly changes the odds" if r["clear"] else "no clear difference"] for r in o],
+            hovertemplate="%{y}<br>Odds x%{x:.2f} (90%: %{customdata[0]:.2f} to %{customdata[1]:.2f})<br>%{customdata[2]}<extra></extra>"))
+        _layout(f, height=560, margin=dict(l=10, r=20, t=10, b=50))
+        f.add_vline(x=1, line=dict(color=INK2, width=1, dash="dot"))
+        f.update_xaxes(type="log", tickvals=[0.1, 0.25, 0.5, 1, 2, 4, 10], ticktext=["0.1x", "0.25x", "0.5x", "1x", "2x", "4x", "10x"],
+                       range=[-1.1, 1.15], title="Odds of reaching the Big 5 (1x = no change)")
+        figs["big5"] = _fig_json(f)
+        c17 = lr["cut17"]
+        lr_html = (f"<div class='tiles'><div class='tile'><b>{lr['auc']:.2f}</b><span>how well it ranks unseen players (0.5 = coin flip, 1 = perfect)</span></div>"
+                   f"<div class='tile'><b>{lr['top_quarter']:.0%} vs {lr['bottom_quarter']:.0%}</b><span>reached the Big 5 in its top vs bottom quarter of predictions</span></div>"
+                   f"<div class='tile'><b>{lr['base_rate']:.0%}</b><span>of these {lr['players']} players reached the Big 5 overall</span></div></div>"
+                   f"<p class='note'>The 5:1 rule: missing a future Big 5 player costs five times a false alarm, so the cutoff drops to about 0.17. "
+                   f"On {lr['test_n']} held-out players the model then flags {c17['flagged']:.0%} and catches {c17['caught']:.0%} of those who made it, "
+                   f"but simply keeping everyone on the list costs less ({lr['flag_all_cost']} against {int(c17['cost'])}). It can rank players, but it can't safely rule many out.</p>")
+
     # Archetypes: one small panel per career type, same axes, one dot per player
     from plotly.subplots import make_subplots
     arche_order = list(prof.index)
@@ -180,7 +205,7 @@ def build_site(out_path, players, routes_meta, share, gate, med, counts, academi
                         examples=examples.get(a, ""), color=arche_colors[a]) for a in arche_order]
 
     from plotly.offline import get_plotlyjs_version
-    page = TEMPLATE.replace("__PLOTLYJS__", get_plotlyjs_version()).replace("__NATCMP__", nat_html)
+    page = TEMPLATE.replace("__PLOTLYJS__", get_plotlyjs_version()).replace("__NATCMP__", nat_html).replace("__LR__", lr_html)
     routes_meta = dict(routes_meta, land=land_rings(geojson_path))
     payload = dict(players=json.loads(players.to_json(orient="values")), columns=list(players.columns),
                    meta=routes_meta, figs=figs, archetypes=arche_cards, metrics=metrics, source=source)
@@ -332,6 +357,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <li><a class="link" href="#diaspora">Diaspora</a></li>
       <li><a class="link" href="#nations">National teams</a></li>
       <li><a class="link" href="#careers">Career types</a></li>
+      <li><a class="link" href="#big5">Who makes it</a></li>
     </ul>
   </div>
 </nav>
@@ -447,6 +473,16 @@ TEMPLATE = r"""<!DOCTYPE html>
     <div class="look"><b>Look for</b><p>Players who first moved by about 21 end up on every path. Most who moved after 22 are late arrivals with short, lower-value careers.</p></div>
     <div class="cards" id="arch-cards"></div>
     <div class="chart-wrap"><div id="archetypes" class="chart"></div></div>
+  </section>
+
+  <section class="block" id="big5" aria-labelledby="h-big5">
+    <div class="step">11 · Machine learning</div>
+    <h2 id="h-big5">Who makes the Big 5?</h2>
+    <p class="sub">A logistic regression on players who started outside the Big 5 between 2008 and 2021, using only what was known at their first move. Each dot shows how a factor changes the odds of later reaching the Big 5, with a 90% range.</p>
+    <div class="look"><b>Look for</b><p>Younger, taller and higher-valued players at their first move stepped up more often. Starting in Eastern Europe cut the odds to about a quarter of Portugal's. Coming straight from an African club made no clear difference.</p></div>
+    __LR__
+    <div class="chart-wrap"><div id="big5-chart" class="chart"></div></div>
+    <p class="note">Teal = clearly above or below 1x; grey = no clear difference. Form, injuries, coaching and luck are not in the data, which is why the model is only a little better than chance.</p>
   </section>
 
   <footer>
@@ -609,7 +645,7 @@ document.getElementById('chips').addEventListener('click', e => {
 
 // ---------- static-data charts ----------
 const CHARTS = {sankey: 'sankey', share: 'share', gate: 'gate', value: 'value-chart', academies: 'academies-chart',
-                diaspora: 'diaspora-chart', nations: 'nations-chart', archetypes: 'archetypes'};
+                diaspora: 'diaspora-chart', nations: 'nations-chart', archetypes: 'archetypes', big5: 'big5-chart'};
 function drawCharts() {
   for (const [key, id] of Object.entries(CHARTS)) {
     const f = recolour(P.figs[key]);
